@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://faseltjipta.github.io/sitemap.xml
