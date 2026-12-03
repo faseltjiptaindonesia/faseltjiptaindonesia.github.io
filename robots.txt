@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://faseltjipta.github.io/sitemap.xml
+Sitemap: https://faseltjiptaindonesia.github.io/sitemap.xml
