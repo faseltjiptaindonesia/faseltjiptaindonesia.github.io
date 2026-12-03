@@ -253,3 +253,15 @@ footer .legal .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
 .vshield{position:absolute;inset:0}
 .viewer.zoom .vshield{width:200%;height:200%}
 @media print{.sheets,.viewer,.proj .pic.shot{display:none!important}}
+
+/* ---------- banner beranda ---------- */
+.bhero{position:relative;background:#d9bc9f;border-bottom:1px solid var(--line)}
+.bhero img{width:100%;height:auto;display:block}
+.intro{padding-block:clamp(40px,5vw,64px);border-bottom:1px solid var(--line)}
+.intro .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 60px;align-items:end}
+.intro .eyebrow{grid-column:1/-1}
+.intro .big{font-size:clamp(22px,2.4vw,32px);font-weight:300;line-height:1.4;max-width:46ch}
+@media(max-width:700px){.intro .in{grid-template-columns:minmax(0,1fr)}}
+.leader{border-left:3px solid var(--acc);padding:4px 0 4px 20px;margin-top:4px}
+.lname2{font-size:clamp(20px,2vw,24px);font-weight:600;color:var(--ink)!important}
+.lrole{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)!important}
