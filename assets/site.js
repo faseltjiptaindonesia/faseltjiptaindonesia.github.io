@@ -1,17 +1,4 @@
 {
-const WA="6281292361318";
-/* contact form -> WhatsApp */
-const f=document.getElementById("f"),out=document.getElementById("out");
-if(f&&out){
-  f.addEventListener("submit",e=>{e.preventDefault();
-    const v=id=>{const el=document.getElementById(id);return el?el.value.trim():""};
-    if(!v("nm")){out.className="on";out.textContent="Mohon isi nama Anda terlebih dahulu.";document.getElementById("nm").focus();return}
-    const msg=`Halo PT. Fasel Tjipta Indonesia, saya ${v("nm")}${v("ins")?" dari "+v("ins"):""}. Kebutuhan: ${v("jl")}${v("lk")?", lokasi "+v("lk"):""}. ${v("ps")}`;
-    out.className="on";out.textContent="";
-    const a=document.createElement("a");a.href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg);a.textContent="Buka WhatsApp untuk mengirim pesan";a.style.fontWeight="600";a.target="_blank";a.rel="noopener";
-    out.append("Pesan sudah disiapkan. ",a);
-  });
-}
 /* hero section drawing */
 const s=document.getElementById("hero");
 if(s){
