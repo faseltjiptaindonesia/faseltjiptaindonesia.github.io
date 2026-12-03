@@ -5,6 +5,19 @@ const b=h.querySelector('.burger');
 b.addEventListener('click',()=>{const o=h.classList.toggle('menu-open');b.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''});
 h.querySelectorAll('.dd>button').forEach(t=>t.addEventListener('click',()=>{const li=t.parentElement,o=!li.classList.contains('open');h.querySelectorAll('.dd.open').forEach(x=>{x.classList.remove('open');x.firstElementChild.setAttribute('aria-expanded','false')});if(o){li.classList.add('open');t.setAttribute('aria-expanded','true')}}));
 document.addEventListener('click',ev=>{if(!h.contains(ev.target))h.querySelectorAll('.dd.open').forEach(x=>x.classList.remove('open'))});
+const V=document.getElementById('viewer');
+if(V&&window.SHEETS){
+ const S=window.SHEETS,img=V.querySelector('.vimg'),cap=V.querySelector('.vcap');let k=0;
+ const show=n=>{k=(n+S.src.length)%S.src.length;img.style.backgroundImage="url('"+S.base+S.src[k]+"')";cap.textContent=S.cap[k]};
+ const open=n=>{show(n);V.hidden=false;document.body.style.overflow='hidden'};
+ const close=()=>{V.hidden=true;V.classList.remove('zoom');document.body.style.overflow=''};
+ document.querySelectorAll('.sheet').forEach(b=>b.addEventListener('click',()=>open(+b.dataset.i)));
+ V.querySelector('.vprev').onclick=()=>show(k-1);V.querySelector('.vnext').onclick=()=>show(k+1);
+ V.querySelector('.vclose').onclick=close;V.querySelector('.vzoom').onclick=()=>V.classList.toggle('zoom');
+ addEventListener('keydown',e=>{if(V.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowRight')show(k+1);if(e.key==='ArrowLeft')show(k-1)});
+ ['contextmenu','dragstart','copy'].forEach(t=>{V.addEventListener(t,e=>e.preventDefault());document.getElementById('sheets').addEventListener(t,e=>e.preventDefault())});
+ addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&['s','p'].includes(e.key.toLowerCase())){e.preventDefault()}});
+}
 const hero=document.querySelector('.hero');if(!hero)return;
 const sl=[...hero.querySelectorAll('.slide')],c=hero.querySelector('.count b');let i=0,t;
 const go=n=>{sl[i].classList.remove('on');i=(n+sl.length)%sl.length;sl[i].classList.add('on');c.textContent=String(i+1).padStart(2,'0')};
