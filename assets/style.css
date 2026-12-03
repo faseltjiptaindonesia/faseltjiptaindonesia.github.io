@@ -141,3 +141,44 @@ footer{border-top:1.5px solid var(--ink)}
 @media(max-width:760px){.fgrid{grid-template-columns:minmax(0,1fr)}}
 .wa-float{position:fixed;right:18px;bottom:18px;z-index:20;display:flex;align-items:center;gap:8px;background:#121211;color:#fff;text-decoration:none;font-weight:600;padding:12px 16px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
 .wa-float span{color:#25d366}
+/* ===== elegan & minimalis: sudut tegas, garis tipis, ruang lega ===== */
+:root{--ink:#161616;--mute:#6b6b66;--line:#e2e2de;--plane:#f6f6f4;--conc:#e6e6e2}
+*,*::before,*::after{border-radius:0!important}
+body{font-size:16.5px;line-height:1.7;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-weight:300;letter-spacing:-.025em}
+h1{font-size:clamp(34px,4.6vw,58px);line-height:1.06}
+h2{font-size:clamp(28px,3.2vw,42px)}
+h3{font-weight:400;font-size:19px}
+.kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--acc);margin-bottom:22px;font-weight:500}
+.band{padding-block:clamp(56px,8vw,120px)}
+.lead{font-size:18px;line-height:1.65;margin-top:24px}
+header{border-bottom:1px solid var(--line);background:rgba(255,255,255,.97)}
+.nav{min-height:76px}
+.links a{font-weight:400;font-size:15px;color:var(--mute);padding:10px 14px;position:relative}
+.links a:hover,.links a[aria-current=page]{background:none;color:var(--ink)}
+.links a[aria-current=page]::after{content:"";position:absolute;left:14px;right:14px;bottom:4px;height:1px;background:var(--acc)}
+.btn{border-width:1px;font-weight:500;font-size:14px;letter-spacing:.06em;text-transform:uppercase;min-height:48px;padding:0 26px}
+.tblock{border:1px solid var(--line)}
+.tblock b{font-weight:500}
+.facts{border-top:1px solid var(--ink)}
+.facts b{font-weight:400;font-size:21px}
+.svc{border-top:1px solid var(--ink)}
+.svc article{padding-block:32px 36px}
+.svc h3{font-size:22px;font-weight:300}
+.svc svg{width:56px;height:56px}
+.svc a.more{font-weight:500;text-decoration-thickness:1px;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+ul.tick li::before{height:1px;background:var(--acc)}
+.about blockquote{border-left:1px solid var(--acc);font-weight:300}
+.card{border:1px solid var(--line)}
+.card .tx{padding:26px 26px 28px;gap:10px}
+.tags span{background:none;border:1px solid var(--line);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.route::before{height:1px}
+.route div::before{width:12px;height:12px;top:10px;border-width:1px}
+.page-hero{border-bottom:1px solid var(--line)}
+.side{border:1px solid var(--line);padding:28px}
+.faq{border-top:1px solid var(--ink)}
+.faq summary{font-weight:400;font-size:18px}
+.faq summary::after{font-weight:300;color:var(--acc)}
+.prose h2{font-weight:300}
+.prose p,.prose li{color:#3c3c38}
+footer{border-top:1px solid var(--line)}
