@@ -324,3 +324,38 @@ footer .legal .in{color:#55554f}
 .lini .num{z-index:1}
 .lini .pic~.num{top:16px;right:16px;background:rgba(255,255,255,.88);color:var(--ink);padding:4px 9px}
 .lini:hover .pic~.num{color:var(--ink)}
+/* banner bergerak (CSS saja, tanpa video) */
+.bhero{overflow:hidden;background:#d6b69a}
+.bh-stage{position:relative;width:100%;aspect-ratio:2172/724}
+.bh-stage>*{position:absolute}
+.bh-move{inset:0;transform-origin:80% 62%;animation:bhKB 28s ease-in-out infinite alternate;will-change:transform}
+.bhero .bh-bg{display:block;width:100%;height:100%;-webkit-mask-image:linear-gradient(90deg,#000 45%,transparent 58%);mask-image:linear-gradient(90deg,#000 45%,transparent 58%);-webkit-mask-size:300% 100%;mask-size:300% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;animation:bhDraw 2.4s cubic-bezier(.3,.6,.2,1) both}
+.bh-water{left:82.04%;top:63.54%;width:6.354%;height:23.2%;clip-path:polygon(39.1% 1.2%,80.4% 1.2%,97.8% 90.5%,94.2% 98.8%,5.8% 98.8%,1.4% 90.5%);overflow:hidden;mix-blend-mode:soft-light}
+.bh-water i,.bh-water b{position:absolute;left:-10%;right:-10%;top:-100%;height:200%}
+.bh-water i{background:repeating-linear-gradient(180deg,transparent 0 3.2%,rgba(255,255,255,.85) 3.8% 4.6%,transparent 5.4% 8.5%);animation:bhFlow 3.2s linear infinite}
+.bh-water b{background:repeating-linear-gradient(176deg,transparent 0 5%,rgba(255,255,255,.6) 5.6% 6.2%,transparent 7% 12.5%);animation:bhFlow 5.5s linear infinite,bhSway 2.8s ease-in-out infinite alternate}
+.bh-sun{top:0;left:30%;width:28%;height:100%;background:linear-gradient(100deg,rgba(255,247,232,0) 10%,rgba(255,247,232,.55) 50%,rgba(255,247,232,0) 90%);mix-blend-mode:soft-light;opacity:0;animation:bhSun 13s ease-in-out 2.6s infinite}
+.bh-birds{left:36%;top:5%;width:36%;height:26%}
+.bh-birds i{position:absolute;right:-2%;width:4%;opacity:0;animation:bhFly 36s linear infinite}
+.bh-birds i:nth-child(1){top:30%}
+.bh-birds i:nth-child(2){top:46%;width:3.2%;animation-delay:1.6s}
+.bh-birds i:nth-child(3){top:20%;width:2.7%;animation-delay:3.1s}
+.bh-birds svg{display:block;width:100%;height:auto;overflow:visible;fill:none;stroke:#5d544b;stroke-width:1.4;stroke-linecap:round;animation:bhFlap .7s ease-in-out infinite alternate}
+.bh-birds i:nth-child(2) svg{animation-duration:.6s}
+.bh-lines{inset:0;width:100%;height:100%;overflow:visible}
+.bh-lines line{fill:none;stroke-width:3.2;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:bhLine 1.1s cubic-bezier(.5,0,.2,1) .9s forwards}
+.bh-lines .r{stroke:#d6181c}.bh-lines .g{stroke:#a9aab4;animation-delay:1.15s}
+.bh-lines .r2{animation-delay:1.6s}.bh-lines .g2{animation-delay:1.8s}
+.bhero .bh-fg{left:5.985%;top:27.624%;width:51.105%;height:auto;animation:bhIn 1s ease-out .15s both}
+.bh-off,.bh-off *{animation-play-state:paused!important}
+@keyframes bhKB{0%{transform:scale(1) translate(0,0)}100%{transform:scale(1.07) translate(-1.2%,.6%)}}
+@keyframes bhDraw{0%{-webkit-mask-position:100% 0;mask-position:100% 0}100%{-webkit-mask-position:0 0;mask-position:0 0}}
+@keyframes bhFlow{to{transform:translateY(50%)}}
+@keyframes bhSway{0%{margin-left:-3%}100%{margin-left:3%}}
+@keyframes bhSun{0%{transform:translateX(-40%);opacity:0}15%{opacity:1}60%{transform:translateX(240%);opacity:0}100%{transform:translateX(240%);opacity:0}}
+@keyframes bhFly{0%{transform:translate(0,0);opacity:0}5%{opacity:.8}50%{transform:translate(-1100%,-70%)}85%{opacity:.8}100%{transform:translate(-2200%,30%);opacity:0}}
+@keyframes bhFlap{0%{transform:scaleY(1)}100%{transform:scaleY(.25) translateY(18%)}}
+@keyframes bhLine{to{stroke-dashoffset:0}}
+@keyframes bhIn{0%{opacity:0;transform:translateY(8px)}100%{opacity:1;transform:none}}
+@media (max-width:700px){.bhero{aspect-ratio:1200/645}.bh-stage{width:161.33%}}
+@media (prefers-reduced-motion:reduce){.bh-stage *{animation:none!important}.bh-bg{-webkit-mask:none;mask:none}.bh-lines line{stroke-dashoffset:0}.bh-water,.bh-sun,.bh-birds{display:none}}
