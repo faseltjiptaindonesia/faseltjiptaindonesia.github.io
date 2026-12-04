@@ -16,7 +16,7 @@ if(V&&window.SHEETS){
  V.querySelector('.vprev').onclick=()=>show(k-1);V.querySelector('.vnext').onclick=()=>show(k+1);
  V.querySelector('.vclose').onclick=close;V.querySelector('.vzoom').onclick=()=>V.classList.toggle('zoom');
  addEventListener('keydown',e=>{if(V.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowRight')show(k+1);if(e.key==='ArrowLeft')show(k-1)});
- ['contextmenu','dragstart','copy'].forEach(t=>{V.addEventListener(t,e=>e.preventDefault());document.getElementById('sheets').addEventListener(t,e=>e.preventDefault())});
+ ['contextmenu','dragstart','copy'].forEach(t=>{V.addEventListener(t,e=>e.preventDefault());document.querySelectorAll('.sheets').forEach(s=>s.addEventListener(t,e=>e.preventDefault()))});
  addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&['s','p'].includes(e.key.toLowerCase())){e.preventDefault()}});
 }
 const hero=document.querySelector('.hero');if(!hero)return;

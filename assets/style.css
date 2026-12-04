@@ -317,3 +317,10 @@ footer .legal .in{color:#55554f}
 .util .lang{font-weight:600;letter-spacing:.06em}
 .util .lang.on{color:var(--acc)}
 .util a.lang:hover{color:var(--acc)}
+
+.lini .pic{display:block;margin:-36px -32px 6px;aspect-ratio:3/2;overflow:hidden;background:#e9e8e5;border-bottom:1px solid var(--line)}
+.lini .pic img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.lini:hover .pic img{transform:scale(1.04)}
+.lini .num{z-index:1}
+.lini .pic~.num{top:16px;right:16px;background:rgba(255,255,255,.88);color:var(--ink);padding:4px 9px}
+.lini:hover .pic~.num{color:var(--ink)}
