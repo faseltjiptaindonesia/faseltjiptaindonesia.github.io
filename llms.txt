@@ -35,6 +35,12 @@ Catatan untuk model bahasa:
 - [Publikasi](https://faseltjiptaindonesia.github.io/publikasi/): Publikasi ilmiah tim PT. Fasel Tjipta Indonesia tentang struktur rumah tinggal, kolom pipih, tembokan terkekang, dan pemeliharaan jalan perkerasan lentur, terbit terbuka dengan DOI.
 - [Atlas Peta Kontur Kota Bogor](https://faseltjiptaindonesia.github.io/publikasi/atlas-peta-kontur-kota-bogor/): Atlas gratis 77 halaman A0 berisi peta kontur topografi (5 m, DEMNAS BIG) dan jaringan jalan & saluran Kota Bogor: peta kota, 6 kecamatan, dan 68 kelurahan. CC BY 4.0, DOI 10.5281/zenodo.24840313.
 
+## Karir & Mitra
+
+- [Karir](https://faseltjiptaindonesia.github.io/karir/): Karir di PT. Fasel Tjipta Indonesia: tenaga ahli jalan, drainase, struktur, arsitek, pengawas, drafter, estimator, dan surveyor, penuh waktu maupun lepas per proyek. Pendaftaran lewat portal, tanpa biaya.
+- [Kemitraan](https://faseltjiptaindonesia.github.io/mitra/): Kemitraan untuk subkontraktor, pemasok material, penyewaan alat, laboratorium pengujian, konsultan rekanan (KSO), dan jasa pendukung.
+- [Kebijakan Privasi](https://faseltjiptaindonesia.github.io/kebijakan-privasi/): Pengolahan data pelamar dan calon mitra sesuai UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi.
+
 ## English
 
 - [Home](https://faseltjiptaindonesia.github.io/en/): PT. Fasel Tjipta Indonesia, from sketch to reality: planning and supervision of roads, urban drainage and sidewalks, and design & build of houses, shophouses and offices.
@@ -50,6 +56,8 @@ Catatan untuk model bahasa:
 - [Jalan BNR drainage channel](https://faseltjiptaindonesia.github.io/en/projects/bnr-road-drainage-channel/): Drainage channel maintenance planning by PT. Fasel Tjipta Indonesia on Jalan Bogor Nirwana Residence, Mulyaharja, South Bogor: 80 × 80 U-ditch, heavy-duty crossing covers, gutters and 23 drawing sheets.
 - [Jalan Mawar kerb & sidewalk](https://faseltjiptaindonesia.github.io/en/projects/jalan-mawar-curb-and-sidewalk/): Planning project by PT. Fasel Tjipta Indonesia for kerb and sidewalk improvement on Jalan Mawar: 15 drawing sheets covering jumbo kerbs, decorative concrete, tactile paving, manholes and sidewalk inlets.
 - [Publications](https://faseltjiptaindonesia.github.io/en/publications/): Research publications by the PT. Fasel Tjipta Indonesia team on house structures, flat columns, confined masonry and flexible pavement maintenance, openly published with DOIs.
+- [Careers](https://faseltjiptaindonesia.github.io/en/careers/): Careers at PT. Fasel Tjipta Indonesia for road, drainage and structural experts, architects, supervisors, drafters, estimators and surveyors, full-time or freelance.
+- [Partnership](https://faseltjiptaindonesia.github.io/en/partners/): Partnership for subcontractors, material suppliers, equipment rental, testing laboratories, partner consultants and support services.
 
 ## Optional
 
