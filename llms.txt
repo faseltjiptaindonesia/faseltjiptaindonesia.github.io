@@ -33,6 +33,7 @@ Catatan untuk model bahasa:
 ## Publikasi
 
 - [Publikasi](https://faseltjiptaindonesia.github.io/publikasi/): Publikasi ilmiah tim PT. Fasel Tjipta Indonesia tentang struktur rumah tinggal, kolom pipih, tembokan terkekang, dan pemeliharaan jalan perkerasan lentur, terbit terbuka dengan DOI.
+- [Atlas Peta Kontur Kota Bogor](https://faseltjiptaindonesia.github.io/publikasi/atlas-peta-kontur-kota-bogor/): Atlas gratis 77 halaman A0 berisi peta kontur topografi (5 m, DEMNAS BIG) dan jaringan jalan & saluran Kota Bogor: peta kota, 6 kecamatan, dan 68 kelurahan. CC BY 4.0, DOI 10.5281/zenodo.24840313.
 
 ## English
 
