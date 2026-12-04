@@ -1,3 +1,4 @@
+(function(){var b=document.body;if(!b||b.querySelector('.pasir'))return;var d=document.createElement('div');d.className='pasir';d.setAttribute('aria-hidden','true');d.innerHTML='<div><i></i><i></i></div>';b.insertBefore(d,b.firstChild)})();
 (()=>{
 const h=document.getElementById('top');
 const onS=()=>h.classList.toggle('scrolled',scrollY>40);onS();addEventListener('scroll',onS,{passive:true});
