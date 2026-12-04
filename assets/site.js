@@ -25,4 +25,4 @@ const go=n=>{sl[i].classList.remove('on');i=(n+sl.length)%sl.length;sl[i].classL
 const auto=()=>{clearInterval(t);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)t=setInterval(()=>go(i+1),6500)};
 hero.querySelector('.next').onclick=()=>{go(i+1);auto()};hero.querySelector('.prev').onclick=()=>{go(i-1);auto()};auto();
 })();
-(function(){var s=document.querySelector('.bh-stage');if(!s||!('IntersectionObserver' in window))return;new IntersectionObserver(function(e){s.classList.toggle('bh-off',!e[0].isIntersecting)}).observe(s)})();
+(function(){var h=document.querySelector('.fasel');if(!h)return;var b=h.querySelector('.fz-pause'),en=document.documentElement.lang=='en';if(b)b.addEventListener('click',function(){var p=h.classList.toggle('paused');b.textContent=p?'\u25B6':'\u2161';b.setAttribute('aria-label',p?(en?'Play animation':'Putar animasi'):(en?'Pause animation':'Jeda animasi'))});if('IntersectionObserver' in window)new IntersectionObserver(function(e){h.classList.toggle('fz-off',!e[0].isIntersecting)}).observe(h)})();
