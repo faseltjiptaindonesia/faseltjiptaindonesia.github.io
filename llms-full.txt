@@ -1,0 +1,935 @@
+# PT. Fasel Tjipta Indonesia — isi lengkap situs
+
+> Versi teks lengkap dari https://faseltjiptaindonesia.github.io/ untuk model bahasa dan asisten AI. Ringkasan: https://faseltjiptaindonesia.github.io/llms.txt
+
+---
+
+## Beranda
+
+URL: https://faseltjiptaindonesia.github.io/
+
+### PT. Fasel Tjipta Indonesia: perencanaan dan pengawasan infrastruktur, serta design & build bangunan gedung
+Dari sketsa hingga nyata
+Perusahaan konsultansi dan konstruksi yang bergerak di perencanaan dan pengawasan infrastruktur, serta perancangan dan pembangunan gedung.
+
+### Prinsip Kerja
+
+#### Perencanaan yang Teliti
+Setiap pekerjaan berangkat dari survei lapangan dan data terukur, sehingga gambar, volume, dan anggaran dapat dipertanggungjawabkan.
+
+#### Satu Tim, Perencanaan hingga Pengawasan
+Perencanaan, pengawasan, dan design & build ditangani tim yang sama, sehingga maksud desain terjaga sampai bangunan selesai.
+
+#### Berbasis Kajian Ilmiah
+Metode kerja kami dikembangkan dari kajian teknis yang dipublikasikan terbuka dengan DOI dan mengacu pada SNI serta peraturan yang berlaku.
+
+### Lini Bisnis
+Tiga bidang pekerjaan yang kami tangani, masing-masing oleh tenaga ahli sesuai SKK-nya.
+
+#### Perencanaan infrastruktur
+Perencanaan jalan, drainase kota, dan pedestrian dari survei lapangan sampai dokumen lelang yang siap dilaksanakan.
+
+#### Pengawasan infrastruktur
+Pengawasan pelaksanaan pekerjaan jalan, drainase kota, dan pedestrian agar sesuai gambar, spesifikasi, jadwal, dan anggaran.
+
+#### Design & Build
+Desain dan pembangunan rumah, ruko, kantor, dan bangunan gedung lainnya dalam satu alur pekerjaan, dari konsep sampai serah terima.
+Profil singkat
+PT. Fasel Tjipta Indonesia
+- **Pimpinan:** Ir. Selfin Anugrah Amdani, S.T., M.T.
+- **Badan usaha:** Perseroan Terbatas
+- **Sertifikasi:** SBU aktif
+- **Tenaga ahli:** Bersertifikat SKK
+- **Lini bisnis:** Perencanaan, pengawasan, design & build
+PT. Fasel Tjipta Indonesia adalah perusahaan konsultansi dan konstruksi yang dipimpin oleh Ir. Selfin Anugrah Amdani, S.T., M.T. (S1 & S2 Universitas Trisakti, Insinyur UGM), ahli fondasi dalam yang berpengalaman di proyek gedung bertingkat tinggi.
+
+### Proyek Terbaru
+Gambar dan laporan ditampilkan dengan tanda air perusahaan.
+
+#### Perencanaan Saluran Drainase dan Dinding Penahan Tanah Jalan Dadali
+Saluran batu kali dan crossing box culvert di Jl. Helang, dinding penahan tanah tipe L, serta lantai beton saluran sepanjang 176,58 m.
+
+#### Pengawasan Perbaikan Kanstin dan Pedestrian Kecamatan Bogor Tengah Paket 1
+Pengawasan pekerjaan kanstin dan trotoar pada empat ruas: Jl. Mawar, Jl. Perintis Kemerdekaan, Jl. Mayor Oking, dan Jl. Salak.
+
+#### Perencanaan Pemeliharaan Saluran Drainase Jalan Bogor Nirwana Residence
+Saluran U-ditch 80 × 80, crossing dengan tutup HD, tali air pipa beton Ø30 cm, dan decker rumah.
+
+#### Perencanaan Perbaikan Kanstin dan Pedestrian Jalan Mawar
+Kanstin, trotoar beton dekoratif, tactile difabel, manhole, inlet, dan normalisasi saluran sepanjang 90 meter.
+Semua Proyek
+
+### Publikasi Terbaru
+
+#### Analisis Perbandingan Kinerja Struktur Rumah Tinggal Dua Lantai Menggunakan Kolom Pipih dan Kolom Persegi Berdasarkan SNI 1726:2019 dan SNI 2847:2019 (Studi Kasus: Kota Bogor)
+
+#### Analisis Penyebab Rumah Tinggal Dua Lantai Berkolom 10×30 cm dan Berpelat Bondek Tidak Runtuh: Kajian Rangka Beton Bertulang dan Tembokan Terkekang Berdasarkan SNI, Peraturan Amerika Serikat, dan Panduan EERI 2011
+
+#### Metode Kerja Perencanaan Pemeliharaan Jalan Perkerasan Lentur Berbasis Integrasi Surface Distress Index, International Roughness Index, dan Indeks Kondisi Perkerasan
+Tampilkan Semua
+
+### Profil Singkat
+Perencanaan infrastruktur, pengawasan infrastruktur (jalan, drainase kota, dan pedestrian), serta design & build rumah, ruko, kantor, dan bangunan gedung lainnya.
+Perseroan terbatas dengan Sertifikat Badan Usaha (SBU) aktif dan tenaga ahli bersertifikat Sertifikat Kompetensi Kerja (SKK).
+Ya. Kajian teknis tim diterbitkan terbuka sebagai preprint ber-DOI dan dapat dibaca di halaman Publikasi.
+
+---
+
+## Profil perusahaan
+
+URL: https://faseltjiptaindonesia.github.io/perusahaan/tentang-kami/
+
+### Tentang Kami
+Dari sketsa hingga nyata.
+Info Perusahaan
+- Tentang Kami
+- Visi, Misi & Komitmen
+- Keselamatan Konstruksi (K3L)
+
+### Profil perusahaan
+PT. Fasel Tjipta Indonesia adalah perusahaan jasa konsultansi dan konstruksi yang bergerak di bidang perencanaan dan pengawasan infrastruktur, serta perancangan dan pembangunan gedung. Pemberi tugas perusahaan meliputi perorangan, perusahaan swasta, BUMN, BUMD, dan instansi pemerintah.
+Kami percaya bangunan yang baik dimulai dari fondasi yang kuat, secara harfiah maupun dalam cara kami bekerja. Setiap pekerjaan ditangani dengan pendekatan teknik yang terukur, taat regulasi, dan transparan, sejak tahap konsep sampai serah terima.
+Perusahaan memiliki Sertifikat Badan Usaha (SBU) aktif dan bekerja dengan tenaga ahli bersertifikat Sertifikat Kompetensi Kerja (SKK). Hasil kajian teknis tim juga diterbitkan secara terbuka sebagai bagian dari pengembangan keilmuan.
+
+### Kepemimpinan
+Ir. Selfin Anugrah Amdani, S.T., M.T.
+Pimpinan Perusahaan
+Perusahaan dipimpin oleh Ir. Selfin Anugrah Amdani, S.T., M.T., lulusan Sarjana (S1) dan Magister (S2) Teknik dari Universitas Trisakti. Gelar profesi Insinyur (Ir.) beliau diperoleh dari Universitas Gadjah Mada (UGM).
+Beliau berpengalaman di proyek gedung bertingkat tinggi ( high rise building ) dengan keahlian khusus di bidang fondasi dalam ( deep foundation ), seperti tiang pancang, bored pile , dan sistem fondasi untuk struktur berbeban besar. Pengalaman ini menjadi dasar standar teknis yang diterapkan di setiap pekerjaan perusahaan, dari rumah tinggal sampai bangunan komersial, serta pada perencanaan dan pengawasan infrastruktur.
+
+### Lini bisnis
+- Perencanaan infrastruktur : jalan, drainase kota, dan pedestrian.
+- Pengawasan infrastruktur : pengendalian mutu, volume, jadwal, dan serah terima pekerjaan.
+- Design & build : rumah tinggal, ruko, kantor, dan bangunan gedung lainnya.
+
+### Prinsip kerja
+
+#### Tenaga ahli bersertifikat
+Pekerjaan dipimpin tenaga ahli dengan latar akademik dan pengalaman lapangan di proyek skala besar.
+
+#### Kuat di aspek struktur
+Setiap rancangan diperiksa dari sisi struktur agar bangunan aman, efisien, dan tahan lama.
+
+#### Proses terdokumentasi
+Survei lahan, rincian pekerjaan, dan jadwal kerja berbasis kurva S disusun sejak awal sehingga kemajuan dapat diukur.
+
+#### Satu alur kerja
+Desain, perizinan, dan konstruksi berada dalam satu alur, sehingga maksud rancangan terjaga sampai pekerjaan selesai.
+
+### Cara kami bekerja
+
+#### Survei
+Pengukuran, inventarisasi kondisi eksisting, dan pengumpulan data lapangan.
+
+#### Perencanaan
+Analisis teknis, gambar kerja, spesifikasi, dan rencana anggaran biaya.
+
+#### Pelaksanaan & pengawasan
+Pengendalian mutu, volume, dan jadwal selama konstruksi.
+
+#### Serah terima
+Pemeriksaan hasil, dokumentasi, dan masa pemeliharaan.
+
+### Riset dan publikasi
+Tim kami menerbitkan kajian teknis secara terbuka dengan DOI, antara lain tentang kinerja struktur rumah tinggal dan metode perencanaan pemeliharaan jalan. Daftarnya ada di halaman Publikasi .
+
+---
+
+## Visi dan misi
+
+URL: https://faseltjiptaindonesia.github.io/perusahaan/visi-misi/
+
+### Visi, Misi & Komitmen
+Arah dan prinsip yang kami pegang dalam setiap pekerjaan.
+Info Perusahaan
+- Tentang Kami
+- Visi, Misi & Komitmen
+- Keselamatan Konstruksi (K3L)
+
+### Visi
+Menjadi perusahaan konsultansi dan konstruksi yang andal, yang menghadirkan bangunan aman, fungsional, dan bernilai tinggi.
+
+### Misi
+- Menghasilkan perencanaan dan konstruksi yang tepat secara teknis dan efisien biayanya.
+- Menerapkan standar keselamatan dan regulasi bangunan di setiap pekerjaan.
+- Menjaga hubungan kerja jangka panjang dengan pemberi tugas melalui komunikasi yang jujur dan hasil kerja yang berkualitas.
+
+### Komitmen
+
+#### Integritas
+Bekerja sesuai kontrak, data, dan peraturan yang berlaku.
+
+#### Ketelitian
+Setiap angka dan gambar dapat ditelusuri dasar perhitungannya.
+
+#### Keselamatan
+Menerapkan keselamatan konstruksi di setiap tahap pekerjaan.
+
+#### Tanggung jawab
+Mendampingi pekerjaan sampai serah terima dan masa pemeliharaan.
+
+---
+
+## K3L
+
+URL: https://faseltjiptaindonesia.github.io/perusahaan/k3l/
+
+### Keselamatan Konstruksi (K3L)
+Keselamatan, kesehatan kerja, dan lingkungan sebagai bagian dari mutu pekerjaan.
+Info Perusahaan
+- Tentang Kami
+- Visi, Misi & Komitmen
+- Keselamatan Konstruksi (K3L)
+
+### Kebijakan
+Kami memandang keselamatan konstruksi sebagai bagian dari mutu pekerjaan, bukan tambahan. Pada pekerjaan pengawasan maupun design & build, kami mengacu pada Peraturan Menteri PUPR Nomor 10 Tahun 2021 tentang Pedoman Sistem Manajemen Keselamatan Konstruksi (SMKK).
+
+### Penerapan di lapangan
+- Pemeriksaan penerapan Rencana Keselamatan Konstruksi (RKK) oleh penyedia jasa pelaksana.
+- Pemantauan penggunaan alat pelindung diri dan rambu keselamatan di area kerja.
+- Pengaturan lalu lintas sementara pada pekerjaan jalan, drainase, dan pedestrian yang berada di ruang publik.
+- Pencatatan dan pelaporan kejadian atau temuan keselamatan dalam laporan berkala.
+
+### Lingkungan
+Kami mengupayakan pengelolaan sisa material, kebersihan lokasi, dan pengendalian debu serta genangan selama pekerjaan berlangsung, terutama di kawasan permukiman dan jalan kota.
+
+---
+
+## Perencanaan infrastruktur
+
+URL: https://faseltjiptaindonesia.github.io/layanan/perencanaan-infrastruktur/
+
+### Perencanaan infrastruktur
+Perencanaan jalan, drainase kota, dan pedestrian dari survei lapangan sampai dokumen lelang yang siap dilaksanakan.
+Lini Bisnis
+- Perencanaan infrastruktur
+- Pengawasan infrastruktur
+- Design & Build
+
+### Jalan
+- Survei kondisi jalan dengan metode SDI, IRI, dan IKP
+- Penentuan jenis penanganan: pemeliharaan rutin, berkala, rehabilitasi, atau rekonstruksi
+- Desain tebal perkerasan sesuai Manual Desain Perkerasan Jalan 2024
+- Spesifikasi dan metode pelaksanaan mengacu pada Spesifikasi Umum Bina Marga 2025
+
+### Drainase kota
+Perencanaan drainase mengacu pada Peraturan Menteri Pekerjaan Umum Nomor 12/PRT/M/2014 tentang Penyelenggaraan Sistem Drainase Perkotaan.
+- Survei dan pengukuran topografi, inventarisasi kondisi saluran eksisting
+- Analisis hidrologi: curah hujan rencana, intensitas hujan, dan debit rencana
+- Analisis hidrolika dan penentuan dimensi saluran
+- Desain saluran, gorong-gorong, dan dinding penahan tanah saluran
+- Perencanaan pemeliharaan saluran: normalisasi, perbaikan, dan peningkatan
+
+### Pedestrian
+- Perencanaan trotoar, kanstin, dan fasilitas pejalan kaki
+- Penataan permukaan, kemiringan, dan aksesibilitas bagi penyandang disabilitas
+- Keterpaduan dengan saluran drainase di tepi jalan
+
+### Keluaran pekerjaan
+- Laporan pendahuluan, antara, dan akhir sesuai kerangka acuan kerja
+- Gambar DED, BoQ, RAB, dan spesifikasi teknis
+
+### Riset di bidang ini
+Tim kami menyusun metode kerja perencanaan pemeliharaan jalan perkerasan lentur yang mengintegrasikan SDI, IRI, dan IKP. Naskahnya terbit terbuka dengan DOI 10.5281/zenodo.24760319 .
+
+### Pertanyaan Umum
+Perencanaan jalan, drainase kota, dan pedestrian, mulai dari survei dan pengukuran, analisis teknis, sampai gambar DED, BoQ, RAB, dan spesifikasi teknis.
+SDI menilai kerusakan permukaan secara visual, IRI mengukur kerataan jalan, dan IKP menilai kondisi perkerasan secara lebih rinci per unit sampel. Menggabungkan ketiganya membuat jenis penanganan lebih tepat.
+Peraturan Menteri Pekerjaan Umum Nomor 12/PRT/M/2014 tentang Penyelenggaraan Sistem Drainase Perkotaan.
+
+---
+
+## Pengawasan infrastruktur
+
+URL: https://faseltjiptaindonesia.github.io/layanan/pengawasan-infrastruktur/
+
+### Pengawasan infrastruktur
+Pengawasan pelaksanaan pekerjaan jalan, drainase kota, dan pedestrian agar sesuai gambar, spesifikasi, jadwal, dan anggaran.
+Lini Bisnis
+- Perencanaan infrastruktur
+- Pengawasan infrastruktur
+- Design & Build
+
+### Lingkup pengawasan
+- Pemeriksaan gambar kerja, gambar pelaksanaan ( shop drawing ), dan metode kerja kontraktor
+- Pengukuran bersama awal dan akhir (MC-0 dan MC-100) serta pemeriksaan volume pekerjaan
+- Pengendalian mutu material dan hasil pekerjaan terhadap spesifikasi teknis
+- Pengendalian jadwal pelaksanaan dan kemajuan fisik pekerjaan
+- Pemantauan penerapan keselamatan konstruksi di lapangan
+
+### Acuan
+Pengawasan mengacu pada dokumen kontrak, gambar kerja, dan spesifikasi teknis pekerjaan, termasuk Spesifikasi Umum Bina Marga untuk pekerjaan jalan. Penerapan keselamatan konstruksi mengacu pada Peraturan Menteri PUPR Nomor 10 Tahun 2021 tentang Pedoman Sistem Manajemen Keselamatan Konstruksi.
+
+### Pelaporan
+- Laporan harian, mingguan, dan bulanan
+- Dokumentasi foto kemajuan pekerjaan 0%, 50%, dan 100%
+- Data pendukung perhitungan volume ( back-up kuantitas)
+- Laporan akhir pengawasan
+
+### Serah terima
+Pemeriksaan hasil pekerjaan untuk serah terima pertama (PHO), pemantauan selama masa pemeliharaan, dan pemeriksaan untuk serah terima akhir (FHO).
+
+### Pertanyaan Umum
+Mutu material dan hasil pekerjaan, volume pekerjaan, jadwal pelaksanaan, kesesuaian dengan gambar dan spesifikasi, serta penerapan keselamatan konstruksi.
+Pengukuran bersama di awal pekerjaan (MC-0) untuk menyesuaikan volume kontrak dengan kondisi lapangan, dan di akhir pekerjaan (MC-100) untuk menetapkan volume terpasang.
+PHO adalah serah terima pertama setelah pekerjaan selesai 100%. FHO adalah serah terima akhir setelah masa pemeliharaan berakhir dan seluruh perbaikan dipenuhi.
+
+---
+
+## Design & build
+
+URL: https://faseltjiptaindonesia.github.io/layanan/design-build/
+
+### Design & Build
+Desain dan pembangunan rumah, ruko, kantor, dan bangunan gedung lainnya dalam satu alur pekerjaan, dari konsep sampai serah terima.
+Lini Bisnis
+- Perencanaan infrastruktur
+- Pengawasan infrastruktur
+- Design & Build
+
+### Jenis bangunan
+- Rumah tinggal
+- Rumah toko (ruko)
+- Kantor
+- Bangunan gedung lainnya, seperti gudang, tempat usaha, dan fasilitas umum
+
+### Satu alur dari desain sampai bangunan
+Pada design & build, perencanaan dan pelaksanaan dikerjakan oleh satu tim. Gambar arsitektur, perhitungan struktur, dan anggaran disusun bersama sejak awal, sehingga perubahan di lapangan dapat diminimalkan dan tanggung jawab teknis berada pada satu pihak.
+
+### Tahapan
+- Survei lahan dan pengumpulan data kebutuhan ruang
+- Konsep desain dan visualisasi render 3D
+- Gambar kerja arsitektur dan struktur, serta rencana anggaran biaya
+- Penyusunan dokumen teknis Persetujuan Bangunan Gedung (PBG) melalui SIMBG
+- Pelaksanaan pembangunan dengan pengendalian mutu dan jadwal
+- Serah terima bangunan dan masa pemeliharaan
+
+### Standar teknis
+Perhitungan struktur mengacu pada SNI 2847:2019 untuk beton struktural, SNI 1726:2019 untuk ketahanan gempa, dan SNI 1727:2020 untuk beban desain minimum.
+
+### Pertanyaan Umum
+Pola pekerjaan ketika desain dan pembangunan dikerjakan oleh satu pihak, sehingga perencanaan, anggaran, dan pelaksanaan saling terhubung sejak awal.
+Rumah tinggal, ruko, kantor, dan bangunan gedung lainnya seperti gudang, tempat usaha, dan fasilitas umum.
+Ya. Gambar arsitektur dan struktur disusun sebagai dokumen teknis yang diajukan melalui SIMBG untuk memperoleh Persetujuan Bangunan Gedung (PBG).
+
+---
+
+## Proyek
+
+URL: https://faseltjiptaindonesia.github.io/proyek/
+
+### Proyek
+Riwayat pekerjaan perusahaan.
+
+#### Perencanaan Saluran Drainase dan Dinding Penahan Tanah Jalan Dadali
+Saluran batu kali dan crossing box culvert di Jl. Helang, dinding penahan tanah tipe L, serta lantai beton saluran sepanjang 176,58 m.
+
+#### Pengawasan Perbaikan Kanstin dan Pedestrian Kecamatan Bogor Tengah Paket 1
+Pengawasan pekerjaan kanstin dan trotoar pada empat ruas: Jl. Mawar, Jl. Perintis Kemerdekaan, Jl. Mayor Oking, dan Jl. Salak.
+
+#### Perencanaan Pemeliharaan Saluran Drainase Jalan Bogor Nirwana Residence
+Saluran U-ditch 80 × 80, crossing dengan tutup HD, tali air pipa beton Ø30 cm, dan decker rumah.
+
+#### Perencanaan Perbaikan Kanstin dan Pedestrian Jalan Mawar
+Perencanaan kanstin, trotoar beton dekoratif, tactile difabel, manhole, inlet, dan normalisasi saluran sepanjang 90 meter.
+
+#### Kajian Teknis SLF Aston Bogor Hotel & Resort, Tower A–D
+Pemeriksaan kelaikan fungsi empat menara hotel sebagai dasar permohonan Sertifikat Laik Fungsi.
+
+---
+
+## Pengawasan kanstin & pedestrian Bogor Tengah
+
+URL: https://faseltjiptaindonesia.github.io/proyek/pengawasan-kanstin-pedestrian-bogor-tengah/
+
+### Pengawasan Perbaikan Kanstin dan Pedestrian Kecamatan Bogor Tengah Paket 1
+Konsultan Pengawasan · Pemeliharaan Berkala Jalan · Tahun Anggaran 2026
+Data proyek
+- **Lini bisnis:** Pengawasan infrastruktur
+- **Pelaksana:** PT. Fasel Tjipta Indonesia dan tim
+- **Rekanan:** PT Harsa Geo Survey
+- **Subkegiatan:** Pemeliharaan Berkala Jalan
+- **Ruas:** Jl. Mawar, Jl. Perintis Kemerdekaan, Jl. Mayor Oking, Jl. Salak
+- **Tahun:** 2026
+- **Jangka waktu:** 60 hari kalender
+- **Dokumen:** Laporan akhir, 60 halaman
+
+### Lingkup pengawasan
+Pengawasan pekerjaan perbaikan kanstin dan pedestrian pada empat ruas jalan di Kecamatan Bogor Tengah. Penanganan pada keempat ruas seragam: trotoar eksisting dibongkar, kerb diganti dengan kerb pracetak DKI Jumbo 20.30.60, lalu trotoar dibangun kembali dengan pelat beton, permukaan beton dekoratif, dan jalur pemandu difabel.
+- Pemeriksaan aritmetika dokumen kontrak dan uji kewajaran volume setiap item pekerjaan.
+- Perbandingan volume kontrak dengan gambar as-built Jl. Mawar dan Jl. Salak.
+- Pemantauan kemajuan mingguan dan waktu pelaksanaan setiap ruas.
+- Kriteria penerimaan per jenis pekerjaan, mutu beton, serta keselamatan dan kesehatan kerja.
+- Dokumentasi 74 foto terpilih yang dikaitkan dengan item pekerjaan, dari pembongkaran sampai hasil akhir.
+Hasil pengawasan: kuantitas pekerjaan pada keempat ruas sesuai dengan kontrak, dan seluruh pekerjaan fisik selesai sesuai jangka waktu pengawasan. Perencanaan teknis ruas Jl. Mawar dapat dilihat pada halaman Perencanaan Kanstin dan Pedestrian Jalan Mawar .
+
+### Laporan pengawasan
+Laporan ditampilkan untuk dibaca saja. Sampul dan lembar pengesahan tidak ditampilkan, nilai rupiah disamarkan, dan setiap halaman diberi tanda air perusahaan.
+
+---
+
+## Saluran drainase & DPT Jalan Dadali
+
+URL: https://faseltjiptaindonesia.github.io/proyek/saluran-drainase-dpt-jalan-dadali/
+
+### Perencanaan Saluran Drainase dan Dinding Penahan Tanah Jalan Dadali
+Pengelolaan dan Pengembangan Sistem Drainase yang Terhubung Langsung dengan Sungai · Tahun Anggaran 2026
+Data proyek
+- **Lini bisnis:** Perencanaan infrastruktur
+- **Pelaksana:** PT. Fasel Tjipta Indonesia dan tim
+- **Rekanan:** CV. Bardhi Arthadana
+- **Lokasi:** Jl. Dadali dan Jl. Helang, Kota Bogor
+- **Tahun:** 2026
+- **Panjang:** 176,58 m (STA 0+000 s/d 0+176,58)
+- **Gambar:** 21 lembar
+
+### Lingkup perencanaan
+Perencanaan saluran drainase di Jalan Dadali yang terhubung langsung dengan sungai, terbagi dalam tiga ruas pekerjaan berurutan dari pertemuan dengan saluran Jl. Helang sampai saluran eksisting di hilir.
+- STA 0+000 – 0+020,60 (20,60 m): saluran pasangan batu kali dan crossing Jl. Helang miring 45° dengan 7 unit box culvert beton bertulang 100 × 100 cm kelas beban jalan, dilengkapi 2 grill besi 60 × 60 cm dengan pelat logo Kota Bogor.
+- STA 0+020,60 – 0+060,80 (40,20 m): dinding penahan tanah tipe L beton bertulang fc' 25 MPa, 4 segmen @ 10,05 m, tinggi 2,20 m naik ke 2,60 m termasuk krip, tulangan D10 dan Ø8 jarak 200 mm, suling PVC zigzag.
+- STA 0+060,80 – 0+176,58 (115,78 m): lantai beton saluran tebal 15 cm dengan wiremesh M8 di antara dinding batu kali eksisting, 23 segmen dengan siar 1 cm, serta penambalan bagian dinding yang berlubang.
+- Potongan memanjang dan melintang, detail penulangan, bar bending schedule , isometri, dan model tulangan berwarna.
+
+### Gambar perencanaan
+Gambar ditampilkan untuk dilihat saja. Sampul, lembar pengesahan, dan kop gambar asli tidak ditampilkan, diganti kop perusahaan, dan setiap lembar diberi tanda air.
+
+---
+
+## Saluran drainase Jalan BNR
+
+URL: https://faseltjiptaindonesia.github.io/proyek/saluran-drainase-jalan-bnr/
+
+### Perencanaan Pemeliharaan Saluran Drainase Jalan Bogor Nirwana Residence
+Operasi dan Pemeliharaan Sistem Drainase Perkotaan · Tahun Anggaran 2026
+Data proyek
+- **Lini bisnis:** Perencanaan infrastruktur
+- **Pelaksana:** PT. Fasel Tjipta Indonesia dan tim
+- **Rekanan:** CV. Bardhi Arthadana
+- **Subkegiatan:** Operasi dan Pemeliharaan Sistem Drainase Perkotaan
+- **Lokasi:** Kel. Mulyaharja, Kec. Bogor Selatan
+- **Tahun:** 2026
+- **Panjang saluran:** 76,06 m (STA 0+000 s/d 0+076.06)
+- **Gambar:** 23 lembar
+
+### Lingkup perencanaan
+Perencanaan pemeliharaan saluran drainase di Jalan Bogor Nirwana Residence yang terhubung langsung dengan sungai. Saluran eksisting diganti dengan U-ditch beton pracetak, dilengkapi crossing di bawah jalan dan tali air untuk menampung limpasan dari badan jalan.
+- Saluran U-ditch 80 × 80 cm sepanjang 61,66 m (STA 0+000 s/d 0+061.66).
+- Crossing U-ditch 80 × 80 cm dengan tutup HD 80 sepanjang 14,40 m (STA 0+061.66 s/d 0+076.06).
+- Tali air / gutter pipa beton tanpa tulangan Ø30 cm pada 8 titik.
+- Pemasangan decker rumah dengan tutup HD 80 sepanjang 18,50 m, beton tebal 20 cm.
+- Detail pekerjaan tanah, galian perkerasan berbutir dan beton, wiremesh M8, beton tumbuk, serta perspektif 3D.
+
+### Gambar perencanaan
+Gambar ditampilkan untuk dilihat saja. Sampul dan lembar pengesahan tidak ditampilkan, kop gambar diganti kop perusahaan, dan setiap lembar diberi tanda air.
+
+---
+
+## Kanstin & pedestrian Jalan Mawar
+
+URL: https://faseltjiptaindonesia.github.io/proyek/kanstin-pedestrian-jalan-mawar/
+
+### Perencanaan Perbaikan Kanstin dan Pedestrian Jalan Mawar
+Konsultan Perencanaan Perbaikan Kanstin dan Pedestrian Kecamatan Bogor Tengah Paket 1 · Tahun Anggaran 2026
+Data proyek
+- **Lini bisnis:** Perencanaan infrastruktur
+- **Subkegiatan:** Pemeliharaan Berkala Jalan
+- **Tahun:** 2026
+- **Panjang pedestrian:** 90 m (STA 0+000 s/d 0+090)
+- **Gambar:** 15 lembar
+
+### Lingkup perencanaan
+Perencanaan perbaikan kanstin dan pedestrian di Jalan Mawar, termasuk persimpangan dengan Jalan Menteng. Trotoar dirancang sebagai plat beton di atas saluran, dengan permukaan beton dekoratif bermotif blok, jalur pemandu difabel, dan akses perawatan saluran.
+- Kansteen DKI Jumbo 20.30.60 dengan cat hitam-putih, serta kansteen 10.20.40 pada bukaan dan sisi bangunan.
+- Plat lantai trotoar beton fc' 20 MPa di atas bondeks dengan wiremesh M8 dan shear connector.
+- Permukaan stamp concrete pola blok dengan border merah dan tactile 30 × 30 cm fibre composite.
+- Manhole fibre composite 60 × 60 cm dan inlet trotoar pada setiap manhole.
+- Normalisasi saluran di bawah trotoar dan detail ramp pada bukaan.
+
+### Gambar perencanaan
+Gambar ditampilkan untuk dilihat saja. Kop gambar tidak ditampilkan, dan setiap lembar diberi tanda air perusahaan.
+
+---
+
+## Publikasi
+
+URL: https://faseltjiptaindonesia.github.io/publikasi/
+
+### Publikasi Ilmiah
+Hasil kajian teknis yang kami terbitkan terbuka. Semua naskah dapat dibaca, diunduh, dan dikutip melalui DOI-nya.
+
+#### Analisis Perbandingan Kinerja Struktur Rumah Tinggal Dua Lantai Menggunakan Kolom Pipih dan Kolom Persegi Berdasarkan SNI 1726:2019 dan SNI 2847:2019 (Studi Kasus: Kota Bogor)
+
+#### Analisis Penyebab Rumah Tinggal Dua Lantai Berkolom 10×30 cm dan Berpelat Bondek Tidak Runtuh: Kajian Rangka Beton Bertulang dan Tembokan Terkekang Berdasarkan SNI, Peraturan Amerika Serikat, dan Panduan EERI 2011
+
+#### Metode Kerja Perencanaan Pemeliharaan Jalan Perkerasan Lentur Berbasis Integrasi Surface Distress Index, International Roughness Index, dan Indeks Kondisi Perkerasan
+
+#### Strategi Politik Jalur Ganda dalam Pembentukan dan Penegakan Kedaulatan Republik Indonesia 1945–1949: Studi Kasus Maklumat X 1945, Pemerintah Darurat Republik Indonesia, dan Serangan Umum 1 Maret 1949
+Diterbitkan sebagai preprint di Zenodo dengan lisensi CC BY 4.0. Penulis: Fachrizal Abdullah, S.T.
+
+---
+
+# English version
+
+---
+
+## Home
+
+URL: https://faseltjiptaindonesia.github.io/en/
+
+### PT. Fasel Tjipta Indonesia: infrastructure planning and supervision, and design & build of buildings
+From sketch to reality
+A consulting and construction company working in infrastructure planning and supervision, and in building design and construction.
+
+### Working Principles
+
+#### Careful Planning
+Every job starts from field surveys and measured data, so drawings, quantities and budgets can be accounted for.
+
+#### One Team, from Planning to Supervision
+Planning, supervision and design & build are handled by the same team, so the design intent is kept until the building is complete.
+
+#### Grounded in Research
+Our working methods are developed from technical studies published openly with DOIs, and follow Indonesian national standards (SNI) and current regulations.
+
+### Business Lines
+Three fields of work, each handled by experts certified in that field.
+
+#### Infrastructure planning
+Planning of roads, urban drainage and sidewalks, from field surveys to construction-ready tender documents.
+
+#### Infrastructure supervision
+Supervision of road, urban drainage and sidewalk works so that they match the drawings, specifications, schedule and budget.
+
+#### Design & Build
+Design and construction of houses, shophouses, offices and other buildings in a single workflow, from concept to handover.
+Company profile
+PT. Fasel Tjipta Indonesia
+- **Led by:** Ir. Selfin Anugrah Amdani, S.T., M.T.
+- **Entity:** Limited liability company (PT)
+- **Certification:** Active SBU
+- **Experts:** SKK certified
+- **Business lines:** Planning, supervision, design & build
+PT. Fasel Tjipta Indonesia is a consulting and construction company led by Ir. Selfin Anugrah Amdani, S.T., M.T. (bachelor's and master's in engineering from Universitas Trisakti, professional engineer title from Universitas Gadjah Mada), a deep foundation specialist with experience in high-rise building projects.
+
+### Latest Projects
+Drawings and reports are shown with the company watermark.
+
+#### Drainage Channel and Retaining Wall Planning, Jalan Dadali
+Stone masonry channel with a box culvert crossing under Jl. Helang, an L-shaped retaining wall and a concrete channel floor along 176.58 m.
+
+#### Supervision of Kerb and Sidewalk Improvement, Bogor Tengah District, Package 1
+Construction supervision of kerb and sidewalk works on four roads: Jl. Mawar, Jl. Perintis Kemerdekaan, Jl. Mayor Oking and Jl. Salak.
+
+#### Drainage Channel Maintenance Planning, Jalan Bogor Nirwana Residence
+80 × 80 U-ditch channel, road crossing with heavy-duty covers, Ø30 cm concrete pipe gutters and house driveway culverts.
+
+#### Kerb and Sidewalk Improvement Planning, Jalan Mawar
+Kerbs, decorative concrete sidewalk, tactile paving, manholes, inlets and channel desilting along 90 metres.
+All projects
+
+### Latest Publications
+
+#### Analisis Perbandingan Kinerja Struktur Rumah Tinggal Dua Lantai Menggunakan Kolom Pipih dan Kolom Persegi Berdasarkan SNI 1726:2019 dan SNI 2847:2019 (Studi Kasus: Kota Bogor)
+
+#### Analisis Penyebab Rumah Tinggal Dua Lantai Berkolom 10×30 cm dan Berpelat Bondek Tidak Runtuh: Kajian Rangka Beton Bertulang dan Tembokan Terkekang Berdasarkan SNI, Peraturan Amerika Serikat, dan Panduan EERI 2011
+
+#### Metode Kerja Perencanaan Pemeliharaan Jalan Perkerasan Lentur Berbasis Integrasi Surface Distress Index, International Roughness Index, dan Indeks Kondisi Perkerasan
+Show all
+
+### Company Overview
+Infrastructure planning, infrastructure supervision (roads, urban drainage and sidewalks), and design & build of houses, shophouses, offices and other buildings.
+A limited liability company (Perseroan Terbatas) with an active Business Entity Certificate (SBU) and experts holding Work Competency Certificates (SKK).
+Yes. The team's technical studies are published openly as preprints with DOIs and are listed on the Publications page.
+
+---
+
+## About
+
+URL: https://faseltjiptaindonesia.github.io/en/about/
+
+### About Us
+From sketch to reality.
+Company
+- About Us
+- Vision, Mission & Commitment
+- Construction Safety (HSE)
+
+### Company profile
+PT. Fasel Tjipta Indonesia is a consulting and construction company working in infrastructure planning and supervision, and in building design and construction. Its clients include individuals, private companies, state-owned enterprises (BUMN), regional enterprises (BUMD) and government agencies.
+We believe a good building starts with a strong foundation, literally and in the way we work. Every job is handled with a measured engineering approach, in compliance with regulations and transparently, from concept to handover.
+The company holds an active Business Entity Certificate (SBU) and works with experts holding Work Competency Certificates (SKK). The team's technical studies are also published openly as part of its contribution to engineering knowledge.
+
+### Leadership
+Ir. Selfin Anugrah Amdani, S.T., M.T.
+Company Leader
+The company is led by Ir. Selfin Anugrah Amdani, S.T., M.T., who holds a bachelor's (S1) and a master's (S2) degree in engineering from Universitas Trisakti. The professional engineer title (Ir.) was obtained from Universitas Gadjah Mada (UGM).
+The company leader has experience in high-rise building projects with particular expertise in deep foundations , such as driven piles, bored piles and foundation systems for heavily loaded structures. This experience sets the technical standard applied to every job the company takes on, from houses to commercial buildings, as well as in infrastructure planning and supervision.
+
+### Business lines
+- Infrastructure planning : roads, urban drainage and sidewalks.
+- Infrastructure supervision : control of quality, quantities, schedule and handover.
+- Design & build : houses, shophouses, offices and other buildings.
+
+### Working principles
+
+#### Certified experts
+Work is led by experts with an academic background and field experience on large projects.
+
+#### Strong in structures
+Every design is checked from a structural standpoint so buildings are safe, efficient and durable.
+
+#### Documented process
+Site surveys, itemised scopes of work and S-curve schedules are prepared from the start so progress can be measured.
+
+#### One workflow
+Design, permits and construction sit in one workflow, so the design intent is kept until the work is complete.
+
+### How we work
+
+#### Survey
+Measurements, inventory of existing conditions and field data collection.
+
+#### Planning
+Technical analysis, working drawings, specifications and cost estimates.
+
+#### Construction & supervision
+Control of quality, quantities and schedule during construction.
+
+#### Handover
+Inspection of results, documentation and the defects liability period.
+
+### Research and publications
+Our team publishes technical studies openly with DOIs, including work on the structural performance of houses and on road maintenance planning methods. They are listed on the Publications page.
+
+---
+
+## Vision & mission
+
+URL: https://faseltjiptaindonesia.github.io/en/vision-mission/
+
+### Vision, Mission & Commitment
+The direction and principles we hold in every job.
+Company
+- About Us
+- Vision, Mission & Commitment
+- Construction Safety (HSE)
+
+### Vision
+To be a reliable consulting and construction company that delivers safe, functional and high-value buildings.
+
+### Mission
+- To deliver planning and construction that is technically sound and cost-efficient.
+- To apply safety standards and building regulations in every job.
+- To maintain long-term working relationships with clients through honest communication and quality work.
+
+### Commitment
+
+#### Integrity
+Working in line with contracts, data and applicable regulations.
+
+#### Accuracy
+Every figure and drawing can be traced back to its calculation.
+
+#### Safety
+Applying construction safety at every stage of work.
+
+#### Responsibility
+Staying with the work through handover and the defects liability period.
+
+---
+
+## HSE
+
+URL: https://faseltjiptaindonesia.github.io/en/hse/
+
+### Construction Safety (HSE)
+Health, safety and environment as part of work quality.
+Company
+- About Us
+- Vision, Mission & Commitment
+- Construction Safety (HSE)
+
+### Policy
+We see construction safety as part of work quality, not an add-on. In both supervision and design & build work, we follow Minister of Public Works and Housing Regulation No. 10 of 2021 on construction safety management system (SMKK) guidelines.
+
+### On site
+- Checking that the contractor applies its Construction Safety Plan (RKK).
+- Monitoring the use of personal protective equipment and safety signage in work areas.
+- Temporary traffic management for road, drainage and sidewalk works in public spaces.
+- Recording and reporting safety incidents and findings in periodic reports.
+
+### Environment
+We manage leftover materials, keep sites clean, and control dust and standing water during the works, particularly in residential areas and city streets.
+
+---
+
+## Infrastructure planning
+
+URL: https://faseltjiptaindonesia.github.io/en/services/infrastructure-planning/
+
+### Infrastructure planning
+Planning of roads, urban drainage and sidewalks, from field surveys to construction-ready tender documents.
+Business Lines
+- Infrastructure planning
+- Infrastructure supervision
+- Design & Build
+
+### Roads
+- Road condition surveys using the SDI, IRI and PCI methods
+- Selection of treatment: routine maintenance, periodic maintenance, rehabilitation or reconstruction
+- Pavement thickness design in line with the 2024 Indonesian Pavement Design Manual
+- Specifications and construction methods based on the 2025 Bina Marga General Specifications
+
+### Urban drainage
+Drainage planning follows Minister of Public Works Regulation No. 12/PRT/M/2014 on urban drainage systems.
+- Topographic surveys and inventory of existing channels
+- Hydrological analysis: design rainfall, rainfall intensity and design discharge
+- Hydraulic analysis and channel sizing
+- Design of channels, culverts and channel retaining walls
+- Channel maintenance planning: desilting, repair and upgrading
+
+### Sidewalks
+- Planning of sidewalks, kerbs and pedestrian facilities
+- Surface layout, slopes and accessibility for people with disabilities
+- Integration with roadside drainage channels
+
+### Deliverables
+- Inception, interim and final reports in line with the terms of reference
+- Detailed engineering design drawings, bill of quantities, cost estimate and technical specifications
+
+### Research in this field
+Our team developed a maintenance planning method for flexible pavements that integrates SDI, IRI and PCI. The paper is openly published with DOI 10.5281/zenodo.24760319 .
+
+### Frequently Asked Questions
+Planning of roads, urban drainage and sidewalks, from surveys and measurements and technical analysis to detailed design drawings, bill of quantities, cost estimates and technical specifications.
+SDI rates visible surface distress, IRI measures road roughness, and PCI rates pavement condition in more detail per sample unit. Combining all three leads to a better-suited treatment.
+Minister of Public Works Regulation No. 12/PRT/M/2014 on the provision of urban drainage systems.
+
+---
+
+## Infrastructure supervision
+
+URL: https://faseltjiptaindonesia.github.io/en/services/infrastructure-supervision/
+
+### Infrastructure supervision
+Supervision of road, urban drainage and sidewalk works so that they match the drawings, specifications, schedule and budget.
+Business Lines
+- Infrastructure planning
+- Infrastructure supervision
+- Design & Build
+
+### Scope of supervision
+- Review of working drawings, shop drawings and the contractor's method statements
+- Joint initial and final measurements (MC-0 and MC-100) and quantity checks
+- Quality control of materials and finished work against the technical specifications
+- Control of the construction schedule and physical progress
+- Monitoring of construction safety on site
+
+### References
+Supervision follows the contract documents, working drawings and technical specifications, including the Bina Marga General Specifications for road works. Construction safety follows Minister of Public Works and Housing Regulation No. 10 of 2021 on construction safety management systems.
+
+### Reporting
+- Daily, weekly and monthly reports
+- Photo documentation of progress at 0%, 50% and 100%
+- Supporting quantity calculations ( back-up quantities)
+- Final supervision report
+
+### Handover
+Inspection for provisional handover (PHO), monitoring during the defects liability period, and inspection for final handover (FHO).
+
+### Frequently Asked Questions
+Material and workmanship quality, quantities, the construction schedule, conformity with drawings and specifications, and construction safety.
+Joint measurements at the start of the works (MC-0) to align contract quantities with site conditions, and at the end (MC-100) to establish the quantities installed.
+PHO is the provisional handover once the works are 100% complete. FHO is the final handover after the defects liability period ends and all repairs are done.
+
+---
+
+## Design & build
+
+URL: https://faseltjiptaindonesia.github.io/en/services/design-build/
+
+### Design & Build
+Design and construction of houses, shophouses, offices and other buildings in a single workflow, from concept to handover.
+Business Lines
+- Infrastructure planning
+- Infrastructure supervision
+- Design & Build
+
+### Building types
+- Houses
+- Shophouses (ruko)
+- Offices
+- Other buildings, such as warehouses, business premises and public facilities
+
+### One workflow from design to building
+In design & build, planning and construction are carried out by one team. Architectural drawings, structural calculations and the budget are prepared together from the start, so changes on site are kept to a minimum and technical responsibility rests with one party.
+
+### Stages
+- Site survey and collection of space requirements
+- Design concept and 3D rendering
+- Architectural and structural working drawings, and a cost estimate
+- Technical documents for the Building Approval (PBG) through the SIMBG system
+- Construction with quality and schedule control
+- Building handover and defects liability period
+
+### Technical standards
+Structural calculations follow SNI 2847:2019 for structural concrete, SNI 1726:2019 for earthquake resistance and SNI 1727:2020 for minimum design loads.
+
+### Frequently Asked Questions
+A delivery method in which design and construction are carried out by one party, so planning, budget and construction are connected from the start.
+Houses, shophouses, offices and other buildings such as warehouses, business premises and public facilities.
+Yes. Architectural and structural drawings are prepared as the technical documents submitted through SIMBG to obtain the Building Approval (PBG).
+
+---
+
+## Projects
+
+URL: https://faseltjiptaindonesia.github.io/en/projects/
+
+### Projects
+Company project history.
+
+#### Drainage Channel and Retaining Wall Planning, Jalan Dadali
+Stone masonry channel with a box culvert crossing under Jl. Helang, an L-shaped retaining wall and a concrete channel floor along 176.58 m.
+
+#### Supervision of Kerb and Sidewalk Improvement, Bogor Tengah District, Package 1
+Construction supervision of kerb and sidewalk works on four roads: Jl. Mawar, Jl. Perintis Kemerdekaan, Jl. Mayor Oking and Jl. Salak.
+
+#### Drainage Channel Maintenance Planning, Jalan Bogor Nirwana Residence
+80 × 80 U-ditch channel, road crossing with heavy-duty covers, Ø30 cm concrete pipe gutters and house driveway culverts.
+
+#### Kerb and Sidewalk Improvement Planning, Jalan Mawar
+Planning of kerbs, decorative concrete sidewalk, tactile paving, manholes, inlets and channel desilting along 90 metres.
+
+#### Certificate of Occupancy (SLF) Technical Assessment, Aston Bogor Hotel & Resort, Towers A–D
+Fitness-for-use inspection of four hotel towers as the basis for the Certificate of Occupancy (Sertifikat Laik Fungsi) application.
+
+---
+
+## Bogor Tengah kerb & sidewalk supervision
+
+URL: https://faseltjiptaindonesia.github.io/en/projects/bogor-tengah-curb-and-sidewalk-supervision/
+
+### Supervision of Kerb and Sidewalk Improvement, Bogor Tengah District, Package 1
+Supervision consultancy · Periodic road maintenance · Fiscal year 2026
+Project data
+- **Business line:** Infrastructure supervision
+- **Carried out by:** PT. Fasel Tjipta Indonesia and team
+- **Partner:** PT Harsa Geo Survey
+- **Programme:** Periodic road maintenance
+- **Roads:** Jl. Mawar, Jl. Perintis Kemerdekaan, Jl. Mayor Oking, Jl. Salak
+- **Year:** 2026
+- **Duration:** 60 calendar days
+- **Document:** Final report, 60 pages
+
+### Supervision scope
+Construction supervision of kerb and sidewalk improvement on four roads in Bogor Tengah District. The treatment was the same on all four roads: the existing sidewalk was removed, kerbs were replaced with DKI jumbo precast kerbs 20.30.60, and the sidewalk was rebuilt with a concrete slab, decorative concrete surface and tactile guidance path.
+- Arithmetic check of the contract documents and a reasonableness test of every work item quantity.
+- Comparison of contract quantities with the as-built drawings of Jl. Mawar and Jl. Salak.
+- Weekly progress and schedule monitoring for each road.
+- Acceptance criteria per work type, concrete quality, and occupational health and safety.
+- Documentation of 74 selected photos linked to work items, from demolition to final result.
+Result: work quantities on all four roads matched the contract, and all physical works were completed within the supervision period. The technical design for Jl. Mawar is shown on the Jalan Mawar kerb and sidewalk planning page.
+
+### Supervision report
+The report is shown for reading only. The cover and approval sheet are not shown, rupiah amounts are masked, and every page carries the company watermark. The report is written in Indonesian.
+
+---
+
+## Jalan Dadali drainage & retaining wall
+
+URL: https://faseltjiptaindonesia.github.io/en/projects/jalan-dadali-drainage-and-retaining-wall/
+
+### Drainage Channel and Retaining Wall Planning, Jalan Dadali
+Management and development of drainage connected directly to rivers · Fiscal year 2026
+Project data
+- **Business line:** Infrastructure planning
+- **Carried out by:** PT. Fasel Tjipta Indonesia and team
+- **Partner:** CV. Bardhi Arthadana
+- **Location:** Jl. Dadali and Jl. Helang, Bogor
+- **Year:** 2026
+- **Length:** 176.58 m (STA 0+000 to 0+176.58)
+- **Drawings:** 21 sheets
+
+### Planning scope
+Planning of the drainage channel along Jalan Dadali, which connects directly to a river, in three consecutive reaches from the junction with the Jl. Helang channel to the existing downstream channel.
+- STA 0+000 – 0+020.60 (20.60 m): stone masonry channel and a 45° skew crossing under Jl. Helang with 7 heavy-duty 100 × 100 cm reinforced concrete box culvert units, plus 2 steel grills of 60 × 60 cm with a Bogor City emblem plate.
+- STA 0+020.60 – 0+060.80 (40.20 m): L-shaped reinforced concrete retaining wall, fc' 25 MPa, 4 segments of 10.05 m, height rising from 2.20 m to 2.60 m including the kerb, D10 and Ø8 bars at 200 mm, staggered PVC weep holes.
+- STA 0+060.80 – 0+176.58 (115.78 m): 15 cm concrete channel floor with M8 wire mesh between the existing stone walls, 23 segments with 1 cm joints, and patching of damaged wall sections.
+- Long and cross sections, reinforcement details, bar bending schedule, isometrics and colour reinforcement models.
+
+### Planning drawings
+Drawings are shown for viewing only. The cover, approval sheet and original title block are not shown and are replaced with the company header, and every sheet carries the company watermark. Drawing annotations are in Indonesian.
+
+---
+
+## Jalan BNR drainage channel
+
+URL: https://faseltjiptaindonesia.github.io/en/projects/bnr-road-drainage-channel/
+
+### Drainage Channel Maintenance Planning, Jalan Bogor Nirwana Residence
+Urban drainage operation and maintenance · Fiscal year 2026
+Project data
+- **Business line:** Infrastructure planning
+- **Carried out by:** PT. Fasel Tjipta Indonesia and team
+- **Partner:** CV. Bardhi Arthadana
+- **Programme:** Urban drainage operation and maintenance
+- **Location:** Mulyaharja, South Bogor
+- **Year:** 2026
+- **Channel length:** 76.06 m (STA 0+000 to 0+076.06)
+- **Drawings:** 23 sheets
+
+### Planning scope
+Maintenance planning for the drainage channel along Jalan Bogor Nirwana Residence, which discharges directly into a river. The existing channel is replaced with precast concrete U-ditches, with a crossing under the road and gutters that collect runoff from the carriageway.
+- 80 × 80 cm U-ditch channel, 61.66 m long (STA 0+000 to 0+061.66).
+- 80 × 80 cm U-ditch crossing with HD 80 covers, 14.40 m long (STA 0+061.66 to 0+076.06).
+- Unreinforced Ø30 cm concrete pipe gutters at 8 points.
+- House driveway culverts with HD 80 covers, 18.50 m long, 20 cm concrete.
+- Earthworks, granular and concrete pavement excavation, M8 wire mesh, lean concrete, and 3D views.
+
+### Planning drawings
+Drawings are shown for viewing only. The cover and approval sheet are not shown, the title block is replaced with the company header, and every sheet carries the company watermark. Drawing annotations are in Indonesian.
+
+---
+
+## Jalan Mawar kerb & sidewalk
+
+URL: https://faseltjiptaindonesia.github.io/en/projects/jalan-mawar-curb-and-sidewalk/
+
+### Kerb and Sidewalk Improvement Planning, Jalan Mawar
+Planning consultancy for kerb and sidewalk improvement, Bogor Tengah District, Package 1 · Fiscal year 2026
+Project data
+- **Business line:** Infrastructure planning
+- **Programme:** Periodic road maintenance
+- **Year:** 2026
+- **Sidewalk length:** 90 m (STA 0+000 to 0+090)
+- **Drawings:** 15 sheets
+
+### Planning scope
+Planning of kerb and sidewalk improvements on Jalan Mawar, including the junction with Jalan Menteng. The sidewalk is designed as a concrete deck over the drainage channel, with a block-patterned decorative concrete surface, a guidance path for people with disabilities and maintenance access to the channel.
+- DKI jumbo kerbs 20.30.60 painted black and white, and 10.20.40 kerbs at openings and along the building side.
+- Concrete sidewalk deck, fc' 20 MPa, on steel decking with M8 wire mesh and shear connectors.
+- Block-pattern stamped concrete with a red border and 30 × 30 cm fibre-composite tactile tiles.
+- 60 × 60 cm fibre-composite manholes with a sidewalk inlet at each manhole.
+- Desilting of the channel beneath the sidewalk and ramp details at openings.
+
+### Planning drawings
+Drawings are shown for viewing only. Title blocks are not shown, and every sheet carries the company watermark. Drawing annotations are in Indonesian.
+
+---
+
+## Publications
+
+URL: https://faseltjiptaindonesia.github.io/en/publications/
+
+### Research Publications
+Technical studies we publish openly. All papers can be read, downloaded and cited through their DOIs. The papers are written in Indonesian.
+
+#### Analisis Perbandingan Kinerja Struktur Rumah Tinggal Dua Lantai Menggunakan Kolom Pipih dan Kolom Persegi Berdasarkan SNI 1726:2019 dan SNI 2847:2019 (Studi Kasus: Kota Bogor)
+
+#### Analisis Penyebab Rumah Tinggal Dua Lantai Berkolom 10×30 cm dan Berpelat Bondek Tidak Runtuh: Kajian Rangka Beton Bertulang dan Tembokan Terkekang Berdasarkan SNI, Peraturan Amerika Serikat, dan Panduan EERI 2011
+
+#### Metode Kerja Perencanaan Pemeliharaan Jalan Perkerasan Lentur Berbasis Integrasi Surface Distress Index, International Roughness Index, dan Indeks Kondisi Perkerasan
+
+#### Strategi Politik Jalur Ganda dalam Pembentukan dan Penegakan Kedaulatan Republik Indonesia 1945–1949: Studi Kasus Maklumat X 1945, Pemerintah Darurat Republik Indonesia, dan Serangan Umum 1 Maret 1949
+Published as preprints on Zenodo under the CC BY 4.0 licence. Author: Fachrizal Abdullah, S.T.

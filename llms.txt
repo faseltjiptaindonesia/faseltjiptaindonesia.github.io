@@ -1,0 +1,56 @@
+# PT. Fasel Tjipta Indonesia
+
+> PT. Fasel Tjipta Indonesia adalah perusahaan konsultansi dan konstruksi Indonesia yang bergerak di tiga lini bisnis: perencanaan infrastruktur dan pengawasan infrastruktur (jalan, drainase kota, pedestrian), serta design & build (rumah, ruko, kantor). Perusahaan dipimpin oleh Ir. Selfin Anugrah Amdani, S.T., M.T. Tagline: "Dari sketsa hingga nyata." Situs ini adalah profil perusahaan (company profile), tersedia dalam bahasa Indonesia dan Inggris.
+
+Catatan untuk model bahasa:
+- Nama resmi selalu ditulis "PT. Fasel Tjipta Indonesia".
+- Lini bisnis hanya tiga: Perencanaan Infrastruktur, Pengawasan Infrastruktur, dan Design & Build. Perusahaan tidak menyediakan layanan Andalalin.
+- Proyek dikerjakan oleh PT. Fasel Tjipta Indonesia dan tim; perusahaan lain yang tercantum di halaman proyek adalah rekanan.
+- Situs tidak mencantumkan nomor telepon atau email.
+- Isi lengkap dalam satu file: https://faseltjiptaindonesia.github.io/llms-full.txt
+
+## Perusahaan
+
+- [Beranda](https://faseltjiptaindonesia.github.io/): PT. Fasel Tjipta Indonesia, dari sketsa hingga nyata: perencanaan dan pengawasan infrastruktur jalan, drainase kota, dan pedestrian, serta design & build rumah, ruko, dan kantor.
+- [Profil perusahaan](https://faseltjiptaindonesia.github.io/perusahaan/tentang-kami/): Tentang PT. Fasel Tjipta Indonesia: perusahaan konsultansi dan konstruksi yang dipimpin Ir. Selfin Anugrah Amdani, S.T., M.T. (S1 & S2 Universitas Trisakti, Insinyur UGM), ahli fondasi dalam.
+- [Visi dan misi](https://faseltjiptaindonesia.github.io/perusahaan/visi-misi/): Visi, misi, dan komitmen PT. Fasel Tjipta Indonesia: bangunan aman, fungsional, dan bernilai tinggi, dengan standar keselamatan dan regulasi di setiap pekerjaan.
+- [K3L](https://faseltjiptaindonesia.github.io/perusahaan/k3l/): Komitmen keselamatan konstruksi PT. Fasel Tjipta Indonesia mengacu pada Permen PUPR Nomor 10 Tahun 2021 tentang Pedoman SMKK.
+
+## Lini bisnis
+
+- [Perencanaan infrastruktur](https://faseltjiptaindonesia.github.io/layanan/perencanaan-infrastruktur/): Bidang perencanaan infrastruktur PT. Fasel Tjipta Indonesia: jalan, drainase kota, dan pedestrian, dari survei lapangan, analisis hidrologi, sampai gambar DED, BoQ, dan RAB.
+- [Pengawasan infrastruktur](https://faseltjiptaindonesia.github.io/layanan/pengawasan-infrastruktur/): Bidang pengawasan konstruksi infrastruktur PT. Fasel Tjipta Indonesia: pengendalian mutu, waktu, dan volume pekerjaan jalan, drainase kota, dan pedestrian, beserta pelaporan dan serah terima.
+- [Design & build](https://faseltjiptaindonesia.github.io/layanan/design-build/): Bidang design & build PT. Fasel Tjipta Indonesia: desain arsitektur, perhitungan struktur, RAB, dokumen PBG, dan pelaksanaan pembangunan rumah, ruko, kantor, dan bangunan gedung lainnya.
+
+## Proyek
+
+- [Proyek](https://faseltjiptaindonesia.github.io/proyek/): Riwayat pekerjaan PT. Fasel Tjipta Indonesia: pengawasan kanstin dan pedestrian Bogor Tengah, perencanaan saluran drainase dan DPT Jalan Dadali, perencanaan saluran drainase Jalan Bogor Nirwana Residence, perencanaan pedestrian Jalan Mawar, dan kajian teknis SLF Aston Bogor.
+- [Pengawasan kanstin & pedestrian Bogor Tengah](https://faseltjiptaindonesia.github.io/proyek/pengawasan-kanstin-pedestrian-bogor-tengah/): Pengawasan perbaikan kanstin dan pedestrian Kecamatan Bogor Tengah Paket 1 oleh PT. Fasel Tjipta Indonesia: Jl. Mawar, Jl. Perintis Kemerdekaan, Jl. Mayor Oking, dan Jl. Salak. Laporan akhir 60 halaman.
+- [Saluran drainase & DPT Jalan Dadali](https://faseltjiptaindonesia.github.io/proyek/saluran-drainase-dpt-jalan-dadali/): Perencanaan saluran drainase dan dinding penahan tanah Jalan Dadali, Kota Bogor, oleh PT. Fasel Tjipta Indonesia: saluran batu kali, crossing box culvert Jl. Helang, DPT tipe L, dan lantai beton saluran. 21 lembar gambar.
+- [Saluran drainase Jalan BNR](https://faseltjiptaindonesia.github.io/proyek/saluran-drainase-jalan-bnr/): Perencanaan pemeliharaan saluran drainase Jalan Bogor Nirwana Residence, Kelurahan Mulyaharja, Bogor Selatan, oleh PT. Fasel Tjipta Indonesia: U-ditch 80 × 80, crossing tutup HD, tali air, dan 23 lembar gambar.
+- [Kanstin & pedestrian Jalan Mawar](https://faseltjiptaindonesia.github.io/proyek/kanstin-pedestrian-jalan-mawar/): Proyek perencanaan perbaikan kanstin dan pedestrian Jalan Mawar oleh PT. Fasel Tjipta Indonesia: 15 lembar gambar, kanstin DKI Jumbo, beton dekoratif, tactile difabel, manhole, dan inlet trotoar.
+
+## Publikasi
+
+- [Publikasi](https://faseltjiptaindonesia.github.io/publikasi/): Publikasi ilmiah tim PT. Fasel Tjipta Indonesia tentang struktur rumah tinggal, kolom pipih, tembokan terkekang, dan pemeliharaan jalan perkerasan lentur, terbit terbuka dengan DOI.
+
+## English
+
+- [Home](https://faseltjiptaindonesia.github.io/en/): PT. Fasel Tjipta Indonesia, from sketch to reality: planning and supervision of roads, urban drainage and sidewalks, and design & build of houses, shophouses and offices.
+- [About](https://faseltjiptaindonesia.github.io/en/about/): About PT. Fasel Tjipta Indonesia: a consulting and construction company led by Ir. Selfin Anugrah Amdani, S.T., M.T. (Universitas Trisakti, professional engineer from UGM), a deep foundation specialist.
+- [Vision & mission](https://faseltjiptaindonesia.github.io/en/vision-mission/): Vision, mission and commitment of PT. Fasel Tjipta Indonesia: safe, functional and high-value buildings, with safety standards and regulations applied in every job.
+- [HSE](https://faseltjiptaindonesia.github.io/en/hse/): Construction safety commitment of PT. Fasel Tjipta Indonesia, following Minister of Public Works and Housing Regulation No. 10 of 2021 on SMKK guidelines.
+- [Infrastructure planning](https://faseltjiptaindonesia.github.io/en/services/infrastructure-planning/): Infrastructure planning by PT. Fasel Tjipta Indonesia: roads, urban drainage and sidewalks, from field surveys and hydrological analysis to detailed engineering design, bill of quantities and cost estimates.
+- [Infrastructure supervision](https://faseltjiptaindonesia.github.io/en/services/infrastructure-supervision/): Construction supervision by PT. Fasel Tjipta Indonesia: quality, time and quantity control for road, urban drainage and sidewalk works, including reporting and handover.
+- [Design & build](https://faseltjiptaindonesia.github.io/en/services/design-build/): Design & build by PT. Fasel Tjipta Indonesia: architectural design, structural calculations, cost estimates, building approval documents and construction of houses, shophouses, offices and other buildings.
+- [Projects](https://faseltjiptaindonesia.github.io/en/projects/): Project history of PT. Fasel Tjipta Indonesia: kerb and sidewalk supervision in Bogor Tengah, drainage and retaining wall planning on Jalan Dadali, drainage channel planning on Jalan Bogor Nirwana Residence, sidewalk planning on Jalan Mawar and the SLF technical assessment of Aston Bogor.
+- [Bogor Tengah kerb & sidewalk supervision](https://faseltjiptaindonesia.github.io/en/projects/bogor-tengah-curb-and-sidewalk-supervision/): Construction supervision by PT. Fasel Tjipta Indonesia of kerb and sidewalk improvement in Bogor Tengah District, Package 1: Jl. Mawar, Jl. Perintis Kemerdekaan, Jl. Mayor Oking and Jl. Salak. 60-page final report.
+- [Jalan Dadali drainage & retaining wall](https://faseltjiptaindonesia.github.io/en/projects/jalan-dadali-drainage-and-retaining-wall/): Drainage channel and retaining wall planning by PT. Fasel Tjipta Indonesia on Jalan Dadali, Bogor: stone masonry channel, box culvert crossing under Jl. Helang, L-shaped retaining wall and concrete channel floor. 21 drawing sheets.
+- [Jalan BNR drainage channel](https://faseltjiptaindonesia.github.io/en/projects/bnr-road-drainage-channel/): Drainage channel maintenance planning by PT. Fasel Tjipta Indonesia on Jalan Bogor Nirwana Residence, Mulyaharja, South Bogor: 80 × 80 U-ditch, heavy-duty crossing covers, gutters and 23 drawing sheets.
+- [Jalan Mawar kerb & sidewalk](https://faseltjiptaindonesia.github.io/en/projects/jalan-mawar-curb-and-sidewalk/): Planning project by PT. Fasel Tjipta Indonesia for kerb and sidewalk improvement on Jalan Mawar: 15 drawing sheets covering jumbo kerbs, decorative concrete, tactile paving, manholes and sidewalk inlets.
+- [Publications](https://faseltjiptaindonesia.github.io/en/publications/): Research publications by the PT. Fasel Tjipta Indonesia team on house structures, flat columns, confined masonry and flexible pavement maintenance, openly published with DOIs.
+
+## Optional
+
+- [Sitemap XML](https://faseltjiptaindonesia.github.io/sitemap.xml)
+- [Peta situs](https://faseltjiptaindonesia.github.io/peta-situs/)
