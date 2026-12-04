@@ -5,6 +5,7 @@ const b=h.querySelector('.burger');
 b.addEventListener('click',()=>{const o=h.classList.toggle('menu-open');b.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''});
 h.querySelectorAll('.dd>button').forEach(t=>t.addEventListener('click',()=>{const li=t.parentElement,o=!li.classList.contains('open');h.querySelectorAll('.dd.open').forEach(x=>{x.classList.remove('open');x.firstElementChild.setAttribute('aria-expanded','false')});if(o){li.classList.add('open');t.setAttribute('aria-expanded','true')}}));
 document.addEventListener('click',ev=>{if(!h.contains(ev.target))h.querySelectorAll('.dd.open').forEach(x=>x.classList.remove('open'))});
+document.querySelectorAll('header a[href$="perusahaan/k3l/"],header a[href$="en/hse/"],.snav a[href$="perusahaan/k3l/"],.snav a[href$="en/hse/"],footer a[href$="perusahaan/k3l/"],footer a[href$="en/hse/"]').forEach(a=>{const li=a.closest('li');if(!li||li.parentElement.querySelector('a[href$="perusahaan/legalitas/"],a[href$="en/legal/"]'))return;const h=a.getAttribute('href'),en=/en\/hse\/$/.test(h),n=li.cloneNode(true),x=n.querySelector('a');x.setAttribute('href',en?h.replace(/hse\/$/,'legal/'):h.replace(/k3l\/$/,'legalitas/'));x.removeAttribute('aria-current');x.textContent=en?'Legal Documents':'Legalitas Perusahaan';li.after(n)});
 const V=document.getElementById('viewer');
 if(V&&window.SHEETS){
  const S=window.SHEETS,img=V.querySelector('.vimg'),cap=V.querySelector('.vcap');let k=0;
