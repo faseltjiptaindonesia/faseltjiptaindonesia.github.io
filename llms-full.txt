@@ -457,6 +457,10 @@ URL: https://faseltjiptaindonesia.github.io/publikasi/
 ### Publikasi Ilmiah
 Hasil kajian teknis yang kami terbitkan terbuka. Semua naskah dapat dibaca, diunduh, dan dikutip melalui DOI-nya.
 
+#### Atlas Peta Kontur Topografi dan Jaringan Jalan & Saluran Kota Bogor: Kota, 6 Kecamatan, dan 68 Kelurahan (Kertas A0)
+
+#### Tata Cara Perhitungan Dimensi Saluran Drainase agar Air Tidak Meluap: Studi Kasus Kota Bogor
+
 #### Analisis Perbandingan Kinerja Struktur Rumah Tinggal Dua Lantai Menggunakan Kolom Pipih dan Kolom Persegi Berdasarkan SNI 1726:2019 dan SNI 2847:2019 (Studi Kasus: Kota Bogor)
 
 #### Analisis Penyebab Rumah Tinggal Dua Lantai Berkolom 10×30 cm dan Berpelat Bondek Tidak Runtuh: Kajian Rangka Beton Bertulang dan Tembokan Terkekang Berdasarkan SNI, Peraturan Amerika Serikat, dan Panduan EERI 2011
@@ -464,7 +468,8 @@ Hasil kajian teknis yang kami terbitkan terbuka. Semua naskah dapat dibaca, diun
 #### Metode Kerja Perencanaan Pemeliharaan Jalan Perkerasan Lentur Berbasis Integrasi Surface Distress Index, International Roughness Index, dan Indeks Kondisi Perkerasan
 
 #### Strategi Politik Jalur Ganda dalam Pembentukan dan Penegakan Kedaulatan Republik Indonesia 1945–1949: Studi Kasus Maklumat X 1945, Pemerintah Darurat Republik Indonesia, dan Serangan Umum 1 Maret 1949
-Diterbitkan sebagai preprint di Zenodo dengan lisensi CC BY 4.0. Penulis: Fachrizal Abdullah, S.T.
+Diterbitkan di Zenodo dengan lisensi CC BY 4.0. Penulis: Fachrizal Abdullah, S.T.
+Profil Google Scholar: Fachrizal Abdullah
 
 ---
 
@@ -925,6 +930,10 @@ URL: https://faseltjiptaindonesia.github.io/en/publications/
 ### Research Publications
 Technical studies we publish openly. All papers can be read, downloaded and cited through their DOIs. The papers are written in Indonesian.
 
+#### Atlas Peta Kontur Topografi dan Jaringan Jalan & Saluran Kota Bogor: Kota, 6 Kecamatan, dan 68 Kelurahan (Kertas A0)
+
+#### Tata Cara Perhitungan Dimensi Saluran Drainase agar Air Tidak Meluap: Studi Kasus Kota Bogor
+
 #### Analisis Perbandingan Kinerja Struktur Rumah Tinggal Dua Lantai Menggunakan Kolom Pipih dan Kolom Persegi Berdasarkan SNI 1726:2019 dan SNI 2847:2019 (Studi Kasus: Kota Bogor)
 
 #### Analisis Penyebab Rumah Tinggal Dua Lantai Berkolom 10×30 cm dan Berpelat Bondek Tidak Runtuh: Kajian Rangka Beton Bertulang dan Tembokan Terkekang Berdasarkan SNI, Peraturan Amerika Serikat, dan Panduan EERI 2011
@@ -932,4 +941,5 @@ Technical studies we publish openly. All papers can be read, downloaded and cite
 #### Metode Kerja Perencanaan Pemeliharaan Jalan Perkerasan Lentur Berbasis Integrasi Surface Distress Index, International Roughness Index, dan Indeks Kondisi Perkerasan
 
 #### Strategi Politik Jalur Ganda dalam Pembentukan dan Penegakan Kedaulatan Republik Indonesia 1945–1949: Studi Kasus Maklumat X 1945, Pemerintah Darurat Republik Indonesia, dan Serangan Umum 1 Maret 1949
-Published as preprints on Zenodo under the CC BY 4.0 licence. Author: Fachrizal Abdullah, S.T.
+Published on Zenodo under the CC BY 4.0 licence. Author: Fachrizal Abdullah, S.T.
+Google Scholar profile: Fachrizal Abdullah
