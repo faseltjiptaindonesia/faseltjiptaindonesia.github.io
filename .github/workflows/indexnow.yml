@@ -1,0 +1,46 @@
+# Memberi tahu mesin pencari peserta IndexNow (Bing, Yandex, dll.) setiap ada halaman baru.
+# Google tidak memakai IndexNow; Google membaca sitemap.xml yang sudah terdaftar di Search Console.
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ['sitemap.xml']
+permissions:
+  contents: read
+jobs:
+  kirim:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Cari URL baru di sitemap
+        id: url
+        env:
+          SEBELUM: ${{ github.event.before }}
+        run: |
+          # Bandingkan dengan kondisi sebelum push (bukan hanya HEAD~1),
+          # supaya push berisi beberapa commit tetap terdeteksi.
+          if [ -z "$SEBELUM" ] || [ "$SEBELUM" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "$SEBELUM" 2>/dev/null; then SEBELUM=HEAD~1; fi
+          grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's/<[^>]*>//g' | sort > baru.txt
+          (git show "$SEBELUM":sitemap.xml 2>/dev/null || true) | grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g' | sort > lama.txt
+          comm -23 baru.txt lama.txt > kirim.txt
+          if [ -s kirim.txt ]; then echo "https://faseltjiptaindonesia.github.io/" >> kirim.txt; fi
+          echo "jumlah=$(wc -l < kirim.txt)" >> "$GITHUB_OUTPUT"
+          cat kirim.txt
+      - name: Tunggu pemasangan GitHub Pages
+        if: steps.url.outputs.jumlah != '0'
+        run: sleep 120
+      - name: Kirim ke IndexNow
+        if: steps.url.outputs.jumlah != '0'
+        run: |
+          KEY=99d87bea27faf3698fafa24c37cc29ec
+          python3 - "$KEY" <<'PY'
+          import json,sys,urllib.request
+          key=sys.argv[1]
+          urls=[l.strip() for l in open('kirim.txt') if l.strip()]
+          body=json.dumps({"host":"faseltjiptaindonesia.github.io","key":key,"keyLocation":f"https://faseltjiptaindonesia.github.io/{key}.txt","urlList":urls}).encode()
+          req=urllib.request.Request("https://api.indexnow.org/indexnow",data=body,headers={"Content-Type":"application/json; charset=utf-8"})
+          with urllib.request.urlopen(req) as r:
+              print("IndexNow:",r.status,"untuk",len(urls),"URL")
+          PY
