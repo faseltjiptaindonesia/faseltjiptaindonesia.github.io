@@ -1,0 +1,191 @@
+{
+ "target_total": 2000,
+ "kata_kunci_utama": [
+  {
+   "kata_kunci": "pengadaan langsung jasa konsultansi",
+   "kelompok": "Pengadaan",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "kak konsultan pengawas jalan",
+   "kelompok": "Pengadaan",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "contoh kak konsultan perencanaan drainase",
+   "kelompok": "Pengadaan",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "cara menyusun hps jasa konsultansi",
+   "kelompok": "Pengadaan",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "billing rate tenaga ahli konsultan",
+   "kelompok": "Pengadaan",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "syarat sbu konsultan perencanaan",
+   "kelompok": "Pengadaan",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "kualifikasi konsultan pengawas",
+   "kelompok": "Pengadaan",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "metodologi konsultan pengawas jalan",
+   "kelompok": "Pengadaan",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "tugas konsultan pengawas",
+   "kelompok": "Teknis",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "laporan bulanan konsultan pengawas",
+   "kelompok": "Teknis",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "spesifikasi teknis saluran drainase",
+   "kelompok": "Teknis",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "standar trotoar pupr",
+   "kelompok": "Teknis",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "ukuran kanstin jalan",
+   "kelompok": "Teknis",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "tebal perkerasan jalan lingkungan",
+   "kelompok": "Teknis",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "perhitungan dimensi saluran drainase",
+   "kelompok": "Teknis",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "rumus debit saluran",
+   "kelompok": "Teknis",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "jenis perkerasan jalan",
+   "kelompok": "Teknis",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "dokumen ded adalah",
+   "kelompok": "Teknis",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "tahapan perencanaan jalan",
+   "kelompok": "Teknis",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "cara mendapatkan skk ahli muda",
+   "kelompok": "Karir",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "jenjang skk teknik sipil",
+   "kelompok": "Karir",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "lowongan tenaga ahli konsultan",
+   "kelompok": "Karir",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "freelance tenaga ahli sipil",
+   "kelompok": "Karir",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "skk ahli muda teknik jalan",
+   "kelompok": "Karir",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "pt fasel tjipta indonesia",
+   "kelompok": "Perusahaan",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "fasel tjipta",
+   "kelompok": "Perusahaan",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "konsultan pengawas drainase kota bogor",
+   "kelompok": "Perusahaan",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "konsultan perencanaan pedestrian bogor",
+   "kelompok": "Perusahaan",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "konsultan perencanaan jalan",
+   "kelompok": "Perusahaan",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "konsultan perencanaan bangunan gedung",
+   "kelompok": "Perusahaan",
+   "status": "planned",
+   "slug": null
+  },
+  {
+   "kata_kunci": "tugas konsultan perencanaan",
+   "kelompok": "Perusahaan",
+   "status": "planned",
+   "slug": null
+  }
+ ]
+}

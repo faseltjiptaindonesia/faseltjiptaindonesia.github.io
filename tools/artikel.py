@@ -13,7 +13,7 @@ Format draf JSON:
   "deskripsi": "Meta description 120-160 karakter.",
   "kata_kunci": "dimensi saluran drainase",                 # wajib muncul di judul/seo_title, paragraf pembuka, dan satu <h2>
   "kategori": "Drainase",                                   # Jalan | Drainase | Pedestrian | Pengawasan | Perencanaan | Design & Build | Bangunan Gedung | Manajemen Proyek
-  "isi_html": "<p>...</p><h2>...</h2>...",                  # tanpa <h1>; minimal 3 <h2>; 900-1600 kata
+  "isi_html": "<p>...</p><h2>...</h2>...",                  # tanpa <h1>; minimal 4 <h2>; 1000-2500 kata
   "faq": [{"q": "...", "a": "..."}],                       # opsional, 2-5 butir
   "rujukan": [{"judul": "...", "url": "https://..."}]      # minimal 2 sumber resmi/jurnal
 }
@@ -85,11 +85,11 @@ def periksa(a, daftar):
     if "<h1" in a["isi_html"].lower():
         s.append("isi_html tidak boleh memuat <h1>")
     h2 = re.findall(r"<h2[^>]*>(.*?)</h2>", a["isi_html"], re.S | re.I)
-    if len(h2) < 3:
-        s.append(f"minimal 3 <h2> (ada {len(h2)})")
+    if len(h2) < 4:
+        s.append(f"minimal 4 <h2> (ada {len(h2)})")
     kata = len(teks(a["isi_html"]).split())
-    if not 900 <= kata <= 1700:
-        s.append(f"isi {kata} kata (900-1700)")
+    if not 1000 <= kata <= 2500:
+        s.append(f"isi {kata} kata (1000-2500)")
     kk = a["kata_kunci"].lower()
     judul_all = (a["judul"] + " " + a.get("seo_title", "")).lower()
     if kk not in judul_all:
