@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perhitungan Dimensi Saluran Drainase: Langkah dan Contoh | PT. Fasel Tjipta Indonesia</title>
+<meta name="description" content="Perhitungan dimensi saluran drainase langkah demi langkah: rumus Manning, nilai n, batas kecepatan, tinggi jagaan, penampang ekonomis, dan contoh saluran beton.">
+<link rel="canonical" href="https://faseltjiptaindonesia.github.io/artikel/perhitungan-dimensi-saluran-drainase/">
+<link rel="alternate" hreflang="id" href="https://faseltjiptaindonesia.github.io/artikel/perhitungan-dimensi-saluran-drainase/">
+<link rel="alternate" hreflang="x-default" href="https://faseltjiptaindonesia.github.io/artikel/perhitungan-dimensi-saluran-drainase/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="PT. Fasel Tjipta Indonesia">
+<meta property="og:title" content="Perhitungan Dimensi Saluran Drainase: Langkah dan Contoh | PT. Fasel Tjipta Indonesia">
+<meta property="og:description" content="Perhitungan dimensi saluran drainase langkah demi langkah: rumus Manning, nilai n, batas kecepatan, tinggi jagaan, penampang ekonomis, dan contoh saluran beton.">
+<meta property="og:url" content="https://faseltjiptaindonesia.github.io/artikel/perhitungan-dimensi-saluran-drainase/">
+<meta property="og:image" content="https://faseltjiptaindonesia.github.io/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" href="../../favicon-48.png" type="image/png" sizes="48x48">
+<link rel="icon" href="../../favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="../../favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta name="theme-color" content="#121212">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css?v=9">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://faseltjiptaindonesia.github.io/#org", "name": "PT. Fasel Tjipta Indonesia", "url": "https://faseltjiptaindonesia.github.io/", "logo": {"@type": "ImageObject", "url": "https://faseltjiptaindonesia.github.io/assets/logo-square.png"}}, {"@type": "Article", "headline": "Perhitungan Dimensi Saluran Drainase dengan Rumus Manning dan Contohnya", "description": "Perhitungan dimensi saluran drainase langkah demi langkah: rumus Manning, nilai n, batas kecepatan, tinggi jagaan, penampang ekonomis, dan contoh saluran beton.", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "inLanguage": "id-ID", "mainEntityOfPage": "https://faseltjiptaindonesia.github.io/artikel/perhitungan-dimensi-saluran-drainase/", "image": "https://faseltjiptaindonesia.github.io/assets/og.png", "author": {"@id": "https://faseltjiptaindonesia.github.io/#org"}, "publisher": {"@id": "https://faseltjiptaindonesia.github.io/#org"}, "articleSection": "Drainase", "keywords": "perhitungan dimensi saluran drainase"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://faseltjiptaindonesia.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Artikel", "item": "https://faseltjiptaindonesia.github.io/artikel/"}, {"@type": "ListItem", "position": 3, "name": "Perhitungan Dimensi Saluran Drainase dengan Rumus Manning dan Contohnya", "item": "https://faseltjiptaindonesia.github.io/artikel/perhitungan-dimensi-saluran-drainase/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Berapa tinggi jagaan saluran drainase?", "acceptedAnswer": {"@type": "Answer", "text": "Pedoman Desain Drainase Jalan 2021 memakai W = √(0,5 × h) untuk saluran terbuka, dengan h kedalaman air dalam meter. Untuk h = 0,55 m, tinggi jagaannya sekitar 0,52 m."}}, {"@type": "Question", "name": "Berapa kemiringan minimum saluran samping jalan?", "acceptedAnswer": {"@type": "Answer", "text": "Pedoman Desain Drainase Jalan 2021 menetapkan kemiringan dasar saluran samping paling kecil 0,5%."}}, {"@type": "Question", "name": "Berapa kecepatan maksimum aliran di saluran beton?", "acceptedAnswer": {"@type": "Answer", "text": "Tabel 7-3 pedoman mencantumkan 1,50 m/detik untuk pasangan batu, beton, dan beton bertulang. Angka ini dipakai sebagai batas pemeriksaan dalam contoh di artikel ini."}}]}]}</script>
+</head>
+<body class="solid">
+<header id="top">
+  <div class="util"><div class="in"><span class="lang on">ID</span><span class="sep">|</span><a class="lang" href="../../en/" hreflang="en" lang="en">EN</a><span class="sep">·</span><a href="../../peta-situs/">Peta Situs</a></div></div>
+  <div class="nav">
+    <a class="logo" href="../../" aria-label="PT. Fasel Tjipta Indonesia, beranda"><img src="../../assets/mark.png" width="19" height="48" alt=""><span class="lt">PT. Fasel Tjipta Indonesia</span></a>
+    <button class="burger" type="button" aria-label="Buka menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav aria-label="Menu utama"><ul class="menu"><li class="dd"><button class="top" type="button" aria-expanded="false">Info Perusahaan<i aria-hidden="true"></i></button><ul><li><a href="../../perusahaan/tentang-kami/">Tentang Kami</a></li><li><a href="../../perusahaan/visi-misi/">Visi, Misi &amp; Komitmen</a></li><li><a href="../../perusahaan/k3l/">Keselamatan Konstruksi (K3L)</a></li></ul></li><li class="dd"><button class="top" type="button" aria-expanded="false">Lini Bisnis<i aria-hidden="true"></i></button><ul><li><a href="../../layanan/perencanaan-infrastruktur/">Perencanaan infrastruktur</a></li><li><a href="../../layanan/pengawasan-infrastruktur/">Pengawasan infrastruktur</a></li><li><a href="../../layanan/design-build/">Design & Build</a></li></ul></li><li><a class="top" href="../../proyek/">Proyek</a></li><li><a class="top" href="../../publikasi/">Publikasi</a></li><li><a class="top" href="../../artikel/" aria-current="page">Artikel</a></li></ul></nav>
+  </div>
+</header>
+<main>
+<section class="banner">
+  <div class="in">
+    <nav class="crumb" aria-label="Breadcrumb"><a href="../../">Beranda</a><span>/</span><a href="../">Artikel</a><span>/</span><span>Drainase</span></nav>
+    <h1>Perhitungan Dimensi Saluran Drainase dengan Rumus Manning dan Contohnya</h1>
+    <p class="lead">Perhitungan dimensi saluran drainase langkah demi langkah: rumus Manning, nilai n, batas kecepatan, tinggi jagaan, penampang ekonomis, dan contoh saluran beton.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="in narrow">
+<p class="note">23 Desember 2026 · Drainase</p>
+<article class="prose">
+<p>Perhitungan dimensi saluran drainase bertujuan mencari ukuran penampang yang mampu mengalirkan debit rencana dengan kecepatan yang aman, ditambah tinggi jagaan agar air tidak meluap saat terjadi gelombang atau sedimen. Perhitungannya tidak rumit, tetapi hasilnya sangat bergantung pada masukan: debit rencana, kemiringan dasar, dan koefisien kekasaran. Artikel ini menjelaskan masukan yang diperlukan, rumus yang dipakai, langkah perhitungan, dan contoh saluran beton persegi beserta pemeriksaannya. Acuan angka berasal dari Pedoman Desain Drainase Jalan Nomor 15/P/BM/2021 Direktorat Jenderal Bina Marga.</p>
+<h2>Data masukan sebelum menghitung</h2>
+<ul>
+<li><strong>Debit rencana (Q).</strong> Hasil analisis hidrologi, biasanya dengan metode rasional untuk daerah tangkapan kecil. Cara menghitungnya dibahas di artikel <a href="../rumus-debit-saluran/">rumus debit saluran</a>.</li>
+<li><strong>Kemiringan dasar (S).</strong> Ditentukan dari elevasi hulu dan hilir hasil pengukuran topografi serta elevasi muka air di titik buang. Pedoman menetapkan kemiringan dasar saluran samping paling kecil 0,5%.</li>
+<li><strong>Bahan dan kekasaran (n).</strong> Koefisien Manning bergantung pada bahan dan kondisi permukaan.</li>
+<li><strong>Batas kecepatan.</strong> Kecepatan terlalu tinggi menggerus saluran, terlalu rendah menyebabkan sedimen mengendap.</li>
+<li><strong>Batas ruang.</strong> Lebar ruang milik jalan, letak utilitas, dan bangunan di sekitarnya sering membatasi lebar saluran di kota.</li>
+</ul>
+<h2>Rumus dasar perhitungan dimensi saluran drainase</h2>
+<p>Kecepatan aliran seragam dihitung dengan rumus Manning:</p>
+<p><strong>V = (1/n) × R<sup>2/3</sup> × S<sup>1/2</sup></strong> dan <strong>Q = A × V</strong></p>
+<p>dengan V kecepatan (m/detik), n koefisien Manning, R jari-jari hidraulik = A/P (m), S kemiringan dasar (m/m), A luas basah (m²), dan P keliling basah (m). Untuk penampang persegi dengan lebar dasar b dan kedalaman air h: A = b × h dan P = b + 2h. Untuk trapesium dengan kemiringan dinding 1 vertikal : z horizontal: A = (b + z·h) × h dan P = b + 2h√(1 + z²).</p>
+<table>
+<thead><tr><th>Bahan saluran</th><th>n (kondisi baik sekali – buruk)</th></tr></thead>
+<tbody>
+<tr><td>Beton</td><td>0,014 – 0,021</td></tr>
+<tr><td>Beton dengan permukaan halus</td><td>0,010 – 0,013</td></tr>
+<tr><td>Pasangan batu diplester</td><td>0,017 – 0,030</td></tr>
+<tr><td>Pasangan batu tidak diplester</td><td>0,025 – 0,035</td></tr>
+<tr><td>Tanah, lurus dan seragam</td><td>0,017 – 0,025</td></tr>
+</tbody>
+</table>
+<p>Nilai di atas dirangkum dari Tabel 7-9 pedoman. Untuk saluran kota yang akan berisi sedimen dan sampah, nilai di sisi kondisi sedang lebih realistis daripada nilai terbaik.</p>
+<p>Tabel 7-3 pedoman mencantumkan kecepatan yang diizinkan menurut bahan, antara lain 0,45 m/detik untuk pasir halus, 0,75 m/detik untuk lempung kokoh, 1,10 m/detik untuk lempung padat, dan 1,50 m/detik untuk pasangan batu, beton, dan beton bertulang. Tinggi jagaan untuk saluran terbuka dihitung dengan W = √(0,5 × h), dengan h kedalaman air dalam meter. Untuk saluran tanah, Tabel 7-11 memberi kemiringan dinding 1:1 untuk debit sampai 0,75 m³/detik dan 1:1,5 untuk 0,75–15 m³/detik.</p>
+<h2>Langkah perhitungan</h2>
+<ol>
+<li>Tetapkan Q rencana, S, bahan saluran, dan nilai n.</li>
+<li>Pilih bentuk penampang (persegi, trapesium, atau setengah lingkaran) sesuai ruang dan bahan.</li>
+<li>Tetapkan lebar dasar b dari batas ruang atau dari penampang ekonomis, lalu coba beberapa nilai h.</li>
+<li>Hitung A, P, R, V, dan Q kapasitas untuk setiap h sampai Q kapasitas ≥ Q rencana.</li>
+<li>Periksa V terhadap batas kecepatan bahan.</li>
+<li>Hitung tinggi jagaan W dan tinggi saluran H = h + W, lalu bulatkan ke ukuran yang praktis atau ukuran produk pracetak.</li>
+<li>Periksa muka air di titik buang, bangunan silang, dan pengaruh sedimen.</li>
+</ol>
+<h2>Contoh perhitungan saluran beton persegi</h2>
+<p>Debit rencana Q = 0,60 m³/detik, saluran beton persegi dengan n = 0,016, kemiringan dasar S = 0,4% = 0,004, dan lebar dasar yang tersedia b = 0,80 m.</p>
+<table>
+<thead><tr><th>h (m)</th><th>A (m²)</th><th>P (m)</th><th>R (m)</th><th>V (m/detik)</th><th>Q (m³/detik)</th></tr></thead>
+<tbody>
+<tr><td>0,45</td><td>0,360</td><td>1,70</td><td>0,212</td><td>1,40</td><td>0,506</td></tr>
+<tr><td>0,50</td><td>0,400</td><td>1,80</td><td>0,222</td><td>1,45</td><td>0,580</td></tr>
+<tr><td>0,55</td><td>0,440</td><td>1,90</td><td>0,232</td><td>1,49</td><td>0,656</td></tr>
+<tr><td>0,60</td><td>0,480</td><td>2,00</td><td>0,240</td><td>1,53</td><td>0,733</td></tr>
+</tbody>
+</table>
+<p>Kedalaman yang tepat memenuhi 0,60 m³/detik adalah sekitar 0,51 m. Kedalaman rencana diambil h = 0,55 m, dengan kapasitas 0,656 m³/detik dan kecepatan 1,49 m/detik, masih di bawah 1,50 m/detik. Tinggi jagaan W = √(0,5 × 0,55) = 0,52 m, sehingga tinggi saluran H = 0,55 + 0,52 = 1,07 m dan dibulatkan menjadi 1,10 m. Dimensi dalam saluran menjadi 0,80 m × 1,10 m.</p>
+<h3>Membandingkan beberapa lebar dasar</h3>
+<table>
+<thead><tr><th>b (m)</th><th>h perlu (m)</th><th>V (m/detik)</th><th>W (m)</th><th>H = h + W (m)</th></tr></thead>
+<tbody>
+<tr><td>0,60</td><td>0,71</td><td>1,40</td><td>0,60</td><td>1,31</td></tr>
+<tr><td>0,80</td><td>0,51</td><td>1,46</td><td>0,51</td><td>1,02</td></tr>
+<tr><td>1,00</td><td>0,41</td><td>1,46</td><td>0,45</td><td>0,86</td></tr>
+</tbody>
+</table>
+<p>Penampang persegi paling ekonomis secara hidraulik bila b = 2h. Untuk debit dan kemiringan ini, hasilnya h ≈ 0,45 m dan b ≈ 0,90 m. Di kota, lebar sering dibatasi ruang, sehingga saluran yang lebih sempit dan dalam tetap dipakai, dengan konsekuensi galian lebih dalam dan pembersihan lebih sulit.</p>
+<h3>Pengaruh kemiringan</h3>
+<p>Bila kemiringan dasar hanya 0,1%, saluran 0,80 m dengan kedalaman air 0,55 m hanya mampu mengalirkan sekitar 0,33 m³/detik dengan kecepatan 0,75 m/detik, kira-kira separuh dari kapasitas pada kemiringan 0,4%. Sebaliknya, pada kemiringan curam kecepatan dapat melampaui batas bahan, sehingga diperlukan bangunan terjun atau saluran berundak. Inilah sebabnya elevasi dasar harus diukur dengan teliti sebelum dimensi ditetapkan.</p>
+<h3>Contoh singkat saluran tanah trapesium</h3>
+<p>Untuk debit yang sama, 0,60 m³/detik, coba saluran tanah trapesium dengan lebar dasar 0,60 m, kemiringan dinding 1:1 (sesuai Tabel 7-11 untuk debit sampai 0,75 m³/detik), n = 0,023, dan kemiringan dasar 0,4%. Kedalaman air yang diperlukan sekitar 0,49 m dengan luas basah 0,53 m² dan kecepatan 1,14 m/detik. Kecepatan ini jauh di atas 0,75 m/detik yang diizinkan untuk lempung kokoh, sehingga dinding dan dasar akan tergerus. Bila kemiringan dasar dikurangi menjadi 0,15%, kedalaman naik menjadi sekitar 0,62 m dan kecepatan turun ke 0,79 m/detik, masih sedikit di atas batas. Kesimpulannya, untuk kondisi ini saluran perlu dilapisi, misalnya pasangan batu atau beton, atau diberi bangunan terjun agar kemiringan tiap segmen lebih landai. Contoh ini menunjukkan bahwa perhitungan dimensi saluran drainase tidak selesai ketika kapasitas sudah cukup; pemeriksaan kecepatan sama pentingnya.</p>
+<h2>Pemeriksaan setelah dimensi didapat</h2>
+<ul>
+<li><strong>Muka air hilir.</strong> Bila saluran penerima sedang penuh, muka air dapat membendung balik dan kapasitas berkurang. Elevasi dasar di titik buang harus lebih tinggi dari muka air banjir saluran penerima, atau diperhitungkan dengan analisis muka air.</li>
+<li><strong>Gorong-gorong.</strong> Pedoman menyebut ukuran minimum gorong-gorong berdiameter 80 cm tergantung tipe, dan ruang bebas minimum 900 mm untuk jalan lokal, agar mudah dibersihkan.</li>
+<li><strong>Jarak titik buang.</strong> Tabel 7-13 pedoman membatasi panjang saluran sebelum dibuang, misalnya 150 m di medan datar atau berbukit pada kemiringan 0,5%, dan 300 m pada kemiringan 2%.</li>
+<li><strong>Struktur.</strong> Dinding dan tutup saluran harus kuat menahan tekanan tanah dan beban roda bila berada di bawah trotoar atau akses kendaraan.</li>
+<li><strong>Pemeliharaan.</strong> Saluran yang terlalu sempit sulit dibersihkan. Lubang kontrol diletakkan di setiap perubahan arah dan pada jarak tertentu.</li>
+</ul>
+<h2>Kesalahan umum</h2>
+<ul>
+<li>Memakai n untuk beton baru yang halus, padahal saluran kota akan berisi sedimen dalam beberapa bulan.</li>
+<li>Menghitung dengan kemiringan permukaan jalan, bukan kemiringan dasar saluran yang akan dibangun.</li>
+<li>Lupa memeriksa kecepatan, sehingga saluran tanah tergerus atau saluran datar penuh lumpur.</li>
+<li>Tidak menambahkan tinggi jagaan, atau menambahkannya pada ukuran luar saluran, bukan ukuran dalam.</li>
+<li>Memilih ukuran saluran pracetak yang lebih kecil dari hasil hitungan hanya karena tersedia di pasar.</li>
+</ul>
+<p>Persyaratan bahan dan toleransi pelaksanaan dibahas di artikel <a href="../spesifikasi-teknis-saluran-drainase/">spesifikasi teknis saluran drainase</a>. Contoh paket perencanaan saluran di Kota Bogor tercantum di halaman <a href="../../proyek/">proyek</a>.</p>
+<h2>Pertanyaan yang sering diajukan</h2>
+</article>
+<div class="faq"><details><summary>Berapa tinggi jagaan saluran drainase?</summary><p>Pedoman Desain Drainase Jalan 2021 memakai W = √(0,5 × h) untuk saluran terbuka, dengan h kedalaman air dalam meter. Untuk h = 0,55 m, tinggi jagaannya sekitar 0,52 m.</p></details><details><summary>Berapa kemiringan minimum saluran samping jalan?</summary><p>Pedoman Desain Drainase Jalan 2021 menetapkan kemiringan dasar saluran samping paling kecil 0,5%.</p></details><details><summary>Berapa kecepatan maksimum aliran di saluran beton?</summary><p>Tabel 7-3 pedoman mencantumkan 1,50 m/detik untuk pasangan batu, beton, dan beton bertulang. Angka ini dipakai sebagai batas pemeriksaan dalam contoh di artikel ini.</p></details></div>
+<article class="prose">
+<h2>Rujukan</h2>
+<ul><li><a href="https://luk.staff.ugm.ac.id/atur/sda/SEDirJenBinaMarga23SEDb2021PedomanDesainDrainaseJalanPedoman15PBM2021.pdf" rel="noopener">Pedoman Desain Drainase Jalan Nomor 15/P/BM/2021, Direktorat Jenderal Bina Marga</a></li><li><a href="https://peraturan.go.id/files/permen-pupr-no-5-tahun-2023.pdf" rel="noopener">Permen PUPR Nomor 5 Tahun 2023 tentang Persyaratan Teknis Jalan dan Perencanaan Teknis Jalan (Pasal 21 saluran tepi jalan)</a></li></ul>
+<h2>Artikel terkait</h2>
+<ul><li><a href="../spesifikasi-teknis-saluran-drainase/">Spesifikasi Teknis Saluran Drainase: Bahan, Toleransi, dan Pengujian</a></li><li><a href="../contoh-kak-konsultan-perencanaan-drainase/">Contoh KAK Konsultan Perencanaan Drainase Perkotaan dan Penjelasan Setiap Bagian</a></li></ul>
+<p><a href="../">← Semua artikel</a></p>
+</article>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="in">
+    <div class="fcol">
+      <div class="flogo"><img src="../../assets/mark.png" width="26" height="66" alt=""><span>PT. Fasel Tjipta Indonesia</span></div>
+      <p>Perencanaan dan pengawasan infrastruktur, serta design &amp; build bangunan gedung.</p>
+    </div>
+    <div class="fcol"><h3>Info Perusahaan</h3><ul><li><a href="../../perusahaan/tentang-kami/">Tentang Kami</a></li><li><a href="../../perusahaan/visi-misi/">Visi, Misi &amp; Komitmen</a></li><li><a href="../../perusahaan/k3l/">Keselamatan Konstruksi</a></li></ul></div>
+    <div class="fcol"><h3>Lini Bisnis</h3><ul><li><a href="../../layanan/perencanaan-infrastruktur/">Perencanaan infrastruktur</a></li><li><a href="../../layanan/pengawasan-infrastruktur/">Pengawasan infrastruktur</a></li><li><a href="../../layanan/design-build/">Design & Build</a></li></ul></div>
+    <div class="fcol"><h3>Informasi</h3><ul><li><a href="../../proyek/">Proyek</a></li><li><a href="../../publikasi/">Publikasi Ilmiah</a></li><li><a href="../../artikel/">Artikel</a></li><li><a href="../../peta-situs/">Peta Situs</a></li></ul></div>
+  </div>
+  <div class="legal"><div class="in"><span>© 2026 PT. Fasel Tjipta Indonesia</span><span>Badan usaha ber-SBU · Tenaga ahli bersertifikat SKK</span></div></div>
+</footer>
+<script src="../../assets/site.js?v=9" defer></script>
+</body>
+</html>

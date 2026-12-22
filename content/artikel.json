@@ -78,5 +78,85 @@
   "kata_kunci": "laporan bulanan konsultan pengawas",
   "kategori": "Pengawasan",
   "tanggal": "2026-12-21"
+ },
+ {
+  "slug": "spesifikasi-teknis-saluran-drainase",
+  "judul": "Spesifikasi Teknis Saluran Drainase: Bahan, Toleransi, dan Pengujian",
+  "deskripsi": "Spesifikasi teknis saluran drainase: bahan pasangan batu dan beton U, lantai kerja, sambungan, toleransi elevasi, pengujian, dan kesalahan umum dalam dokumen.",
+  "kata_kunci": "spesifikasi teknis saluran drainase",
+  "kategori": "Drainase",
+  "tanggal": "2026-12-23"
+ },
+ {
+  "slug": "standar-trotoar-pupr",
+  "judul": "Standar Trotoar PUPR: Lebar, Kemiringan, Ramp, dan Ruang Bebas",
+  "deskripsi": "Standar trotoar PUPR menurut Permen PU 03/PRT/M/2014 dan Permen PUPR 5/2023: lebar minimum 1,85 m, rumus lebar, kemiringan, ramp 8%, ruang bebas, dan contoh.",
+  "kata_kunci": "standar trotoar pupr",
+  "kategori": "Pedestrian",
+  "tanggal": "2026-12-23"
+ },
+ {
+  "slug": "ukuran-kanstin-jalan",
+  "judul": "Ukuran Kanstin Jalan: Tinggi Tampak, Tipe, Mutu, dan Contoh Hitungan",
+  "deskripsi": "Ukuran kanstin jalan yang lazim, batas tinggi tampak 20 cm, tipe kereb, mutu beton fc' 25 MPa, SNI 2442:2020, contoh hitungan kebutuhan, dan cara pemeriksaan.",
+  "kata_kunci": "ukuran kanstin jalan",
+  "kategori": "Pedestrian",
+  "tanggal": "2026-12-23"
+ },
+ {
+  "slug": "tebal-perkerasan-jalan-lingkungan",
+  "judul": "Tebal Perkerasan Jalan Lingkungan: Beton, Paving Block, Lapen, dan Aspal",
+  "deskripsi": "Tebal perkerasan jalan lingkungan menurut SE Dirjen Cipta Karya 16/SE/DC/2020 dan SNI 8457:2017: pelat beton 150 mm, paving 6–8 cm, lapen, hotmix, contoh volume.",
+  "kata_kunci": "tebal perkerasan jalan lingkungan",
+  "kategori": "Jalan",
+  "tanggal": "2026-12-23"
+ },
+ {
+  "slug": "perhitungan-dimensi-saluran-drainase",
+  "judul": "Perhitungan Dimensi Saluran Drainase dengan Rumus Manning dan Contohnya",
+  "deskripsi": "Perhitungan dimensi saluran drainase langkah demi langkah: rumus Manning, nilai n, batas kecepatan, tinggi jagaan, penampang ekonomis, dan contoh saluran beton.",
+  "kata_kunci": "perhitungan dimensi saluran drainase",
+  "kategori": "Drainase",
+  "tanggal": "2026-12-23"
+ },
+ {
+  "slug": "rumus-debit-saluran",
+  "judul": "Rumus Debit Saluran: Kontinuitas, Manning, dan Metode Rasional",
+  "deskripsi": "Rumus debit saluran untuk mengukur aliran, menghitung kapasitas dengan Manning, dan debit rencana metode rasional dengan intensitas Mononobe, lengkap dengan contoh.",
+  "kata_kunci": "rumus debit saluran",
+  "kategori": "Drainase",
+  "tanggal": "2026-12-23"
+ },
+ {
+  "slug": "jenis-perkerasan-jalan",
+  "judul": "Jenis Perkerasan Jalan: Lentur, Kaku, Komposit, Blok, dan Tanpa Penutup",
+  "deskripsi": "Jenis perkerasan jalan beserta susunan lapis, cara memikul beban, kelebihan dan kekurangan, pengaruh beban sumbu berlebih, serta pertimbangan memilihnya.",
+  "kata_kunci": "jenis perkerasan jalan",
+  "kategori": "Jalan",
+  "tanggal": "2026-12-23"
+ },
+ {
+  "slug": "dokumen-ded-adalah",
+  "judul": "Dokumen DED Adalah Apa? Isi, Dasar Aturan, dan Cara Memeriksanya",
+  "deskripsi": "Dokumen DED adalah hasil perencanaan teknis akhir yang siap dipakai untuk pengadaan dan pelaksanaan. Isi, dasar aturan, beda dengan dokumen lain, dan contoh cek.",
+  "kata_kunci": "dokumen ded adalah",
+  "kategori": "Perencanaan",
+  "tanggal": "2026-12-23"
+ },
+ {
+  "slug": "tahapan-perencanaan-jalan",
+  "judul": "Tahapan Perencanaan Jalan Menurut Permen PUPR 5/2023, dari Studi sampai DED",
+  "deskripsi": "Tahapan perencanaan jalan menurut Permen PUPR 5/2023: prastudi kelayakan, studi kelayakan, perencanaan teknis akhir, survei, kriteria desain, dan contoh ruas kota.",
+  "kata_kunci": "tahapan perencanaan jalan",
+  "kategori": "Perencanaan",
+  "tanggal": "2026-12-23"
+ },
+ {
+  "slug": "cara-mendapatkan-skk-ahli-muda",
+  "judul": "Cara Mendapatkan SKK Ahli Muda: Syarat, Jalur Fresh Graduate, dan Tahapan",
+  "deskripsi": "Cara mendapatkan SKK ahli muda jenjang 7 menurut Permen PUPR 8/2022: syarat, jalur fresh graduate, asosiasi, uji kompetensi di LSP, portofolio, dan contoh.",
+  "kata_kunci": "cara mendapatkan skk ahli muda",
+  "kategori": "Manajemen Proyek",
+  "tanggal": "2026-12-23"
  }
 ]

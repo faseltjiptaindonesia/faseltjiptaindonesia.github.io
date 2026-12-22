@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rumus Debit Saluran: Kontinuitas, Manning, dan Metode Rasional | PT. Fasel Tjipta Indonesia</title>
+<meta name="description" content="Rumus debit saluran untuk mengukur aliran, menghitung kapasitas dengan Manning, dan debit rencana metode rasional dengan intensitas Mononobe, lengkap dengan contoh.">
+<link rel="canonical" href="https://faseltjiptaindonesia.github.io/artikel/rumus-debit-saluran/">
+<link rel="alternate" hreflang="id" href="https://faseltjiptaindonesia.github.io/artikel/rumus-debit-saluran/">
+<link rel="alternate" hreflang="x-default" href="https://faseltjiptaindonesia.github.io/artikel/rumus-debit-saluran/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="PT. Fasel Tjipta Indonesia">
+<meta property="og:title" content="Rumus Debit Saluran: Kontinuitas, Manning, dan Metode Rasional | PT. Fasel Tjipta Indonesia">
+<meta property="og:description" content="Rumus debit saluran untuk mengukur aliran, menghitung kapasitas dengan Manning, dan debit rencana metode rasional dengan intensitas Mononobe, lengkap dengan contoh.">
+<meta property="og:url" content="https://faseltjiptaindonesia.github.io/artikel/rumus-debit-saluran/">
+<meta property="og:image" content="https://faseltjiptaindonesia.github.io/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" href="../../favicon-48.png" type="image/png" sizes="48x48">
+<link rel="icon" href="../../favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="../../favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta name="theme-color" content="#121212">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css?v=9">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://faseltjiptaindonesia.github.io/#org", "name": "PT. Fasel Tjipta Indonesia", "url": "https://faseltjiptaindonesia.github.io/", "logo": {"@type": "ImageObject", "url": "https://faseltjiptaindonesia.github.io/assets/logo-square.png"}}, {"@type": "Article", "headline": "Rumus Debit Saluran: Kontinuitas, Manning, dan Metode Rasional", "description": "Rumus debit saluran untuk mengukur aliran, menghitung kapasitas dengan Manning, dan debit rencana metode rasional dengan intensitas Mononobe, lengkap dengan contoh.", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "inLanguage": "id-ID", "mainEntityOfPage": "https://faseltjiptaindonesia.github.io/artikel/rumus-debit-saluran/", "image": "https://faseltjiptaindonesia.github.io/assets/og.png", "author": {"@id": "https://faseltjiptaindonesia.github.io/#org"}, "publisher": {"@id": "https://faseltjiptaindonesia.github.io/#org"}, "articleSection": "Drainase", "keywords": "rumus debit saluran"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://faseltjiptaindonesia.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Artikel", "item": "https://faseltjiptaindonesia.github.io/artikel/"}, {"@type": "ListItem", "position": 3, "name": "Rumus Debit Saluran: Kontinuitas, Manning, dan Metode Rasional", "item": "https://faseltjiptaindonesia.github.io/artikel/rumus-debit-saluran/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Apa rumus debit saluran yang paling dasar?", "acceptedAnswer": {"@type": "Answer", "text": "Q = A × V, yaitu luas penampang basah dikali kecepatan rata-rata aliran. Kecepatan bisa diukur di lapangan atau dihitung dengan rumus Manning."}}, {"@type": "Question", "name": "Kapan metode rasional dipakai?", "acceptedAnswer": {"@type": "Answer", "text": "Untuk daerah tangkapan kecil seperti badan jalan, kawasan, atau saluran tersier dan sekunder kota, karena metode ini mengasumsikan intensitas hujan seragam selama waktu konsentrasi."}}, {"@type": "Question", "name": "Berapa periode ulang debit rencana drainase jalan?", "acceptedAnswer": {"@type": "Answer", "text": "Tabel 5-3 Pedoman Desain Drainase Jalan 2021: jalan tol 100 tahun, arteri dan kolektor 50 tahun, dan jalan lokal 25 tahun."}}]}]}</script>
+</head>
+<body class="solid">
+<header id="top">
+  <div class="util"><div class="in"><span class="lang on">ID</span><span class="sep">|</span><a class="lang" href="../../en/" hreflang="en" lang="en">EN</a><span class="sep">·</span><a href="../../peta-situs/">Peta Situs</a></div></div>
+  <div class="nav">
+    <a class="logo" href="../../" aria-label="PT. Fasel Tjipta Indonesia, beranda"><img src="../../assets/mark.png" width="19" height="48" alt=""><span class="lt">PT. Fasel Tjipta Indonesia</span></a>
+    <button class="burger" type="button" aria-label="Buka menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav aria-label="Menu utama"><ul class="menu"><li class="dd"><button class="top" type="button" aria-expanded="false">Info Perusahaan<i aria-hidden="true"></i></button><ul><li><a href="../../perusahaan/tentang-kami/">Tentang Kami</a></li><li><a href="../../perusahaan/visi-misi/">Visi, Misi &amp; Komitmen</a></li><li><a href="../../perusahaan/k3l/">Keselamatan Konstruksi (K3L)</a></li></ul></li><li class="dd"><button class="top" type="button" aria-expanded="false">Lini Bisnis<i aria-hidden="true"></i></button><ul><li><a href="../../layanan/perencanaan-infrastruktur/">Perencanaan infrastruktur</a></li><li><a href="../../layanan/pengawasan-infrastruktur/">Pengawasan infrastruktur</a></li><li><a href="../../layanan/design-build/">Design & Build</a></li></ul></li><li><a class="top" href="../../proyek/">Proyek</a></li><li><a class="top" href="../../publikasi/">Publikasi</a></li><li><a class="top" href="../../artikel/" aria-current="page">Artikel</a></li></ul></nav>
+  </div>
+</header>
+<main>
+<section class="banner">
+  <div class="in">
+    <nav class="crumb" aria-label="Breadcrumb"><a href="../../">Beranda</a><span>/</span><a href="../">Artikel</a><span>/</span><span>Drainase</span></nav>
+    <h1>Rumus Debit Saluran: Kontinuitas, Manning, dan Metode Rasional</h1>
+    <p class="lead">Rumus debit saluran untuk mengukur aliran, menghitung kapasitas dengan Manning, dan debit rencana metode rasional dengan intensitas Mononobe, lengkap dengan contoh.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="in narrow">
+<p class="note">23 Desember 2026 · Drainase</p>
+<article class="prose">
+<p>Rumus debit saluran dipakai untuk tiga pertanyaan yang berbeda. Pertama, berapa debit yang sedang mengalir di saluran saat diukur. Kedua, berapa debit maksimum yang mampu dialirkan saluran dengan ukuran tertentu, yaitu kapasitasnya. Ketiga, berapa debit yang akan datang dari daerah tangkapan saat hujan rencana, yaitu debit rencana. Ketiganya memakai rumus yang berbeda dan sering tertukar dalam laporan. Artikel ini membahas masing-masing dengan contoh angka, lalu menunjukkan cara membandingkan kapasitas dengan debit rencana untuk menilai apakah sebuah saluran cukup.</p>
+<h2>Rumus debit saluran dasar: Q = A × V</h2>
+<p>Debit adalah volume air yang melewati suatu penampang per satuan waktu. Hubungannya dengan luas penampang basah dan kecepatan rata-rata adalah persamaan kontinuitas:</p>
+<p><strong>Q = A × V</strong></p>
+<p>dengan Q debit (m³/detik), A luas penampang basah (m²), dan V kecepatan rata-rata aliran (m/detik). Rumus ini berlaku untuk saluran apa pun; yang sulit adalah mendapatkan V.</p>
+<h3>Contoh pengukuran dengan pelampung</h3>
+<p>Di saluran persegi selebar 0,80 m dengan kedalaman air 0,40 m, pelampung menempuh jarak 20 m dalam 25 detik. Kecepatan permukaan = 20 ÷ 25 = 0,80 m/detik. Kecepatan rata-rata penampang lebih kecil dari kecepatan permukaan karena aliran di dasar dan dinding lebih lambat; dalam praktik kecepatan permukaan dikalikan faktor koreksi, misalnya 0,85, sehingga V ≈ 0,80 × 0,85 = 0,68 m/detik. Luas basah A = 0,80 × 0,40 = 0,32 m², sehingga Q ≈ 0,32 × 0,68 = 0,22 m³/detik. Pengukuran yang lebih teliti memakai alat ukur arus pada beberapa titik kedalaman.</p>
+<h2>Debit kapasitas dengan rumus Manning</h2>
+<p>Untuk perencanaan, kecepatan dihitung dari bentuk dan kemiringan saluran dengan rumus Manning yang juga dipakai dalam Pedoman Desain Drainase Jalan Nomor 15/P/BM/2021:</p>
+<p><strong>V = (1/n) × R<sup>2/3</sup> × S<sup>1/2</sup></strong>, sehingga <strong>Q = A × (1/n) × R<sup>2/3</sup> × S<sup>1/2</sup></strong></p>
+<p>dengan n koefisien kekasaran Manning, R jari-jari hidraulik = A/P, P keliling basah, dan S kemiringan dasar saluran.</p>
+<h3>Contoh kapasitas saluran eksisting</h3>
+<p>Saluran beton persegi lebar 0,60 m, kedalaman air maksimum yang aman 0,50 m, n = 0,016, dan kemiringan dasar 0,3%.</p>
+<ul>
+<li>A = 0,60 × 0,50 = 0,30 m²</li>
+<li>P = 0,60 + 2 × 0,50 = 1,60 m</li>
+<li>R = 0,30 ÷ 1,60 = 0,1875 m</li>
+<li>V = (1 ÷ 0,016) × 0,1875<sup>2/3</sup> × 0,003<sup>1/2</sup> = 62,5 × 0,328 × 0,0548 ≈ 1,12 m/detik</li>
+<li>Q kapasitas = 0,30 × 1,12 ≈ 0,34 m³/detik</li>
+</ul>
+<h2>Debit rencana dengan metode rasional</h2>
+<p>Untuk daerah tangkapan kecil seperti jalan dan kawasan kota, debit puncak dihitung dengan metode rasional. Pedoman Desain Drainase Jalan 2021 menuliskannya:</p>
+<p><strong>Q = 0,278 × C × I × A</strong></p>
+<p>dengan Q debit puncak (m³/detik), C koefisien aliran permukaan (0–1), I intensitas hujan selama waktu konsentrasi (mm/jam), dan A luas daerah tangkapan (km²). Bila luas dinyatakan dalam hektare, konstantanya menjadi 0,00278.</p>
+<p>Intensitas hujan dari curah hujan harian maksimum R<sub>24</sub> dapat dihitung dengan rumus Mononobe: <strong>I = (R<sub>24</sub>/24) × (24/t<sub>c</sub>)<sup>2/3</sup></strong>, dengan t<sub>c</sub> dalam jam. Waktu konsentrasi t<sub>c</sub> = t<sub>0</sub> + t<sub>d</sub>, yaitu waktu air mengalir di permukaan lahan ditambah waktu mengalir di saluran, t<sub>d</sub> = L/(60 × V) menit untuk panjang saluran L dalam meter. R<sub>24</sub> rencana diperoleh dari analisis frekuensi data hujan untuk periode ulang tertentu.</p>
+<table>
+<thead><tr><th>Permukaan atau tata guna lahan</th><th>Koefisien C</th></tr></thead>
+<tbody>
+<tr><td>Aspal dan beton</td><td>0,70 – 0,95</td></tr>
+<tr><td>Batu bata dan paving</td><td>0,50 – 0,70</td></tr>
+<tr><td>Taman dan tempat bermain</td><td>0,10 – 0,25</td></tr>
+<tr><td>Daerah bisnis kota lama</td><td>0,75 – 0,95</td></tr>
+<tr><td>Industri ringan</td><td>0,50 – 0,80</td></tr>
+</tbody>
+</table>
+<p>Pedoman juga menetapkan periode ulang debit rencana drainase jalan dalam Tabel 5-3: 100 tahun untuk jalan tol, 50 tahun untuk jalan arteri dan kolektor, dan 25 tahun untuk jalan lokal. Untuk saluran sistem drainase kota di luar badan jalan, periode ulang ditetapkan menurut ketentuan drainase perkotaan dan kerangka acuan kerja.</p>
+<h3>Contoh debit rencana</h3>
+<p>Daerah tangkapan terdiri atas badan jalan beraspal 0,8 ha (C = 0,90) dan kawasan terbangun padat 1,6 ha (C = 0,60). Curah hujan harian rencana R<sub>24</sub> = 110 mm. Waktu aliran di permukaan diambil 10 menit, dan air mengalir di saluran sepanjang 300 m dengan kecepatan sekitar 1,0 m/detik.</p>
+<ol>
+<li>C gabungan = (0,8 × 0,90 + 1,6 × 0,60) ÷ 2,4 = (0,72 + 0,96) ÷ 2,4 = 0,70.</li>
+<li>t<sub>d</sub> = 300 ÷ (60 × 1,0) = 5 menit, sehingga t<sub>c</sub> = 10 + 5 = 15 menit = 0,25 jam.</li>
+<li>I = (110 ÷ 24) × (24 ÷ 0,25)<sup>2/3</sup> = 4,583 × 96<sup>2/3</sup> = 4,583 × 20,97 ≈ 96,1 mm/jam.</li>
+<li>A = 2,4 ha = 0,024 km².</li>
+<li>Q = 0,278 × 0,70 × 96,1 × 0,024 ≈ 0,45 m³/detik.</li>
+</ol>
+<h3>Data hujan dan pengaruh periode ulang</h3>
+<p>R<sub>24</sub> rencana tidak diambil dari satu kejadian hujan terbesar yang pernah tercatat, melainkan dari analisis frekuensi curah hujan harian maksimum tahunan, misalnya dengan distribusi Gumbel atau Log Pearson III, lalu diuji kecocokannya. Data diambil dari pos hujan terdekat yang datanya cukup panjang dan lengkap. Bila pos terdekat datanya pendek, beberapa pos di sekitar daerah tangkapan dapat dipakai dengan cara perata-rataan yang sesuai.</p>
+<p>Karena metode rasional linear terhadap intensitas, kenaikan R<sub>24</sub> langsung menaikkan debit dengan perbandingan yang sama. Misalnya, bila analisis frekuensi memberi R<sub>24</sub> 110 mm untuk periode ulang 25 tahun dan 125 mm untuk 50 tahun, debit pada contoh di atas naik dari 0,45 menjadi sekitar 0,51 m³/detik. Angka hujan pada contoh ini hanya ilustrasi; nilai sebenarnya harus dihitung dari data pos hujan setempat. Penetapan periode ulang di awal pekerjaan, biasanya pada laporan pendahuluan, mencegah perubahan dimensi di tengah jalan.</p>
+<h2>Membandingkan kapasitas dengan debit rencana</h2>
+<p>Bila saluran pada contoh Manning di atas menerima limpasan dari daerah tangkapan ini, kapasitasnya 0,34 m³/detik sedangkan debit rencananya 0,45 m³/detik. Saluran kekurangan kapasitas sekitar 0,11 m³/detik, atau hanya mampu menampung sekitar 75% debit rencana. Pilihan penanganannya antara lain memperbesar penampang, memperbaiki kemiringan dasar yang tidak seragam, membersihkan sedimen yang memperbesar kekasaran, atau membagi aliran ke saluran lain sebelum titik kritis. Cara menentukan ukuran baru dijelaskan di artikel <a href="../perhitungan-dimensi-saluran-drainase/">perhitungan dimensi saluran drainase</a>.</p>
+<h2>Batas pemakaian dan kesalahan umum</h2>
+<ul>
+<li><strong>Satuan luas tertukar.</strong> Konstanta 0,278 untuk km², 0,00278 untuk hektare. Salah satuan menghasilkan debit 100 kali terlalu besar atau terlalu kecil.</li>
+<li><strong>t<sub>c</sub> dalam menit dimasukkan ke Mononobe.</strong> Rumus Mononobe memakai t<sub>c</sub> dalam jam.</li>
+<li><strong>Metode rasional untuk daerah tangkapan besar.</strong> Metode ini mengasumsikan intensitas hujan seragam selama waktu konsentrasi dan cocok untuk daerah tangkapan kecil. Untuk sungai atau saluran primer dengan daerah tangkapan luas, dipakai hidrograf satuan.</li>
+<li><strong>Koefisien C memakai kondisi lama.</strong> Daerah tangkapan yang terus dibangun akan menaikkan C. Perencana sebaiknya memakai tata guna lahan rencana, bukan kondisi hari ini.</li>
+<li><strong>Kapasitas dihitung dengan saluran penuh sampai bibir.</strong> Kedalaman air untuk kapasitas harus dikurangi tinggi jagaan.</li>
+</ul>
+<h2>Pertanyaan yang sering diajukan</h2>
+</article>
+<div class="faq"><details><summary>Apa rumus debit saluran yang paling dasar?</summary><p>Q = A × V, yaitu luas penampang basah dikali kecepatan rata-rata aliran. Kecepatan bisa diukur di lapangan atau dihitung dengan rumus Manning.</p></details><details><summary>Kapan metode rasional dipakai?</summary><p>Untuk daerah tangkapan kecil seperti badan jalan, kawasan, atau saluran tersier dan sekunder kota, karena metode ini mengasumsikan intensitas hujan seragam selama waktu konsentrasi.</p></details><details><summary>Berapa periode ulang debit rencana drainase jalan?</summary><p>Tabel 5-3 Pedoman Desain Drainase Jalan 2021: jalan tol 100 tahun, arteri dan kolektor 50 tahun, dan jalan lokal 25 tahun.</p></details></div>
+<article class="prose">
+<h2>Rujukan</h2>
+<ul><li><a href="https://luk.staff.ugm.ac.id/atur/sda/SEDirJenBinaMarga23SEDb2021PedomanDesainDrainaseJalanPedoman15PBM2021.pdf" rel="noopener">Pedoman Desain Drainase Jalan Nomor 15/P/BM/2021, Direktorat Jenderal Bina Marga</a></li><li><a href="https://dinaspupr.sabangkota.go.id/media/2021.09/se_dirjen_ck_nomor_16-se-dc-2020_tentang_standar_teknis_jalan_pada_permukiman1.pdf" rel="noopener">Surat Edaran Dirjen Cipta Karya Nomor 16/SE/DC/2020 tentang Standar Teknis Jalan pada Permukiman (koefisien pengaliran dan saluran)</a></li></ul>
+<h2>Artikel terkait</h2>
+<ul><li><a href="../perhitungan-dimensi-saluran-drainase/">Perhitungan Dimensi Saluran Drainase dengan Rumus Manning dan Contohnya</a></li><li><a href="../spesifikasi-teknis-saluran-drainase/">Spesifikasi Teknis Saluran Drainase: Bahan, Toleransi, dan Pengujian</a></li><li><a href="../contoh-kak-konsultan-perencanaan-drainase/">Contoh KAK Konsultan Perencanaan Drainase Perkotaan dan Penjelasan Setiap Bagian</a></li></ul>
+<p><a href="../">← Semua artikel</a></p>
+</article>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="in">
+    <div class="fcol">
+      <div class="flogo"><img src="../../assets/mark.png" width="26" height="66" alt=""><span>PT. Fasel Tjipta Indonesia</span></div>
+      <p>Perencanaan dan pengawasan infrastruktur, serta design &amp; build bangunan gedung.</p>
+    </div>
+    <div class="fcol"><h3>Info Perusahaan</h3><ul><li><a href="../../perusahaan/tentang-kami/">Tentang Kami</a></li><li><a href="../../perusahaan/visi-misi/">Visi, Misi &amp; Komitmen</a></li><li><a href="../../perusahaan/k3l/">Keselamatan Konstruksi</a></li></ul></div>
+    <div class="fcol"><h3>Lini Bisnis</h3><ul><li><a href="../../layanan/perencanaan-infrastruktur/">Perencanaan infrastruktur</a></li><li><a href="../../layanan/pengawasan-infrastruktur/">Pengawasan infrastruktur</a></li><li><a href="../../layanan/design-build/">Design & Build</a></li></ul></div>
+    <div class="fcol"><h3>Informasi</h3><ul><li><a href="../../proyek/">Proyek</a></li><li><a href="../../publikasi/">Publikasi Ilmiah</a></li><li><a href="../../artikel/">Artikel</a></li><li><a href="../../peta-situs/">Peta Situs</a></li></ul></div>
+  </div>
+  <div class="legal"><div class="in"><span>© 2026 PT. Fasel Tjipta Indonesia</span><span>Badan usaha ber-SBU · Tenaga ahli bersertifikat SKK</span></div></div>
+</footer>
+<script src="../../assets/site.js?v=9" defer></script>
+</body>
+</html>
