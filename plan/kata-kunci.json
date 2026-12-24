@@ -124,32 +124,32 @@
   {
    "kata_kunci": "jenjang skk teknik sipil",
    "kelompok": "Karir",
-   "status": "planned",
-   "slug": null
+   "status": "published",
+   "slug": "jenjang-skk-teknik-sipil"
   },
   {
    "kata_kunci": "lowongan tenaga ahli konsultan",
    "kelompok": "Karir",
-   "status": "planned",
-   "slug": null
+   "status": "published",
+   "slug": "lowongan-tenaga-ahli-konsultan"
   },
   {
    "kata_kunci": "freelance tenaga ahli sipil",
    "kelompok": "Karir",
-   "status": "planned",
-   "slug": null
+   "status": "published",
+   "slug": "freelance-tenaga-ahli-sipil"
   },
   {
    "kata_kunci": "skk ahli muda teknik jalan",
    "kelompok": "Karir",
-   "status": "planned",
-   "slug": null
+   "status": "published",
+   "slug": "skk-ahli-muda-teknik-jalan"
   },
   {
    "kata_kunci": "pt fasel tjipta indonesia",
    "kelompok": "Perusahaan",
-   "status": "planned",
-   "slug": null
+   "status": "published",
+   "slug": "pt-fasel-tjipta-indonesia"
   },
   {
    "kata_kunci": "fasel tjipta",
@@ -160,32 +160,32 @@
   {
    "kata_kunci": "konsultan pengawas drainase kota bogor",
    "kelompok": "Perusahaan",
-   "status": "planned",
-   "slug": null
+   "status": "published",
+   "slug": "konsultan-pengawas-drainase-kota-bogor"
   },
   {
    "kata_kunci": "konsultan perencanaan pedestrian bogor",
    "kelompok": "Perusahaan",
-   "status": "planned",
-   "slug": null
+   "status": "published",
+   "slug": "konsultan-perencanaan-pedestrian-bogor"
   },
   {
    "kata_kunci": "konsultan perencanaan jalan",
    "kelompok": "Perusahaan",
-   "status": "planned",
-   "slug": null
+   "status": "published",
+   "slug": "konsultan-perencanaan-jalan"
   },
   {
    "kata_kunci": "konsultan perencanaan bangunan gedung",
    "kelompok": "Perusahaan",
-   "status": "planned",
-   "slug": null
+   "status": "published",
+   "slug": "konsultan-perencanaan-bangunan-gedung"
   },
   {
    "kata_kunci": "tugas konsultan perencanaan",
    "kelompok": "Perusahaan",
-   "status": "planned",
-   "slug": null
+   "status": "published",
+   "slug": "tugas-konsultan-perencanaan"
   }
  ]
 }

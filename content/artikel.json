@@ -158,5 +158,85 @@
   "kata_kunci": "cara mendapatkan skk ahli muda",
   "kategori": "Manajemen Proyek",
   "tanggal": "2026-12-23"
+ },
+ {
+  "slug": "jenjang-skk-teknik-sipil",
+  "judul": "Jenjang SKK Teknik Sipil 1 sampai 9: Operator, Teknisi, dan Ahli",
+  "deskripsi": "Peta lengkap jenjang SKK teknik sipil 1 sampai 9: dasar KKNI, syarat pendidikan dan pengalaman, contoh jabatan kerja, dan kaitannya dengan posisi proyek.",
+  "kata_kunci": "jenjang skk teknik sipil",
+  "kategori": "Manajemen Proyek",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "slug": "lowongan-tenaga-ahli-konsultan",
+  "judul": "Lowongan Tenaga Ahli Konsultan: Cara Membaca, Dokumen, dan Tanda Bahaya",
+  "deskripsi": "Panduan membaca lowongan tenaga ahli konsultan konstruksi: jabatan kerja dan SKK, dokumen, aturan pengadaan, hitungan orang-bulan, dan tanda bahaya.",
+  "kata_kunci": "lowongan tenaga ahli konsultan",
+  "kategori": "Manajemen Proyek",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "slug": "freelance-tenaga-ahli-sipil",
+  "judul": "Freelance Tenaga Ahli Sipil: Ikatan Kerja, Pajak, BPJS, dan Jadwal Penugasan",
+  "deskripsi": "Panduan freelance tenaga ahli sipil di jasa konsultansi: PKWT atau perjanjian jasa, remunerasi, PPh 21 bukan pegawai, BPJS BPU, SKK, dan bentrok jadwal.",
+  "kata_kunci": "freelance tenaga ahli sipil",
+  "kategori": "Manajemen Proyek",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "slug": "skk-ahli-muda-teknik-jalan",
+  "judul": "SKK Ahli Muda Teknik Jalan: Unit Kompetensi, Bukti, dan Contoh Soal",
+  "deskripsi": "Isi SKK ahli muda teknik jalan menurut SKKNI 126/2021: 11 unit kompetensi, contoh bukti proyek, contoh soal hitungan, dan posisinya dalam KAK jalan.",
+  "kata_kunci": "skk ahli muda teknik jalan",
+  "kategori": "Jalan",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "slug": "pt-fasel-tjipta-indonesia",
+  "judul": "PT. Fasel Tjipta Indonesia: Profil, Legalitas, SBU, dan Riwayat Proyek",
+  "deskripsi": "Profil PT. Fasel Tjipta Indonesia di Kota Bogor: legalitas, arti SBU RK001 dan RK003 kualifikasi kecil, cara verifikasi di LPJK, lini kerja, dan proyek 2026.",
+  "kata_kunci": "pt. fasel tjipta indonesia",
+  "kategori": "Perencanaan",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "slug": "konsultan-pengawas-drainase-kota-bogor",
+  "judul": "Konsultan Pengawas Drainase Kota Bogor: Fokus Pemeriksaan di Kota Hujan",
+  "deskripsi": "Apa yang diperiksa konsultan pengawas drainase Kota Bogor: kondisi hujan dan sungai, MC-0, kemiringan dasar, galian, pracetak, crossing, dan contoh hitungan.",
+  "kata_kunci": "konsultan pengawas drainase kota bogor",
+  "kategori": "Drainase",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "slug": "konsultan-perencanaan-pedestrian-bogor",
+  "judul": "Konsultan Perencanaan Pedestrian Bogor: Lingkup Kerja dan Studi Kasus Jalan Mawar",
+  "deskripsi": "Lingkup kerja konsultan perencanaan pedestrian di Bogor: kendala trotoar kota, tahapan, hitungan tingkat pelayanan, dan studi kasus Jalan Mawar.",
+  "kata_kunci": "konsultan perencanaan pedestrian bogor",
+  "kategori": "Pedestrian",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "slug": "konsultan-perencanaan-jalan",
+  "judul": "Konsultan Perencanaan Jalan: Peran, Susunan Tim, Standar, dan Contoh Hitungan SDI",
+  "deskripsi": "Peran konsultan perencanaan jalan, susunan tim dan keluaran tiap disiplin, standar Bina Marga yang berlaku, serta contoh hitungan SDI satu segmen.",
+  "kata_kunci": "konsultan perencanaan jalan",
+  "kategori": "Jalan",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "slug": "konsultan-perencanaan-bangunan-gedung",
+  "judul": "Konsultan Perencanaan Bangunan Gedung: Aturan, Lingkup Disiplin, dan Keluaran",
+  "deskripsi": "Peran konsultan perencanaan bangunan gedung non-hunian: dasar PP 16/2021 dan Permen PUPR 22/2018, disiplin, keluaran per tahap, dan contoh hitungan KDB-KLB.",
+  "kata_kunci": "konsultan perencanaan bangunan gedung",
+  "kategori": "Bangunan Gedung",
+  "tanggal": "2026-12-25"
+ },
+ {
+  "slug": "tugas-konsultan-perencanaan",
+  "judul": "Tugas Konsultan Perencanaan: Dasar Hukum, Rincian per Tahap, dan Batas Kewenangan",
+  "deskripsi": "Tugas konsultan perencanaan jalan, drainase, dan gedung: dasar UU 2/2017, tugas per tahap sampai pengawasan berkala, batas kewenangan, dan contoh hitungan.",
+  "kata_kunci": "tugas konsultan perencanaan",
+  "kategori": "Perencanaan",
+  "tanggal": "2026-12-25"
  }
 ]
