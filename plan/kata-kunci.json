@@ -187,5 +187,67 @@
    "status": "published",
    "slug": "tugas-konsultan-perencanaan"
   }
+ ],
+ "kata_kunci_turunan": [
+  {
+   "kata_kunci": "contract change order",
+   "kelompok": "Pengadaan",
+   "status": "published",
+   "slug": "contract-change-order-cco"
+  },
+  {
+   "kata_kunci": "design and build adalah",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "design-and-build-adalah"
+  },
+  {
+   "kata_kunci": "guiding block",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "guiding-block-trotoar"
+  },
+  {
+   "kata_kunci": "intensitas curah hujan mononobe",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "intensitas-curah-hujan-mononobe"
+  },
+  {
+   "kata_kunci": "klasifikasi bangunan gedung negara",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "klasifikasi-bangunan-gedung-negara"
+  },
+  {
+   "kata_kunci": "lapis pondasi agregat kelas a",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "lapis-pondasi-agregat-kelas-a"
+  },
+  {
+   "kata_kunci": "mutual check 0",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "mutual-check-0-mc0"
+  },
+  {
+   "kata_kunci": "nilai cbr tanah dasar",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "nilai-cbr-tanah-dasar"
+  },
+  {
+   "kata_kunci": "superelevasi tikungan jalan",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "superelevasi-tikungan-jalan"
+  },
+  {
+   "kata_kunci": "uji slump beton",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "uji-slump-beton"
+  }
  ]
 }

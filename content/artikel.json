@@ -238,5 +238,85 @@
   "kata_kunci": "tugas konsultan perencanaan",
   "kategori": "Perencanaan",
   "tanggal": "2026-12-25"
+ },
+ {
+  "slug": "contract-change-order-cco",
+  "judul": "Contract Change Order (CCO): Dasar Hukum, Batas 10%, dan Contoh Hitungan",
+  "deskripsi": "Contract change order (CCO) pada kontrak konstruksi pemerintah: dasar Perpres 46/2025 dan LKPP 3/2026, harga satuan baru, dokumen, dan contoh cek batas 10%.",
+  "kata_kunci": "contract change order",
+  "kategori": "Manajemen Proyek",
+  "tanggal": "2026-12-27"
+ },
+ {
+  "slug": "design-and-build-adalah",
+  "judul": "Design and Build Adalah: Pengertian, Dasar Aturan, dan Alur Rancang Bangun",
+  "deskripsi": "Design and build adalah pola rancang bangun: satu penyedia untuk desain dan konstruksi. Aturan terbaru, beda dengan EPC, alur, risiko, dan contoh jadwal.",
+  "kata_kunci": "design and build adalah",
+  "kategori": "Design & Build",
+  "tanggal": "2026-12-27"
+ },
+ {
+  "slug": "guiding-block-trotoar",
+  "judul": "Guiding Block Trotoar: Jenis, Ukuran, Penempatan, dan Kesalahan Umum",
+  "deskripsi": "Panduan guiding block dan ubin peringatan di trotoar: ukuran SNI 8160, warna kontras, ruang bebas 0,6 m, penempatan di ramp dan halte, serta hitungan ubin.",
+  "kata_kunci": "guiding block",
+  "kategori": "Pedestrian",
+  "tanggal": "2026-12-27"
+ },
+ {
+  "slug": "intensitas-curah-hujan-mononobe",
+  "judul": "Intensitas Curah Hujan Mononobe: Rumus, Tabel IDF, dan Contoh Hitungan",
+  "deskripsi": "Cara menghitung intensitas curah hujan Mononobe dari R24 rencana dan waktu konsentrasi, lengkap dengan tabel IDF, contoh hitungan, dan keterbatasannya.",
+  "kata_kunci": "intensitas curah hujan mononobe",
+  "kategori": "Drainase",
+  "tanggal": "2026-12-27"
+ },
+ {
+  "slug": "klasifikasi-bangunan-gedung-negara",
+  "judul": "Klasifikasi Bangunan Gedung Negara: Kriteria, Harga Satuan, dan Komponen Biaya",
+  "deskripsi": "Kriteria kelas sederhana, tidak sederhana, dan khusus bangunan gedung negara menurut PP 16/2021, pengaruhnya pada SHST, biaya non-standar, dan contoh hitungan.",
+  "kata_kunci": "klasifikasi bangunan gedung negara",
+  "kategori": "Bangunan Gedung",
+  "tanggal": "2026-12-27"
+ },
+ {
+  "slug": "lapis-pondasi-agregat-kelas-a",
+  "judul": "Lapis Pondasi Agregat Kelas A: Gradasi, Sifat Bahan, dan Uji Kepadatan",
+  "deskripsi": "Fungsi, gradasi, sifat bahan, toleransi, dan uji kepadatan lapis pondasi agregat kelas A menurut Spesifikasi Umum Bina Marga 2025, dengan contoh hitungan.",
+  "kata_kunci": "lapis pondasi agregat kelas a",
+  "kategori": "Jalan",
+  "tanggal": "2026-12-27"
+ },
+ {
+  "slug": "mutual-check-0-mc0",
+  "judul": "Mutual Check 0 (MC-0): Pengertian, Dasar Aturan, Langkah, dan Berita Acara",
+  "deskripsi": "Mutual check 0 (MC-0) dan MC-100: dasar Perpres dan Peraturan LKPP, pihak yang terlibat, langkah pengukuran, isi berita acara, dan contoh tabel volume.",
+  "kata_kunci": "mutual check 0",
+  "kategori": "Pengawasan",
+  "tanggal": "2026-12-27"
+ },
+ {
+  "slug": "nilai-cbr-tanah-dasar",
+  "judul": "Nilai CBR Tanah Dasar: Uji, CBR Segmen, dan Perbaikan Menurut MDP 2024",
+  "deskripsi": "Nilai CBR tanah dasar: uji laboratorium SNI 1744:2012, uji DCP, CBR karakteristik persentil ke-10 MDP 2024, dan tebal perbaikan tanah dasar.",
+  "kata_kunci": "nilai cbr tanah dasar",
+  "kategori": "Jalan",
+  "tanggal": "2026-12-27"
+ },
+ {
+  "slug": "superelevasi-tikungan-jalan",
+  "judul": "Superelevasi Tikungan Jalan: Rumus, Rmin, dan Panjang Pencapaiannya",
+  "deskripsi": "Cara menghitung superelevasi tikungan jalan menurut Pedoman Desain Geometrik Jalan 2021: rumus e + f, Rmin, emax, panjang runoff, diagram, dan contoh hitungan.",
+  "kata_kunci": "superelevasi tikungan jalan",
+  "kategori": "Jalan",
+  "tanggal": "2026-12-27"
+ },
+ {
+  "slug": "uji-slump-beton",
+  "judul": "Uji Slump Beton: Alat, Prosedur SNI, Toleransi, dan Contoh Penilaian per Truk",
+  "deskripsi": "Uji slump beton menurut SNI 1972:2022: alat, prosedur, jenis keruntuhan, nilai dan toleransi slump dari Spesifikasi Umum 2025, serta contoh penilaian truk.",
+  "kata_kunci": "uji slump beton",
+  "kategori": "Pengawasan",
+  "tanggal": "2026-12-27"
  }
 ]

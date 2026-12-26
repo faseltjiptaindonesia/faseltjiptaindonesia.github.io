@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Superelevasi Tikungan Jalan: Rumus dan Contoh Hitungan | PT. Fasel Tjipta Indonesia</title>
+<meta name="description" content="Cara menghitung superelevasi tikungan jalan menurut Pedoman Desain Geometrik Jalan 2021: rumus e + f, Rmin, emax, panjang runoff, diagram, dan contoh hitungan.">
+<link rel="canonical" href="https://faseltjiptaindonesia.github.io/artikel/superelevasi-tikungan-jalan/">
+<link rel="alternate" hreflang="id" href="https://faseltjiptaindonesia.github.io/artikel/superelevasi-tikungan-jalan/">
+<link rel="alternate" hreflang="x-default" href="https://faseltjiptaindonesia.github.io/artikel/superelevasi-tikungan-jalan/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="PT. Fasel Tjipta Indonesia">
+<meta property="og:title" content="Superelevasi Tikungan Jalan: Rumus dan Contoh Hitungan | PT. Fasel Tjipta Indonesia">
+<meta property="og:description" content="Cara menghitung superelevasi tikungan jalan menurut Pedoman Desain Geometrik Jalan 2021: rumus e + f, Rmin, emax, panjang runoff, diagram, dan contoh hitungan.">
+<meta property="og:url" content="https://faseltjiptaindonesia.github.io/artikel/superelevasi-tikungan-jalan/">
+<meta property="og:image" content="https://faseltjiptaindonesia.github.io/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" href="../../favicon-48.png" type="image/png" sizes="48x48">
+<link rel="icon" href="../../favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="../../favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta name="theme-color" content="#121212">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css?v=9">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://faseltjiptaindonesia.github.io/#org", "name": "PT. Fasel Tjipta Indonesia", "url": "https://faseltjiptaindonesia.github.io/", "logo": {"@type": "ImageObject", "url": "https://faseltjiptaindonesia.github.io/assets/logo-square.png"}}, {"@type": "Article", "headline": "Superelevasi Tikungan Jalan: Rumus, Rmin, dan Panjang Pencapaiannya", "description": "Cara menghitung superelevasi tikungan jalan menurut Pedoman Desain Geometrik Jalan 2021: rumus e + f, Rmin, emax, panjang runoff, diagram, dan contoh hitungan.", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "id-ID", "mainEntityOfPage": "https://faseltjiptaindonesia.github.io/artikel/superelevasi-tikungan-jalan/", "image": "https://faseltjiptaindonesia.github.io/assets/og.png", "author": {"@id": "https://faseltjiptaindonesia.github.io/#org"}, "publisher": {"@id": "https://faseltjiptaindonesia.github.io/#org"}, "articleSection": "Jalan", "keywords": "superelevasi tikungan jalan"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://faseltjiptaindonesia.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Artikel", "item": "https://faseltjiptaindonesia.github.io/artikel/"}, {"@type": "ListItem", "position": 3, "name": "Superelevasi Tikungan Jalan: Rumus, Rmin, dan Panjang Pencapaiannya", "item": "https://faseltjiptaindonesia.github.io/artikel/superelevasi-tikungan-jalan/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Berapa superelevasi maksimum untuk jalan perkotaan?", "acceptedAnswer": {"@type": "Answer", "text": "Pedoman Desain Geometrik Jalan 2021 menetapkan superelevasi maksimum 8% untuk jalan antarkota, perkotaan, dan bebas hambatan. Tabel Rmin juga menyediakan emax 4% yang pemakaiannya dibatasi untuk jalan dalam kondisi perkotaan, dengan konsekuensi jari-jari minimum lebih besar."}}, {"@type": "Question", "name": "Apa beda superelevation runoff dan tangent runout?", "acceptedAnswer": {"@type": "Answer", "text": "Tangent runout adalah panjang untuk memutar lajur luar dari kemiringan normal sampai datar. Superelevation runoff adalah panjang dari kondisi datar sampai superelevasi penuh. Jumlah keduanya adalah panjang peralihan total."}}, {"@type": "Question", "name": "Mengapa kelandaian relatif dibatasi?", "acceptedAnswer": {"@type": "Answer", "text": "Kelandaian relatif adalah selisih kelandaian memanjang tepi perkerasan terhadap sumbu putar. Bila terlalu besar, tepi jalan tampak patah dan kendaraan terasa terguling saat masuk tikungan. Pada 60 km/jam batasnya 0,60%."}}, {"@type": "Question", "name": "Apakah superelevasi boleh lebih kecil dari kemiringan normal jalan?", "acceptedAnswer": {"@type": "Answer", "text": "Pedoman menganjurkan superelevasi setidaknya sama dengan kemiringan normal jalan lurus, yaitu 3% di daerah bercurah hujan tinggi, kecuali tikungan berjari-jari sangat besar yang memenuhi syarat untuk tetap memakai kemiringan normal."}}]}]}</script>
+</head>
+<body class="solid">
+<header id="top">
+  <div class="util"><div class="in"><span class="lang on">ID</span><span class="sep">|</span><a class="lang" href="../../en/" hreflang="en" lang="en">EN</a><span class="sep">·</span><a href="../../peta-situs/">Peta Situs</a></div></div>
+  <div class="nav">
+    <a class="logo" href="../../" aria-label="PT. Fasel Tjipta Indonesia, beranda"><img src="../../assets/mark.png" width="19" height="48" alt=""><span class="lt">PT. Fasel Tjipta Indonesia</span></a>
+    <button class="burger" type="button" aria-label="Buka menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav aria-label="Menu utama"><ul class="menu"><li class="dd"><button class="top" type="button" aria-expanded="false">Info Perusahaan<i aria-hidden="true"></i></button><ul><li><a href="../../perusahaan/tentang-kami/">Tentang Kami</a></li><li><a href="../../perusahaan/visi-misi/">Visi, Misi &amp; Komitmen</a></li><li><a href="../../perusahaan/k3l/">Keselamatan Konstruksi (K3L)</a></li></ul></li><li class="dd"><button class="top" type="button" aria-expanded="false">Lini Bisnis<i aria-hidden="true"></i></button><ul><li><a href="../../layanan/perencanaan-infrastruktur/">Perencanaan infrastruktur</a></li><li><a href="../../layanan/pengawasan-infrastruktur/">Pengawasan infrastruktur</a></li><li><a href="../../layanan/design-build/">Design & Build</a></li></ul></li><li><a class="top" href="../../proyek/">Proyek</a></li><li><a class="top" href="../../publikasi/">Publikasi</a></li><li><a class="top" href="../../artikel/" aria-current="page">Artikel</a></li></ul></nav>
+  </div>
+</header>
+<main>
+<section class="banner">
+  <div class="in">
+    <nav class="crumb" aria-label="Breadcrumb"><a href="../../">Beranda</a><span>/</span><a href="../">Artikel</a><span>/</span><span>Jalan</span></nav>
+    <h1>Superelevasi Tikungan Jalan: Rumus, Rmin, dan Panjang Pencapaiannya</h1>
+    <p class="lead">Cara menghitung superelevasi tikungan jalan menurut Pedoman Desain Geometrik Jalan 2021: rumus e + f, Rmin, emax, panjang runoff, diagram, dan contoh hitungan.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="in narrow">
+<p class="note">27 Desember 2026 · Jalan</p>
+<article class="prose">
+<p>Superelevasi tikungan jalan adalah kemiringan melintang perkerasan yang dibuat miring ke arah pusat lengkung agar kendaraan dapat berbelok dengan aman dan nyaman. Tanpa superelevasi, seluruh gaya sentrifugal harus ditahan oleh gesekan ban, sehingga kendaraan mudah tergelincir saat jalan basah. Artikel ini membahas dasar perhitungannya menurut Pedoman Desain Geometrik Jalan Direktorat Jenderal Bina Marga: rumus e + f, jari-jari minimum, batas superelevasi, panjang pencapaian, diagram peralihan kemiringan, contoh hitungan, dan kesalahan yang sering ditemukan di lapangan.</p>
+<h2>Pengertian superelevasi tikungan jalan</h2>
+<p>Pada bagian lurus, perkerasan jalan dua lajur biasanya dibuat dengan kemiringan melintang normal 2–3% ke kedua sisi dari sumbu agar air hujan cepat mengalir ke bahu dan saluran. Ketika jalan memasuki tikungan, kemiringan itu diubah secara bertahap sampai seluruh lebar perkerasan miring ke satu arah, yaitu ke dalam tikungan. Kemiringan penuh di busur lingkaran inilah yang disebut superelevasi (e), dinyatakan dalam persen atau m/m.</p>
+<p>Superelevasi bekerja bersama gesekan samping (f) antara ban dan perkerasan. Komponen berat kendaraan pada bidang miring membantu menahan percepatan sentripetal, sedangkan sisanya ditanggung gesekan. Karena kemampuan gesekan berkurang saat kecepatan naik dan saat permukaan basah, pedoman membatasi nilai f yang boleh dipakai untuk desain, lalu menetapkan superelevasi maksimum agar kendaraan lambat atau berhenti di tikungan tidak tergelincir ke dalam.</p>
+<h2>Dasar aturan yang berlaku</h2>
+<table>
+<thead><tr><th>Dokumen</th><th>Peran dalam desain superelevasi</th></tr></thead>
+<tbody>
+<tr><td>Pedoman Desain Geometrik Jalan Nomor 13/P/BM/2021, diberlakukan dengan Surat Edaran Direktur Jenderal Bina Marga Nomor 20/SE/Db/2021</td><td>Rumus dasar lengkung, Rmin, superelevasi maksimum dan minimum, kelandaian relatif, laju rotasi, tabel panjang pencapaian superelevasi. Menggantikan Tata Cara Perencanaan Geometrik Jalan Antar Kota 1997 dan tercatat berstatus berlaku di laman NSPK Bina Marga.</td></tr>
+<tr><td>Permen PUPR Nomor 5 Tahun 2023 tentang Persyaratan Teknis Jalan dan Perencanaan Teknis Jalan</td><td>Payung persyaratan teknis jalan. Peraturan ini mencabut Permen PU 19/PRT/M/2011 yang menjadi rujukan batas superelevasi di dalam pedoman 2021.</td></tr>
+</tbody>
+</table>
+<p>Pedoman 2021 berlaku untuk jalan antarkota, jalan perkotaan, dan jalan bebas hambatan. Angka yang dikutip di bawah ini berasal dari subbab 5.4.2 pedoman tersebut.</p>
+<h2>Rumus e + f dan jari-jari minimum</h2>
+<p>Hubungan dasar kendaraan di tikungan dituliskan dalam persamaan (11) pedoman:</p>
+<p><strong>R = V² / (127 (e + f))</strong>, atau ditulis ulang <strong>e + f = V² / (127 R)</strong></p>
+<p>dengan R jari-jari tikungan (m), V kecepatan (km/jam), e superelevasi (m/m), dan f koefisien gesek samping. Jari-jari minimum (Rmin) diperoleh dengan memasukkan kecepatan desain, superelevasi maksimum, dan f maksimum. Tabel 5-18 pedoman memberikan nilainya; sebagian ditampilkan di bawah.</p>
+<table>
+<thead><tr><th>VD (km/jam)</th><th>f</th><th>Rmin, emax 4% (m)</th><th>Rmin, emax 6% (m)</th><th>Rmin, emax 8% (m)</th></tr></thead>
+<tbody>
+<tr><td>30</td><td>0,17</td><td>35</td><td>30</td><td>30</td></tr>
+<tr><td>40</td><td>0,17</td><td>60</td><td>55</td><td>50</td></tr>
+<tr><td>50</td><td>0,16</td><td>100</td><td>90</td><td>80</td></tr>
+<tr><td>60</td><td>0,15</td><td>150</td><td>135</td><td>125</td></tr>
+<tr><td>70</td><td>0,14</td><td>215</td><td>195</td><td>175</td></tr>
+<tr><td>80</td><td>0,14</td><td>280</td><td>250</td><td>230</td></tr>
+</tbody>
+</table>
+<p>Sebagai pemeriksaan, untuk VD = 60 km/jam, e = 0,08, dan f = 0,15: Rmin = 60² / (127 × 0,23) = 3.600 / 29,21 = 123,2 m, yang dibulatkan menjadi 125 m di tabel. Dengan e = 0,04 hasilnya 3.600 / (127 × 0,19) = 149,2 m, dibulatkan 150 m. Pedoman juga meminta Rmin diperbesar 10% untuk setiap 1% kelandaian turunan di atas 3%, karena pengemudi cenderung melaju lebih cepat di turunan curam.</p>
+<h2>Superelevasi maksimum dan minimum</h2>
+<ul>
+<li><strong>Maksimum.</strong> Subbab 5.4.2.10.2 menetapkan superelevasi maksimum 8% untuk jalan antarkota, jalan perkotaan, dan jalan bebas hambatan.</li>
+<li><strong>emax 4% untuk perkotaan.</strong> Catatan Tabel 5-18 membatasi pemakaian emax 4% hanya untuk jalan dalam kondisi perkotaan. Di kota, kecepatan lebih rendah, kendaraan sering berhenti di tikungan, dan tepi perkerasan harus menyesuaikan kereb, akses persil, serta trotoar, sehingga superelevasi besar sulit diterapkan. Akibatnya Rmin menjadi lebih besar, misalnya 150 m pada 60 km/jam.</li>
+<li><strong>Minimum.</strong> Subbab 5.4.2.10.3 menganjurkan agar setiap tikungan pada kecepatan rendah dan menengah memiliki superelevasi setidaknya sama dengan kemiringan normal jalan lurus, yaitu 3% di daerah bercurah hujan tinggi. Tikungan yang sangat landai boleh mempertahankan kemiringan normal (adverse) bila jari-jarinya memenuhi tabel tersendiri di pedoman.</li>
+</ul>
+<p>Superelevasi desain untuk jari-jari di antara Rmin dan batas lereng normal tidak dihitung linear. Pedoman memakai distribusi e dan f berbentuk parabola dengan kecepatan tempuh rata-rata yang lebih rendah dari kecepatan desain (Tabel 5-20, misalnya 55 km/jam untuk VD 60 km/jam). Hasilnya sudah ditabelkan dalam Tabel 5-23 sampai 5-40, lengkap dengan panjang pencapaiannya.</p>
+<h2>Panjang pencapaian superelevasi</h2>
+<p>Peralihan dari kemiringan normal ke superelevasi penuh dibagi menjadi dua bagian:</p>
+<ol>
+<li><strong>Tangent runout (Tro):</strong> panjang untuk memutar lajur sisi luar dari kemiringan normal sampai datar (0%).</li>
+<li><strong>Superelevation runoff (Sro atau Ls):</strong> panjang dari kondisi datar sampai superelevasi penuh.</li>
+</ol>
+<p>Panjang runoff dihitung dengan persamaan (14):</p>
+<p><strong>Ls = (w × n1 × ed / Δ) × bw</strong></p>
+<p>dengan w lebar satu lajur (m), n1 jumlah lajur yang diputar, ed superelevasi desain (%), Δ kelandaian relatif maksimum (%), dan bw faktor penyesuaian jumlah lajur. Kelandaian relatif adalah selisih kelandaian memanjang antara tepi perkerasan dan sumbu putar. Batas ini menjaga tepi perkerasan tidak terlihat patah dan kendaraan tidak terasa terguling.</p>
+<table>
+<thead><tr><th>VD (km/jam)</th><th>Δ maksimum (%)</th><th>Setara</th></tr></thead>
+<tbody>
+<tr><td>40</td><td>0,70</td><td>1:143</td></tr>
+<tr><td>50</td><td>0,65</td><td>1:154</td></tr>
+<tr><td>60</td><td>0,60</td><td>1:167</td></tr>
+<tr><td>70</td><td>0,55</td><td>1:182</td></tr>
+<tr><td>80</td><td>0,50</td><td>1:200</td></tr>
+</tbody>
+</table>
+<p>Nilai di atas dikutip dari Tabel 5-21. Tabel 5-22 memberi bw = 1,00 untuk satu lajur diputar, 0,83 untuk 1,5 lajur, dan 0,75 untuk dua lajur. Faktor ini membuat jalan empat lajur tidak memerlukan runoff dua kali lebih panjang dari jalan dua lajur.</p>
+<p>Selain kelandaian relatif, subbab 5.4.2.10.6 membatasi laju rotasi kemiringan, yaitu 3,5% per detik untuk VD di bawah 80 km/jam dan 2,5% per detik untuk VD 80 km/jam atau lebih. Persamaan (13), Lrr = 0,278 (e1 − e2) V / r, dipakai untuk memeriksa apakah runoff cukup panjang terhadap kriteria ini.</p>
+<h2>Diagram pencapaian superelevasi</h2>
+<p>Diagram pencapaian menggambarkan kemiringan tepi luar, sumbu, dan tepi dalam perkerasan terhadap stasiun. Pada jalan dua lajur tanpa median, perkerasan diputar terhadap sumbu jalan. Urutannya:</p>
+<ol>
+<li>Lajur luar berputar dari kemiringan normal 2% ke arah luar menjadi datar (0%) sepanjang Tro, sementara lajur dalam tetap pada kemiringan normalnya.</li>
+<li>Lajur luar terus berputar sampai miring 2% ke arah dalam, sehingga kedua lajur miring searah sebesar 2% (kondisi yang di tabel pedoman ditandai RC, lereng luar diputar).</li>
+<li>Kedua lajur berputar bersama sampai superelevasi penuh di busur lingkaran.</li>
+</ol>
+<p>Pada tikungan lingkaran penuh tanpa lengkung peralihan, sebagian runoff terpaksa berada di jalan lurus dan sebagian di busur. Subbab 5.4.2.11.1 merekomendasikan 70% runoff berada di bagian lurus untuk kecepatan desain di atas 80 km/jam, dan bagian runoff di dalam busur tidak lebih dari 1 detik waktu tempuh dengan batas 30 m. Pada tikungan spiral-lingkaran-spiral, runoff ditempatkan di sepanjang lengkung peralihan.</p>
+<h2>Contoh hitungan superelevasi tikungan jalan antarkota</h2>
+<p>Data: jalan antarkota dua lajur dua arah tanpa median, lebar lajur 3,50 m, kemiringan normal 2%, VD = 60 km/jam, emax = 8%, tikungan lingkaran penuh dengan R = 200 m.</p>
+<ol>
+<li><strong>Periksa jari-jari.</strong> R = 200 m lebih besar dari Rmin 125 m. Tikungan dapat dipakai.</li>
+<li><strong>Superelevasi desain.</strong> Tabel 5-23 (en 2%, emax 8%, lajur 3,50 m) memberi e = 7,0% untuk R = 200 m pada 60 km/jam.</li>
+<li><strong>Gesekan yang dibutuhkan.</strong> e + f = 60² / (127 × 200) = 0,142, sehingga f = 0,142 − 0,070 = 0,072, jauh di bawah f maksimum 0,15.</li>
+<li><strong>Panjang runoff.</strong> Satu lajur diputar terhadap sumbu (n1 = 1, bw = 1,00), Δ = 0,60%: Ls = 3,50 × 1 × 7,0 / 0,60 = 40,8 m, dibulatkan 41 m, sama dengan nilai tabel. Untuk jalan empat lajur tak terbagi (n1 = 2, bw = 0,75) hasilnya 61,25 m, di tabel tercantum 62 m.</li>
+<li><strong>Tangent runout.</strong> Dengan kelandaian relatif yang sama, memutar lajur luar dari −2% ke 0% memerlukan 3,50 × 2 / 0,60 = 11,7 m. Panjang peralihan total sekitar 41 + 11,7 = 52,7 m.</li>
+<li><strong>Periksa laju rotasi.</strong> Lrr = 0,278 × (7,0 − 0) × 60 / 3,5 = 33,4 m, lebih pendek dari 41 m sehingga laju rotasi memenuhi.</li>
+</ol>
+<p>Bila pembagian 70% di bagian lurus juga dipakai pada contoh ini, 28,7 m runoff berada sebelum titik TC dan 12,3 m di dalam busur. Satu detik waktu tempuh pada 60 km/jam sama dengan 16,7 m, sehingga 12,3 m masih memenuhi batas. Kemiringan kedua lajur di setiap titik kunci menjadi seperti berikut.</p>
+<table>
+<thead><tr><th>Titik</th><th>Jarak terhadap TC (m)</th><th>Lajur luar</th><th>Lajur dalam</th></tr></thead>
+<tbody>
+<tr><td>Awal tangent runout</td><td>−40,4</td><td>−2,0%</td><td>+2,0%</td></tr>
+<tr><td>Lajur luar datar, awal runoff</td><td>−28,7</td><td>0,0%</td><td>+2,0%</td></tr>
+<tr><td>Kedua lajur miring 2% searah</td><td>−17,0</td><td>+2,0%</td><td>+2,0%</td></tr>
+<tr><td>TC (awal busur)</td><td>0</td><td>+4,9%</td><td>+4,9%</td></tr>
+<tr><td>Superelevasi penuh</td><td>+12,3</td><td>+7,0%</td><td>+7,0%</td></tr>
+</tbody>
+</table>
+<p>Tanda positif berarti permukaan miring ke arah dalam tikungan; tanda negatif berarti miring ke arah luar.</p>
+<p>Pada superelevasi penuh, tepi luar perkerasan berada 3,50 × 0,07 = 0,245 m di atas sumbu dan tepi dalam 0,245 m di bawahnya. Selisih ini dicapai dalam 41 m, sehingga kelandaian relatifnya tepat 0,60%. Angka elevasi tepi inilah yang perlu dicantumkan di gambar potongan melintang setiap stasiun agar pelaksana tidak menebak.</p>
+<h2>Kesalahan umum di lapangan</h2>
+<ul>
+<li><strong>Runoff dipendekkan.</strong> Bila peralihan 7% dipaksakan dalam 20 m, kelandaian relatifnya menjadi 3,50 × 7 / 20 = 1,23%, dua kali batas 0,60%. Tepi perkerasan tampak patah dan kendaraan terasa terguling saat masuk tikungan.</li>
+<li><strong>Genangan di titik kemiringan nol.</strong> Di sekitar titik ketika lajur luar datar, air tidak mengalir ke samping. Bila kelandaian memanjang di lokasi itu juga hampir datar, air menggenang dan memicu aquaplaning. Untuk lengkung peralihan yang panjang dengan superelevasi kecil, pedoman menyarankan laju rotasi dinaikkan di sekitar titik superelevasi nol agar jalur aliran air lebih pendek. Pedoman juga menganjurkan saluran bawah permukaan di kedua sisi perkerasan bila kemiringan melintang lebih landai dari 0,02 m/m di daerah peralihan.</li>
+<li><strong>Drainase sisi dalam tidak disiapkan.</strong> Di busur, seluruh air permukaan berpindah ke tepi dalam. Bahu, saluran, atau inlet di sisi dalam harus dihitung untuk menampung air dari seluruh lebar perkerasan, bukan setengahnya. Cara menghitung kapasitasnya dibahas di artikel <a href="../perhitungan-dimensi-saluran-drainase/">perhitungan dimensi saluran drainase</a>.</li>
+<li><strong>Superelevasi hilang saat pelapisan ulang.</strong> Lapis tambah dihampar dengan tebal seragam di atas tikungan yang kemiringannya sudah kurang, sehingga kekurangan superelevasi terbawa. Penelitian di Jalan Lingkar Sumpiuh, Banyumas, menemukan dua tikungan dengan superelevasi eksisting 2,0% dan 0,7%, padahal kebutuhan hitungannya 7,75% dan 6,45%.</li>
+<li><strong>Sumbu putar tidak konsisten.</strong> Gambar memutar terhadap sumbu, tetapi pelaksana menahan tepi dalam tetap, sehingga elevasi tepi luar naik dua kali lipat dan bertabrakan dengan elevasi bahu, kereb, atau akses persil.</li>
+<li><strong>Tikungan balik terlalu dekat.</strong> Dua tikungan berlawanan arah tanpa bagian lurus yang cukup membuat superelevasi tidak sempat berbalik penuh. Pedoman meminta jarak antartikungan yang memadai, atau runoff diperpanjang paling jauh 1 detik waktu tempuh ke dalam busur.</li>
+</ul>
+<p>Superelevasi ditetapkan pada tahap kriteria desain dan desain geometrik, setelah data topografi dan kecepatan desain tersedia. Urutan pekerjaannya dijelaskan di artikel <a href="../tahapan-perencanaan-jalan/">tahapan perencanaan jalan</a>, sedangkan pembagian tugas tim disiplin dibahas di artikel <a href="../konsultan-perencanaan-jalan/">konsultan perencanaan jalan</a>. Lingkup pekerjaan perencanaan yang ditangani PT. Fasel Tjipta Indonesia dapat dilihat di halaman <a href="../../layanan/perencanaan-infrastruktur/">perencanaan infrastruktur</a>.</p>
+<h2>Pertanyaan yang sering diajukan</h2>
+</article>
+<div class="faq"><details><summary>Berapa superelevasi maksimum untuk jalan perkotaan?</summary><p>Pedoman Desain Geometrik Jalan 2021 menetapkan superelevasi maksimum 8% untuk jalan antarkota, perkotaan, dan bebas hambatan. Tabel Rmin juga menyediakan emax 4% yang pemakaiannya dibatasi untuk jalan dalam kondisi perkotaan, dengan konsekuensi jari-jari minimum lebih besar.</p></details><details><summary>Apa beda superelevation runoff dan tangent runout?</summary><p>Tangent runout adalah panjang untuk memutar lajur luar dari kemiringan normal sampai datar. Superelevation runoff adalah panjang dari kondisi datar sampai superelevasi penuh. Jumlah keduanya adalah panjang peralihan total.</p></details><details><summary>Mengapa kelandaian relatif dibatasi?</summary><p>Kelandaian relatif adalah selisih kelandaian memanjang tepi perkerasan terhadap sumbu putar. Bila terlalu besar, tepi jalan tampak patah dan kendaraan terasa terguling saat masuk tikungan. Pada 60 km/jam batasnya 0,60%.</p></details><details><summary>Apakah superelevasi boleh lebih kecil dari kemiringan normal jalan?</summary><p>Pedoman menganjurkan superelevasi setidaknya sama dengan kemiringan normal jalan lurus, yaitu 3% di daerah bercurah hujan tinggi, kecuali tikungan berjari-jari sangat besar yang memenuhi syarat untuk tetap memakai kemiringan normal.</p></details></div>
+<article class="prose">
+<h2>Rujukan</h2>
+<ul><li><a href="https://binamarga.pu.go.id/index.php/nspk/detail/surat-edaran-direktur-jenderal-bina-marga-nomor-20sedb2021-tentang-pedoman-desain-geometrik-jalan-pedoman-nomor-13pbm2021" rel="noopener">Surat Edaran Direktur Jenderal Bina Marga Nomor 20/SE/Db/2021 tentang Pedoman Desain Geometrik Jalan (Pedoman Nomor 13/P/BM/2021)</a></li><li><a href="https://peraturan.bpk.go.id/Details/257264/permen-pupr-no-5-tahun-2023" rel="noopener">Peraturan Menteri PUPR Nomor 5 Tahun 2023 tentang Persyaratan Teknis Jalan dan Perencanaan Teknis Jalan (JDIH BPK)</a></li><li><a href="https://ejournal2.undip.ac.id/index.php/potensi/article/download/24233/11599" rel="noopener">Analisis geometrik lokasi rawan kecelakaan di Jalan Lingkar Sumpiuh, Banyumas (Jurnal Proyek Teknik Sipil, 2024)</a></li></ul>
+<h2>Artikel terkait</h2>
+<ul><li><a href="../nilai-cbr-tanah-dasar/">Nilai CBR Tanah Dasar: Uji, CBR Segmen, dan Perbaikan Menurut MDP 2024</a></li><li><a href="../lapis-pondasi-agregat-kelas-a/">Lapis Pondasi Agregat Kelas A: Gradasi, Sifat Bahan, dan Uji Kepadatan</a></li><li><a href="../konsultan-perencanaan-jalan/">Konsultan Perencanaan Jalan: Peran, Susunan Tim, Standar, dan Contoh Hitungan SDI</a></li></ul>
+<p><a href="../">← Semua artikel</a></p>
+</article>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="in">
+    <div class="fcol">
+      <div class="flogo"><img src="../../assets/mark.png" width="26" height="66" alt=""><span>PT. Fasel Tjipta Indonesia</span></div>
+      <p>Perencanaan dan pengawasan infrastruktur, serta design &amp; build bangunan gedung.</p>
+    </div>
+    <div class="fcol"><h3>Info Perusahaan</h3><ul><li><a href="../../perusahaan/tentang-kami/">Tentang Kami</a></li><li><a href="../../perusahaan/visi-misi/">Visi, Misi &amp; Komitmen</a></li><li><a href="../../perusahaan/k3l/">Keselamatan Konstruksi</a></li></ul></div>
+    <div class="fcol"><h3>Lini Bisnis</h3><ul><li><a href="../../layanan/perencanaan-infrastruktur/">Perencanaan infrastruktur</a></li><li><a href="../../layanan/pengawasan-infrastruktur/">Pengawasan infrastruktur</a></li><li><a href="../../layanan/design-build/">Design & Build</a></li></ul></div>
+    <div class="fcol"><h3>Informasi</h3><ul><li><a href="../../proyek/">Proyek</a></li><li><a href="../../publikasi/">Publikasi Ilmiah</a></li><li><a href="../../artikel/">Artikel</a></li><li><a href="../../peta-situs/">Peta Situs</a></li></ul></div>
+  </div>
+  <div class="legal"><div class="in"><span>© 2026 PT. Fasel Tjipta Indonesia</span><span>Badan usaha ber-SBU · Tenaga ahli bersertifikat SKK</span></div></div>
+</footer>
+<script src="../../assets/site.js?v=9" defer></script>
+</body>
+</html>

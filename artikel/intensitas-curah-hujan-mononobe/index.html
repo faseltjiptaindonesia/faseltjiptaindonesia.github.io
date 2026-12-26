@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intensitas Curah Hujan Mononobe: Rumus, Tabel IDF, dan Contoh Hitungan | PT. Fasel Tjipta Indonesia</title>
+<meta name="description" content="Cara menghitung intensitas curah hujan Mononobe dari R24 rencana dan waktu konsentrasi, lengkap dengan tabel IDF, contoh hitungan, dan keterbatasannya.">
+<link rel="canonical" href="https://faseltjiptaindonesia.github.io/artikel/intensitas-curah-hujan-mononobe/">
+<link rel="alternate" hreflang="id" href="https://faseltjiptaindonesia.github.io/artikel/intensitas-curah-hujan-mononobe/">
+<link rel="alternate" hreflang="x-default" href="https://faseltjiptaindonesia.github.io/artikel/intensitas-curah-hujan-mononobe/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="PT. Fasel Tjipta Indonesia">
+<meta property="og:title" content="Intensitas Curah Hujan Mononobe: Rumus, Tabel IDF, dan Contoh Hitungan | PT. Fasel Tjipta Indonesia">
+<meta property="og:description" content="Cara menghitung intensitas curah hujan Mononobe dari R24 rencana dan waktu konsentrasi, lengkap dengan tabel IDF, contoh hitungan, dan keterbatasannya.">
+<meta property="og:url" content="https://faseltjiptaindonesia.github.io/artikel/intensitas-curah-hujan-mononobe/">
+<meta property="og:image" content="https://faseltjiptaindonesia.github.io/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" href="../../favicon-48.png" type="image/png" sizes="48x48">
+<link rel="icon" href="../../favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="../../favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta name="theme-color" content="#121212">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css?v=9">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://faseltjiptaindonesia.github.io/#org", "name": "PT. Fasel Tjipta Indonesia", "url": "https://faseltjiptaindonesia.github.io/", "logo": {"@type": "ImageObject", "url": "https://faseltjiptaindonesia.github.io/assets/logo-square.png"}}, {"@type": "Article", "headline": "Intensitas Curah Hujan Mononobe: Rumus, Tabel IDF, dan Contoh Hitungan", "description": "Cara menghitung intensitas curah hujan Mononobe dari R24 rencana dan waktu konsentrasi, lengkap dengan tabel IDF, contoh hitungan, dan keterbatasannya.", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "id-ID", "mainEntityOfPage": "https://faseltjiptaindonesia.github.io/artikel/intensitas-curah-hujan-mononobe/", "image": "https://faseltjiptaindonesia.github.io/assets/og.png", "author": {"@id": "https://faseltjiptaindonesia.github.io/#org"}, "publisher": {"@id": "https://faseltjiptaindonesia.github.io/#org"}, "articleSection": "Drainase", "keywords": "intensitas curah hujan mononobe"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://faseltjiptaindonesia.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Artikel", "item": "https://faseltjiptaindonesia.github.io/artikel/"}, {"@type": "ListItem", "position": 3, "name": "Intensitas Curah Hujan Mononobe: Rumus, Tabel IDF, dan Contoh Hitungan", "item": "https://faseltjiptaindonesia.github.io/artikel/intensitas-curah-hujan-mononobe/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Apa rumus intensitas curah hujan Mononobe?", "acceptedAnswer": {"@type": "Answer", "text": "I = (R24/24) × (24/tc)^(2/3), dengan I intensitas hujan (mm/jam), R24 curah hujan harian maksimum rencana (mm), dan tc waktu konsentrasi dalam jam."}}, {"@type": "Question", "name": "Dari mana nilai R24 diperoleh?", "acceptedAnswer": {"@type": "Answer", "text": "Dari analisis frekuensi seri hujan harian maksimum tahunan pos hujan setempat, misalnya dengan distribusi Gumbel atau Log Pearson III, untuk periode ulang yang sesuai fungsi jalan atau saluran."}}, {"@type": "Question", "name": "Berapa periode ulang hujan untuk saluran drainase jalan?", "acceptedAnswer": {"@type": "Answer", "text": "Tabel 5-3 Pedoman Desain Drainase Jalan 2021 menetapkan 100 tahun untuk jalan tol, 50 tahun untuk jalan arteri dan kolektor, dan 25 tahun untuk jalan lokal."}}, {"@type": "Question", "name": "Kapan rumus Mononobe sebaiknya tidak dipakai?", "acceptedAnswer": {"@type": "Answer", "text": "Bila tersedia data hujan jam-jaman atau menit-menitan yang cukup panjang, kurva IDF sebaiknya disusun langsung dari data itu. Mononobe juga tidak dipakai untuk daerah tangkapan besar yang memerlukan analisis hidrograf."}}]}]}</script>
+</head>
+<body class="solid">
+<header id="top">
+  <div class="util"><div class="in"><span class="lang on">ID</span><span class="sep">|</span><a class="lang" href="../../en/" hreflang="en" lang="en">EN</a><span class="sep">·</span><a href="../../peta-situs/">Peta Situs</a></div></div>
+  <div class="nav">
+    <a class="logo" href="../../" aria-label="PT. Fasel Tjipta Indonesia, beranda"><img src="../../assets/mark.png" width="19" height="48" alt=""><span class="lt">PT. Fasel Tjipta Indonesia</span></a>
+    <button class="burger" type="button" aria-label="Buka menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav aria-label="Menu utama"><ul class="menu"><li class="dd"><button class="top" type="button" aria-expanded="false">Info Perusahaan<i aria-hidden="true"></i></button><ul><li><a href="../../perusahaan/tentang-kami/">Tentang Kami</a></li><li><a href="../../perusahaan/visi-misi/">Visi, Misi &amp; Komitmen</a></li><li><a href="../../perusahaan/k3l/">Keselamatan Konstruksi (K3L)</a></li></ul></li><li class="dd"><button class="top" type="button" aria-expanded="false">Lini Bisnis<i aria-hidden="true"></i></button><ul><li><a href="../../layanan/perencanaan-infrastruktur/">Perencanaan infrastruktur</a></li><li><a href="../../layanan/pengawasan-infrastruktur/">Pengawasan infrastruktur</a></li><li><a href="../../layanan/design-build/">Design & Build</a></li></ul></li><li><a class="top" href="../../proyek/">Proyek</a></li><li><a class="top" href="../../publikasi/">Publikasi</a></li><li><a class="top" href="../../artikel/" aria-current="page">Artikel</a></li></ul></nav>
+  </div>
+</header>
+<main>
+<section class="banner">
+  <div class="in">
+    <nav class="crumb" aria-label="Breadcrumb"><a href="../../">Beranda</a><span>/</span><a href="../">Artikel</a><span>/</span><span>Drainase</span></nav>
+    <h1>Intensitas Curah Hujan Mononobe: Rumus, Tabel IDF, dan Contoh Hitungan</h1>
+    <p class="lead">Cara menghitung intensitas curah hujan Mononobe dari R24 rencana dan waktu konsentrasi, lengkap dengan tabel IDF, contoh hitungan, dan keterbatasannya.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="in narrow">
+<p class="note">27 Desember 2026 · Drainase</p>
+<article class="prose">
+<p>Intensitas curah hujan Mononobe adalah cara memperkirakan intensitas hujan untuk durasi pendek, misalnya 10 atau 30 menit, ketika data yang tersedia hanya curah hujan harian. Rumus ini paling sering dipakai di Indonesia untuk menghitung debit rencana saluran dengan metode rasional, karena pos hujan yang mencatat hujan jam-jaman atau menit-menitan masih terbatas. Artikel ini membahas arti rumusnya, asal nilai R<sub>24</sub>, cara menetapkan waktu konsentrasi, tabel IDF (intensitas–durasi–frekuensi) hasil hitungan, contoh lengkap, dan batas pemakaiannya. Acuan teknisnya adalah Pedoman Desain Drainase Jalan Nomor 15/P/BM/2021 dari Direktorat Jenderal Bina Marga, yang di laman NSPK Bina Marga masih berstatus berlaku.</p>
+<h2>Rumus intensitas curah hujan Mononobe dan artinya</h2>
+<p>Subbab 5.3.1 pedoman menuliskan rumus Mononobe sebagai berikut:</p>
+<p><strong>I = (R<sub>24</sub>/24) × (24/t<sub>c</sub>)<sup>2/3</sup></strong></p>
+<p>dengan I intensitas hujan (mm/jam) untuk periode ulang T tahun, R<sub>24</sub> curah hujan harian maksimum (mm) dengan periode ulang yang sama, dan t<sub>c</sub> waktu konsentrasi dalam <em>jam</em>. Suku pertama, R<sub>24</sub>/24, adalah intensitas rata-rata bila hujan harian itu turun merata selama 24 jam. Suku kedua memperbesar intensitas untuk durasi yang lebih pendek: untuk t<sub>c</sub> = 24 jam faktornya 1, sedangkan untuk 5 menit (0,0833 jam) faktornya sekitar 43,6.</p>
+<p>Bila intensitas dikalikan durasinya, diperoleh tinggi hujan selama t jam: P<sub>t</sub> = R<sub>24</sub> × (t/24)<sup>1/3</sup>. Jadi rumus Mononobe menganggap hujan harian tersebar menurut pangkat sepertiga waktu, sama untuk semua lokasi. Anggapan itu menghasilkan pembagian berikut.</p>
+<table>
+<thead><tr><th>Durasi hujan</th><th>Bagian dari R<sub>24</sub> menurut Mononobe</th></tr></thead>
+<tbody>
+<tr><td>1 jam</td><td>34,7%</td></tr>
+<tr><td>2 jam</td><td>43,7%</td></tr>
+<tr><td>3 jam</td><td>50,0%</td></tr>
+<tr><td>6 jam</td><td>63,0%</td></tr>
+<tr><td>24 jam</td><td>100%</td></tr>
+</tbody>
+</table>
+<p>Artinya, sekitar sepertiga hujan harian dianggap turun dalam satu jam terderas. Di daerah yang hujannya didominasi badai singkat yang deras, bagian sebenarnya bisa lebih besar; di daerah dengan hujan panjang yang merata, bisa lebih kecil. Di sinilah sumber keterbatasan utama rumus ini, yang dibahas di bagian akhir.</p>
+<h2>Asal nilai R<sub>24</sub>: hujan harian maksimum rencana</h2>
+<p>R<sub>24</sub> bukan hujan terbesar yang pernah tercatat dan bukan pula rata-rata hujan harian. R<sub>24</sub> adalah hujan harian maksimum untuk periode ulang tertentu, hasil analisis frekuensi. Urutan kerjanya:</p>
+<ol>
+<li>Kumpulkan data hujan harian dari pos hujan yang mewakili daerah tangkapan, sepanjang mungkin. Seri yang pendek membuat perkiraan untuk periode ulang besar tidak stabil.</li>
+<li>Bila ada beberapa pos, hitung hujan wilayah lebih dulu. Pedoman menguraikan cara rata-rata aljabar, poligon Thiessen, dan isohyet.</li>
+<li>Ambil satu nilai terbesar setiap tahun sehingga diperoleh seri maksimum tahunan, lalu periksa konsistensi dan pencilannya.</li>
+<li>Cocokkan seri itu dengan beberapa distribusi peluang, misalnya Gumbel, Normal, Log Normal, dan Log Pearson III, lalu uji kecocokannya.</li>
+<li>Hitung R<sub>24</sub> untuk periode ulang rencana. Tabel 5-3 pedoman menetapkan periode ulang debit rencana drainase jalan: 100 tahun untuk jalan tol, 50 tahun untuk jalan arteri dan kolektor, dan 25 tahun untuk jalan lokal.</li>
+</ol>
+<p>Untuk analisis hidrologi yang lebih rinci, pedoman mencantumkan SNI 2415:2016 tentang Tata Cara Perhitungan Debit Banjir Rencana dalam daftar acuan normatifnya.</p>
+<h3>Contoh analisis frekuensi dengan distribusi Gumbel</h3>
+<p>Data ilustrasi berikut adalah hujan harian maksimum tahunan selama 15 tahun dari satu pos hujan (mm): 98, 112, 125, 104, 141, 118, 96, 133, 152, 109, 127, 168, 115, 121, dan 138. Rata-ratanya 123,8 mm dan simpangan bakunya S = 20,09 mm. Rumus Gumbel: R<sub>T</sub> = R̄ + K × S, dengan K = (Y<sub>T</sub> − Y<sub>n</sub>)/S<sub>n</sub> dan Y<sub>T</sub> = −ln[−ln(1 − 1/T)]. Untuk n = 15, Y<sub>n</sub> = 0,5128 dan S<sub>n</sub> = 1,0206, nilai yang juga dipakai contoh perhitungan di lampiran pedoman.</p>
+<table>
+<thead><tr><th>Periode ulang T (tahun)</th><th>Y<sub>T</sub></th><th>K</th><th>R<sub>24</sub> (mm)</th></tr></thead>
+<tbody>
+<tr><td>2</td><td>0,3665</td><td>−0,143</td><td>120,9</td></tr>
+<tr><td>5</td><td>1,4999</td><td>0,967</td><td>143,2</td></tr>
+<tr><td>10</td><td>2,2504</td><td>1,702</td><td>158,0</td></tr>
+<tr><td>25</td><td>3,1985</td><td>2,632</td><td>176,7</td></tr>
+<tr><td>50</td><td>3,9019</td><td>3,321</td><td>190,5</td></tr>
+</tbody>
+</table>
+<p>Hujan terbesar dalam data, 168 mm, berada di antara R<sub>10</sub> dan R<sub>25</sub>. Pada pekerjaan nyata, hasil Gumbel dibandingkan dengan distribusi lain, dan dipilih distribusi yang lolos uji kecocokan dengan hasil paling wajar. Angka-angka di atas hanya ilustrasi; nilai yang dipakai harus berasal dari pos hujan setempat.</p>
+<h2>Waktu konsentrasi: masukan yang paling menentukan</h2>
+<p>Waktu konsentrasi t<sub>c</sub> adalah waktu yang diperlukan air dari titik terjauh daerah tangkapan untuk sampai di titik tinjau. Metode rasional menganggap debit puncak terjadi bila hujan berlangsung paling sedikit selama t<sub>c</sub>, sehingga intensitas diambil untuk durasi yang sama dengan t<sub>c</sub>. Karena I sebanding dengan t<sub>c</sub><sup>−2/3</sup>, t<sub>c</sub> yang lebih pendek separuhnya menaikkan intensitas 2<sup>2/3</sup> ≈ 1,59 kali.</p>
+<p>Pedoman membagi waktu konsentrasi menjadi dua bagian, t<sub>c</sub> = t<sub>0</sub> + t<sub>d</sub> (menit):</p>
+<ul>
+<li><strong>Waktu aliran di permukaan lahan:</strong> t<sub>0</sub> = (2/3 × 3,28 × L × n<sub>d</sub>/√S)<sup>0,167</sup>, dengan L panjang lintasan aliran di permukaan (m), n<sub>d</sub> koefisien hambatan permukaan, dan S kemiringan lahan. Angka 3,28 mengubah meter menjadi kaki.</li>
+<li><strong>Waktu aliran di saluran:</strong> t<sub>d</sub> = L<sub>s</sub>/(60 × V), dengan L<sub>s</sub> panjang saluran (m) dan V kecepatan rata-rata aliran di saluran (m/detik). Kecepatan ini diperoleh dari hitungan hidraulika saluran, sehingga pada saluran baru diperlukan beberapa kali iterasi.</li>
+</ul>
+<table>
+<thead><tr><th>Kondisi permukaan (Tabel 5-4 pedoman)</th><th>n<sub>d</sub></th></tr></thead>
+<tbody>
+<tr><td>Lapisan semen dan aspal beton</td><td>0,013</td></tr>
+<tr><td>Permukaan licin dan kedap air</td><td>0,020</td></tr>
+<tr><td>Permukaan licin dan kokoh</td><td>0,100</td></tr>
+<tr><td>Tanah dengan rumput tipis dan gundul, permukaan sedikit kasar</td><td>0,200</td></tr>
+<tr><td>Padang rumput dan rerumputan</td><td>0,400</td></tr>
+<tr><td>Hutan gundul</td><td>0,600</td></tr>
+<tr><td>Hutan rimbun, atau hutan gundul rapat dengan hamparan rumput</td><td>0,800</td></tr>
+</tbody>
+</table>
+<p>Untuk perencanaan inlet, Tabel 6-3 pedoman memberi waktu konsentrasi standar: 5 menit untuk area perkerasan jalan, dan untuk kawasan perkotaan dan perumahan berkisar dari 5 menit pada kemiringan rata-rata lebih dari 15% sampai 15 menit pada kemiringan kurang dari 3%.</p>
+<p>Untuk daerah tangkapan dengan alur alami yang lebih panjang, banyak perencana memakai rumus Kirpich: t<sub>c</sub> = 0,0195 × L<sup>0,77</sup> × S<sup>−0,385</sup> (menit), dengan L panjang lintasan terpanjang (m) dan S kemiringan rata-rata lintasan (m/m). Contoh perhitungan di lampiran pedoman juga memakai gabungan Gumbel, Kirpich, dan Mononobe. Rumus Kirpich disusun dari data daerah tangkapan pertanian yang kecil, sehingga untuk permukaan yang didominasi aspal dan beton cara t<sub>0</sub> + t<sub>d</sub> lebih sesuai.</p>
+<h2>Tabel IDF hasil hitungan intensitas curah hujan Mononobe</h2>
+<p>Dengan R<sub>24</sub> dari contoh Gumbel di atas, intensitas untuk beberapa durasi adalah sebagai berikut (mm/jam).</p>
+<table>
+<thead><tr><th>Durasi</th><th>T = 2 tahun</th><th>T = 5 tahun</th><th>T = 10 tahun</th><th>T = 25 tahun</th><th>T = 50 tahun</th></tr></thead>
+<tbody>
+<tr><td>5 menit</td><td>219,7</td><td>260,2</td><td>287,1</td><td>321,1</td><td>346,2</td></tr>
+<tr><td>10 menit</td><td>138,4</td><td>163,9</td><td>180,9</td><td>202,3</td><td>218,1</td></tr>
+<tr><td>15 menit</td><td>105,6</td><td>125,1</td><td>138,0</td><td>154,4</td><td>166,4</td></tr>
+<tr><td>30 menit</td><td>66,5</td><td>78,8</td><td>87,0</td><td>97,2</td><td>104,8</td></tr>
+<tr><td>60 menit</td><td>41,9</td><td>49,6</td><td>54,8</td><td>61,3</td><td>66,0</td></tr>
+<tr><td>120 menit</td><td>26,4</td><td>31,3</td><td>34,5</td><td>38,6</td><td>41,6</td></tr>
+<tr><td>180 menit</td><td>20,1</td><td>23,9</td><td>26,3</td><td>29,4</td><td>31,7</td></tr>
+</tbody>
+</table>
+<p>Tabel dibaca dengan memilih kolom periode ulang, lalu baris durasi yang sama dengan t<sub>c</sub>. Untuk durasi di antara dua baris, hitung langsung dengan rumus dan jangan menginterpolasi linear, karena hubungan intensitas dengan durasi berbentuk pangkat. Perhatikan juga bahwa setiap kolom hanyalah kolom lain yang dikalikan perbandingan R<sub>24</sub>-nya: kurva IDF Mononobe untuk semua periode ulang mempunyai bentuk yang sama.</p>
+<h2>Contoh hitungan lengkap</h2>
+<p>Saluran samping sebuah jalan lokal direncanakan dengan periode ulang 25 tahun, sehingga R<sub>24</sub> = 176,7 mm. Air datang dari lahan berumput tipis dengan lintasan aliran 60 m dan kemiringan 3% (n<sub>d</sub> = 0,200), lalu mengalir di saluran sepanjang 450 m dengan kecepatan rencana 0,9 m/detik.</p>
+<ol>
+<li>t<sub>0</sub> = (2/3 × 3,28 × 60 × 0,200/√0,03)<sup>0,167</sup> = (151,5)<sup>0,167</sup> ≈ 2,3 menit.</li>
+<li>t<sub>d</sub> = 450/(60 × 0,9) = 8,3 menit.</li>
+<li>t<sub>c</sub> = 2,3 + 8,3 ≈ 10,6 menit = 0,177 jam.</li>
+<li>I = (176,7/24) × (24/0,177)<sup>2/3</sup> = 7,36 × 26,4 ≈ 194 mm/jam.</li>
+</ol>
+<p>Nilai ini dimasukkan ke rumus rasional bersama koefisien aliran dan luas daerah tangkapan; langkahnya ada di artikel <a href="../rumus-debit-saluran/">rumus debit saluran</a>. Tiga variasi berikut menunjukkan betapa pekanya hasil terhadap t<sub>c</sub>:</p>
+<ul>
+<li><strong>Memakai Kirpich untuk seluruh lintasan</strong> sepanjang 510 m dengan kemiringan rata-rata 1%: t<sub>c</sub> = 0,0195 × 510<sup>0,77</sup> × 0,01<sup>−0,385</sup> ≈ 14,0 menit, sehingga I ≈ 161,9 mm/jam, sekitar 17% lebih kecil.</li>
+<li><strong>Menganggap t<sub>c</sub> = 5 menit</strong> tanpa hitungan: I = 321,1 mm/jam, sekitar 1,66 kali hasil di atas. Saluran menjadi jauh lebih besar dari yang diperlukan.</li>
+<li><strong>Memasukkan 10,6 sebagai jam, bukan menit:</strong> I ≈ 12,7 mm/jam, sekitar 15 kali terlalu kecil. Kesalahan satuan ini membuat saluran sangat kurang kapasitas.</li>
+</ul>
+<p>Karena itu, metode t<sub>c</sub> yang dipilih, panjang lintasan, kemiringan, dan kecepatan yang dipakai perlu dicatat dalam kriteria desain agar dapat diperiksa ulang.</p>
+<h2>Keterbatasan rumus Mononobe</h2>
+<ul>
+<li><strong>Bentuk kurva sama untuk semua tempat.</strong> Pangkat 2/3 berlaku di mana pun, padahal pola hujan berbeda antardaerah. Penelitian di Jurnal Teknik Sipil ITB (2021) yang membandingkan Mononobe dengan kurva IDF dari data hujan pendek di Stasiun Citeko, Bogor, dan Kemayoran, Jakarta, menemukan arah kesalahan yang berbeda: di Citeko Mononobe cenderung memberi intensitas lebih kecil, terutama untuk waktu konsentrasi di atas 10 menit, sedangkan di Kemayoran cenderung lebih besar untuk waktu konsentrasi di bawah 10 menit.</li>
+<li><strong>Data harian bukan hujan 24 jam terderas.</strong> Penakar manual dibaca pada jam yang tetap setiap pagi. Satu kejadian hujan lebat yang melewati jam pembacaan tercatat terbagi dua hari, sehingga maksimum harian bisa lebih kecil dari hujan 24 jam terderas yang sebenarnya.</li>
+<li><strong>Peka pada durasi sangat pendek.</strong> Di bawah sekitar 10 menit kurva naik tajam, sehingga selisih satu atau dua menit pada t<sub>c</sub> mengubah intensitas cukup besar.</li>
+<li><strong>Ada pilihan yang lebih baik bila data pendek tersedia.</strong> Bila ada pos hujan otomatis dengan data jam-jaman atau menit-menitan yang cukup panjang, kurva IDF sebaiknya disusun dari data itu, lalu dicocokkan dengan rumus Talbot, Sherman, atau Ishiguro. Kajian di Media Komunikasi Teknik Sipil Universitas Diponegoro (2020) untuk kampus Universitas Brawijaya, Malang, misalnya, mendapati rumus Sherman paling sesuai dengan data hujan jam-jaman setempat.</li>
+<li><strong>Hanya untuk metode rasional.</strong> Intensitas Mononobe dipakai bersama metode rasional untuk daerah tangkapan kecil. Untuk daerah tangkapan besar, pedoman mengarahkan ke analisis hidrograf.</li>
+</ul>
+<h2>Kesalahan umum</h2>
+<ul>
+<li>Memakai hujan harian terbesar yang pernah tercatat sebagai R<sub>24</sub> tanpa analisis frekuensi, sehingga periode ulangnya tidak diketahui.</li>
+<li>Memasukkan t<sub>c</sub> dalam menit ke rumus yang meminta jam.</li>
+<li>Mengambil periode ulang yang tidak sesuai fungsi jalan, misalnya 5 tahun untuk jalan arteri yang menurut Tabel 5-3 pedoman memerlukan 50 tahun.</li>
+<li>Mengambil maksimum tahunan dari tiap pos lalu merata-ratakannya, padahal hujan wilayah harus dihitung per hari lebih dulu sebelum dicari maksimumnya.</li>
+<li>Menginterpolasi linear di antara baris tabel IDF.</li>
+<li>Memakai kecepatan saluran pada t<sub>d</sub> yang tidak sama dengan hasil hitungan hidraulika saluran rencana.</li>
+<li>Tidak menuliskan sumber data hujan, panjang seri, distribusi terpilih, dan metode t<sub>c</sub> di laporan hidrologi, sehingga hasilnya sulit ditelusuri.</li>
+</ul>
+<p>Setelah debit rencana diperoleh, ukuran saluran ditetapkan seperti dibahas di artikel <a href="../perhitungan-dimensi-saluran-drainase/">perhitungan dimensi saluran drainase</a>. Tahapan analisis hidrologi dan hidraulika ini merupakan bagian dari lingkup <a href="../../layanan/perencanaan-infrastruktur/">perencanaan infrastruktur</a> drainase jalan dan kota.</p>
+<h2>Pertanyaan yang sering diajukan</h2>
+</article>
+<div class="faq"><details><summary>Apa rumus intensitas curah hujan Mononobe?</summary><p>I = (R24/24) × (24/tc)^(2/3), dengan I intensitas hujan (mm/jam), R24 curah hujan harian maksimum rencana (mm), dan tc waktu konsentrasi dalam jam.</p></details><details><summary>Dari mana nilai R24 diperoleh?</summary><p>Dari analisis frekuensi seri hujan harian maksimum tahunan pos hujan setempat, misalnya dengan distribusi Gumbel atau Log Pearson III, untuk periode ulang yang sesuai fungsi jalan atau saluran.</p></details><details><summary>Berapa periode ulang hujan untuk saluran drainase jalan?</summary><p>Tabel 5-3 Pedoman Desain Drainase Jalan 2021 menetapkan 100 tahun untuk jalan tol, 50 tahun untuk jalan arteri dan kolektor, dan 25 tahun untuk jalan lokal.</p></details><details><summary>Kapan rumus Mononobe sebaiknya tidak dipakai?</summary><p>Bila tersedia data hujan jam-jaman atau menit-menitan yang cukup panjang, kurva IDF sebaiknya disusun langsung dari data itu. Mononobe juga tidak dipakai untuk daerah tangkapan besar yang memerlukan analisis hidrograf.</p></details></div>
+<article class="prose">
+<h2>Rujukan</h2>
+<ul><li><a href="https://binamarga.pu.go.id/index.php/nspk/detail/surat-edaran-direktur-jenderal-bina-marga-nomor-23sedb2021-tentang-pedoman-desain-drainase-jalan-pedoman-nomor-15pbm2021" rel="noopener">Pedoman Desain Drainase Jalan Nomor 15/P/BM/2021 (SE Dirjen Bina Marga Nomor 23/SE/Db/2021), Direktorat Jenderal Bina Marga</a></li><li><a href="https://journals.itb.ac.id/index.php/jts/article/download/15111/5375" rel="noopener">Maitsa, Kuntoro, dan Septiadi (2021), Analisis Tren Perubahan Intensitas Hujan (Studi Kasus: Jakarta dan Bogor), Jurnal Teknik Sipil ITB Vol. 28 No. 2</a></li><li><a href="https://ejournal.undip.ac.id/index.php/mkts/article/download/31210/18764" rel="noopener">Harisuseno (2020), Kajian Kesesuaian Rumus Intensitas Hujan dan Kurva IDF di Wilayah Kampus Universitas Brawijaya, Media Komunikasi Teknik Sipil Vol. 26 No. 2</a></li></ul>
+<h2>Artikel terkait</h2>
+<ul><li><a href="../konsultan-pengawas-drainase-kota-bogor/">Konsultan Pengawas Drainase Kota Bogor: Fokus Pemeriksaan di Kota Hujan</a></li><li><a href="../rumus-debit-saluran/">Rumus Debit Saluran: Kontinuitas, Manning, dan Metode Rasional</a></li><li><a href="../perhitungan-dimensi-saluran-drainase/">Perhitungan Dimensi Saluran Drainase dengan Rumus Manning dan Contohnya</a></li></ul>
+<p><a href="../">← Semua artikel</a></p>
+</article>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="in">
+    <div class="fcol">
+      <div class="flogo"><img src="../../assets/mark.png" width="26" height="66" alt=""><span>PT. Fasel Tjipta Indonesia</span></div>
+      <p>Perencanaan dan pengawasan infrastruktur, serta design &amp; build bangunan gedung.</p>
+    </div>
+    <div class="fcol"><h3>Info Perusahaan</h3><ul><li><a href="../../perusahaan/tentang-kami/">Tentang Kami</a></li><li><a href="../../perusahaan/visi-misi/">Visi, Misi &amp; Komitmen</a></li><li><a href="../../perusahaan/k3l/">Keselamatan Konstruksi</a></li></ul></div>
+    <div class="fcol"><h3>Lini Bisnis</h3><ul><li><a href="../../layanan/perencanaan-infrastruktur/">Perencanaan infrastruktur</a></li><li><a href="../../layanan/pengawasan-infrastruktur/">Pengawasan infrastruktur</a></li><li><a href="../../layanan/design-build/">Design & Build</a></li></ul></div>
+    <div class="fcol"><h3>Informasi</h3><ul><li><a href="../../proyek/">Proyek</a></li><li><a href="../../publikasi/">Publikasi Ilmiah</a></li><li><a href="../../artikel/">Artikel</a></li><li><a href="../../peta-situs/">Peta Situs</a></li></ul></div>
+  </div>
+  <div class="legal"><div class="in"><span>© 2026 PT. Fasel Tjipta Indonesia</span><span>Badan usaha ber-SBU · Tenaga ahli bersertifikat SKK</span></div></div>
+</footer>
+<script src="../../assets/site.js?v=9" defer></script>
+</body>
+</html>
