@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Survei Topografi Jalan: BM, Toleransi, dan Potongan Melintang | PT. Fasel Tjipta Indonesia</title>
+<meta name="description" content="Survei topografi jalan menurut pedoman Bina Marga: BM dan CP, toleransi poligon dan sipat datar, interval potongan, GNSS, LiDAR, dan contoh hitungan.">
+<link rel="canonical" href="https://faseltjiptaindonesia.github.io/artikel/survei-topografi-jalan/">
+<link rel="alternate" hreflang="id" href="https://faseltjiptaindonesia.github.io/artikel/survei-topografi-jalan/">
+<link rel="alternate" hreflang="x-default" href="https://faseltjiptaindonesia.github.io/artikel/survei-topografi-jalan/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="PT. Fasel Tjipta Indonesia">
+<meta property="og:title" content="Survei Topografi Jalan: BM, Toleransi, dan Potongan Melintang | PT. Fasel Tjipta Indonesia">
+<meta property="og:description" content="Survei topografi jalan menurut pedoman Bina Marga: BM dan CP, toleransi poligon dan sipat datar, interval potongan, GNSS, LiDAR, dan contoh hitungan.">
+<meta property="og:url" content="https://faseltjiptaindonesia.github.io/artikel/survei-topografi-jalan/">
+<meta property="og:image" content="https://faseltjiptaindonesia.github.io/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" href="../../favicon-48.png" type="image/png" sizes="48x48">
+<link rel="icon" href="../../favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="../../favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta name="theme-color" content="#121212">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css?v=9">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://faseltjiptaindonesia.github.io/#org", "name": "PT. Fasel Tjipta Indonesia", "url": "https://faseltjiptaindonesia.github.io/", "logo": {"@type": "ImageObject", "url": "https://faseltjiptaindonesia.github.io/assets/logo-square.png"}}, {"@type": "Article", "headline": "Survei Topografi Jalan: Pedoman, BM, Toleransi Sipat Datar, dan Interval Potongan", "description": "Survei topografi jalan menurut pedoman Bina Marga: BM dan CP, toleransi poligon dan sipat datar, interval potongan, GNSS, LiDAR, dan contoh hitungan.", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "inLanguage": "id-ID", "mainEntityOfPage": "https://faseltjiptaindonesia.github.io/artikel/survei-topografi-jalan/", "image": "https://faseltjiptaindonesia.github.io/assets/og.png", "author": {"@id": "https://faseltjiptaindonesia.github.io/#org"}, "publisher": {"@id": "https://faseltjiptaindonesia.github.io/#org"}, "articleSection": "Perencanaan", "keywords": "survei topografi jalan"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://faseltjiptaindonesia.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Artikel", "item": "https://faseltjiptaindonesia.github.io/artikel/"}, {"@type": "ListItem", "position": 3, "name": "Survei Topografi Jalan: Pedoman, BM, Toleransi Sipat Datar, dan Interval Potongan", "item": "https://faseltjiptaindonesia.github.io/artikel/survei-topografi-jalan/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Berapa jarak pemasangan BM pada survei topografi jalan?", "acceptedAnswer": {"@type": "Answer", "text": "Pedoman Pengukuran Topografi Bina Marga 2004 menetapkan BM kira-kira setiap 1 km, masing-masing berpasangan dengan CP yang saling terlihat. Pd 10-2016-B meminta BM dan patok sementara setiap 300 m pada tahap desain. Jarak yang dipakai sebaiknya ditegaskan dalam kerangka acuan kerja."}}, {"@type": "Question", "name": "Berapa toleransi salah penutup sipat datar untuk perencanaan jalan?", "acceptedAnswer": {"@type": "Answer", "text": "Buku 1 Pedoman Pengukuran Topografi 2004 butir 6.4 menetapkan sipat datar pergi-pulang secara kring dengan salah penutup paling besar 10 mm√D, dengan D jumlah jarak dalam kilometer."}}, {"@type": "Question", "name": "Apakah drone dapat menggantikan survei topografi terestris?", "acceptedAnswer": {"@type": "Answer", "text": "Untuk area terbuka, data drone atau laser scanner dapat mempercepat pemetaan, asalkan diikat titik kontrol dan diuji dengan titik uji independen. Di bawah pohon, di antara bangunan, dan di dalam saluran, pengukuran terestris tetap diperlukan, dan elevasi BM sebaiknya ditetapkan dengan sipat datar."}}, {"@type": "Question", "name": "Berapa interval potongan melintang pada survei jalan?", "acceptedAnswer": {"@type": "Answer", "text": "Menurut Buku 1 butir 6.7, setiap 50 m pada trase datar dan lurus, serta setiap 25 m di daerah pegunungan dan tikungan, dengan lebar koridor 75 m ke kiri dan kanan as (pada tikungan 75 m ke luar dan 125 m ke dalam)."}}]}]}</script>
+</head>
+<body class="solid">
+<header id="top">
+  <div class="util"><div class="in"><span class="lang on">ID</span><span class="sep">|</span><a class="lang" href="../../en/" hreflang="en" lang="en">EN</a><span class="sep">·</span><a href="../../peta-situs/">Peta Situs</a></div></div>
+  <div class="nav">
+    <a class="logo" href="../../" aria-label="PT. Fasel Tjipta Indonesia, beranda"><img src="../../assets/mark.png" width="19" height="48" alt=""><span class="lt">PT. Fasel Tjipta Indonesia</span></a>
+    <button class="burger" type="button" aria-label="Buka menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav aria-label="Menu utama"><ul class="menu"><li class="dd"><button class="top" type="button" aria-expanded="false">Info Perusahaan<i aria-hidden="true"></i></button><ul><li><a href="../../perusahaan/tentang-kami/">Tentang Kami</a></li><li><a href="../../perusahaan/visi-misi/">Visi, Misi &amp; Komitmen</a></li><li><a href="../../perusahaan/k3l/">Keselamatan Konstruksi (K3L)</a></li></ul></li><li class="dd"><button class="top" type="button" aria-expanded="false">Lini Bisnis<i aria-hidden="true"></i></button><ul><li><a href="../../layanan/perencanaan-infrastruktur/">Perencanaan infrastruktur</a></li><li><a href="../../layanan/pengawasan-infrastruktur/">Pengawasan infrastruktur</a></li><li><a href="../../layanan/design-build/">Design & Build</a></li></ul></li><li><a class="top" href="../../proyek/">Proyek</a></li><li><a class="top" href="../../publikasi/">Publikasi</a></li><li><a class="top" href="../../artikel/" aria-current="page">Artikel</a></li></ul></nav>
+  </div>
+</header>
+<main>
+<section class="banner">
+  <div class="in">
+    <nav class="crumb" aria-label="Breadcrumb"><a href="../../">Beranda</a><span>/</span><a href="../">Artikel</a><span>/</span><span>Perencanaan</span></nav>
+    <h1>Survei Topografi Jalan: Pedoman, BM, Toleransi Sipat Datar, dan Interval Potongan</h1>
+    <p class="lead">Survei topografi jalan menurut pedoman Bina Marga: BM dan CP, toleransi poligon dan sipat datar, interval potongan, GNSS, LiDAR, dan contoh hitungan.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="in narrow">
+<p class="note">29 Desember 2026 · Perencanaan</p>
+<article class="prose">
+<p>Survei topografi jalan adalah pengukuran posisi dan ketinggian permukaan tanah serta semua objek di sepanjang koridor rencana jalan, yang hasilnya menjadi dasar desain alinyemen, perkerasan, drainase, dan kebutuhan lahan. Kesalahan pada tahap ini jarang terlihat di atas kertas, tetapi muncul sebagai volume galian yang membengkak, saluran yang mengalir ke arah salah, atau as jalan yang tidak bisa dipasang kembali di lapangan. Artikel ini menguraikan pedoman yang berlaku, ketentuan benchmark dan titik kontrol, toleransi poligon dan sipat datar, interval potongan, peran total station, GNSS, dan laser scanner, keluaran survei, contoh hitungan koreksi, serta kesalahan yang sering terjadi.</p>
+<h2>Tujuan survei topografi jalan</h2>
+<p>Posisi survei topografi dalam rangkaian kegiatan perencanaan sudah dijelaskan di artikel <a href="../tahapan-perencanaan-jalan/">tahapan perencanaan jalan</a>, dan susunan tim konsultannya di artikel <a href="../konsultan-perencanaan-jalan/">konsultan perencanaan jalan</a>. Di sini fokusnya pada data apa yang harus dihasilkan dan seberapa teliti. Secara teknis, survei topografi harus menjawab empat kebutuhan:</p>
+<ul>
+<li>Model permukaan tanah yang cukup rapat untuk merancang alinyemen horizontal dan vertikal serta menghitung galian dan timbunan.</li>
+<li>Posisi bangunan, pagar, saluran, gorong-gorong, utilitas, pohon, dan batas lahan yang membatasi ruang desain.</li>
+<li>Titik kontrol permanen yang dipakai lagi untuk stake out saat konstruksi dan pengukuran hasil akhir.</li>
+<li>Data muka air dan dasar sungai pada perlintasan, untuk desain gorong-gorong dan jembatan.</li>
+</ul>
+<h2>Pedoman survei topografi jalan yang berlaku</h2>
+<p>Ketentuan teknis survei topografi bidang jalan masih tersebar di beberapa dokumen. Status di bawah ini kami cek pada laman NSPK Direktorat Jenderal Bina Marga.</p>
+<table>
+<thead><tr><th>Dokumen</th><th>Isi pokok</th></tr></thead>
+<tbody>
+<tr><td>Pedoman Pengukuran Topografi untuk Pekerjaan Jalan dan Jembatan, Buku 1–4, No. 010-A s.d. 010-D/PW/2004 (status berlaku)</td><td>Pemasangan monumen, kerangka kontrol vertikal dan horizontal, penampang, situasi, stake out, alat ukur</td></tr>
+<tr><td>Pedoman Survei dan Pemetaan dalam Pembangunan Jalan, Pd 10-2016-B, diberlakukan dengan SE Menteri PUPR 19/SE/M/2016 (status berlaku)</td><td>Skala dan ketelitian peta per tahap, kerangka dasar, GPS geodetik, keluaran</td></tr>
+<tr><td>Pedoman Pemanfaatan Laser Scanner pada Manajemen Konstruksi Jalan No. 11/P/BM/2025</td><td>Jenis laser scanner, densitas point cloud, titik kontrol dan titik uji, datum dan format data</td></tr>
+<tr><td>SNI 8202:2019 tentang Ketelitian Peta Dasar</td><td>Ukuran ketelitian CE90 dan LE90, dirujuk oleh pedoman laser scanner</td></tr>
+</tbody>
+</table>
+<p>Soal datum perlu perhatian. Pd 10-2016-B butir 5.3 masih menyebut Datum Geodesi Nasional 1995, padahal acuan normatifnya sendiri adalah Peraturan Kepala BIG Nomor 15 Tahun 2013 tentang Sistem Referensi Geospasial Indonesia 2013. Pedoman 11/P/BM/2025 Tabel 7 sudah meminta SRGI terbaru, proyeksi UTM sesuai zona, dan referensi tinggi INAGEOID terbaru. Untuk pekerjaan baru, sistem referensi sebaiknya ditetapkan tertulis di awal dan dicantumkan pada setiap gambar.</p>
+<h2>Benchmark, CP, dan patok</h2>
+<p>Buku 2 pedoman 2004 butir 5.1.3 dan Buku 1 butir 6.3 memberikan ketentuan monumen berikut:</p>
+<ul>
+<li>Benchmark (BM) berupa patok beton bertulang 20 × 20 × 100 cm, ditanam sedalam 70 cm sehingga sekitar 30 cm muncul di atas tanah, dicat kuning, dan diberi nomor. BM dipasang kira-kira setiap 1 km, dengan BM-0 di awal ruas.</li>
+<li>Setiap BM berpasangan dengan control point (CP) berupa patok paralon bertulang sepanjang 80 cm. Pasangan BM dan CP harus saling terlihat agar menghasilkan azimut untuk stake out; pada jalan eksisting, BM di kiri dan CP di kanan jalan.</li>
+<li>CP juga dipasang di rencana jembatan, jembatan eksisting, dan perpotongan dengan jalan lain.</li>
+<li>Patok kayu 3 × 4 cm sepanjang 40 cm dipasang setiap 50 m pada jalur lurus dan datar, serta setiap 25 m pada tikungan atau perbukitan. Di permukaan aspal atau beton, patok diganti paku yang ditandai cat.</li>
+</ul>
+<p>Pd 10-2016-B memberi jarak yang lebih rapat: pada tahap desain, BM dan patok sementara dipasang setiap 300 m; pada studi kelayakan, BM dibangun berpasangan dengan jarak antartitik paling jauh 100 m, satu pasang setiap 1 km. Karena kedua dokumen berbeda, jarak BM yang dipakai harus disebut tegas dalam kerangka acuan kerja. Untuk jalan kota, BM yang lebih rapat menguntungkan karena banyak monumen hilang tertimbun atau terbongkar pekerjaan utilitas sebelum konstruksi dimulai.</p>
+<h2>Poligon dan sipat datar: toleransi salah penutup</h2>
+<p>Kerangka kontrol horizontal diukur dengan poligon terbuka terikat sempurna atau poligon tertutup, diikatkan ke titik kontrol nasional atau titik GNSS. Kerangka kontrol vertikal diukur dengan sipat datar melewati BM, CP, dan semua patok. Toleransi yang tercantum dalam pedoman:</p>
+<table>
+<thead><tr><th>Besaran</th><th>Ketentuan</th><th>Sumber</th></tr></thead>
+<tbody>
+<tr><td>Salah penutup sudut poligon</td><td>≤ 10″√n, n = jumlah titik poligon</td><td>Buku 1 butir 6.5; Buku 2</td></tr>
+<tr><td>Ketelitian linier poligon</td><td>≤ 1:7.500</td><td>Buku 2 (pedoman 2004)</td></tr>
+<tr><td>Kesalahan linier poligon</td><td>maksimal 1:5.000</td><td>Pd 10-2016-B butir 5.3</td></tr>
+<tr><td>Sipat datar</td><td>pergi-pulang secara kring per seksi 1–2 km, salah penutup ≤ 10 mm√D, D dalam km</td><td>Buku 1 butir 6.4</td></tr>
+<tr><td>Alat sipat datar</td><td>otomatis, deviasi standar ≤ 5 mm per 1 km pergi-pulang; bacaan tiga benang</td><td>Buku 1 butir 6.1.2 dan 6.4</td></tr>
+<tr><td>Alat ukur jarak</td><td>ketelitian 2 mm + 2 ppm × D sampai 5 mm + 5 ppm × D</td><td>Buku 1 butir 6.1.2</td></tr>
+</tbody>
+</table>
+<p>Pd 10-2016-B juga membolehkan ketelitian vertikal mengacu kelas Federal Lands Highways, dengan Kelas A sebesar 0,008 m√K, K panjang jalur sipat datar. Bila dua angka linier di atas berbeda, pakai yang lebih ketat (1:7.500) kecuali kerangka acuan kerja menetapkan lain. Sudut poligon diukur satu seri rangkap (dua bacaan biasa dan dua luar biasa), dan setiap seksi poligon sebaiknya kurang dari 5 km di antara dua BM yang diukur dengan GNSS.</p>
+<h2>Potongan memanjang, potongan melintang, dan koridor</h2>
+<p>Potongan memanjang diambil pada setiap perubahan muka tanah di sepanjang as. Untuk potongan melintang, Buku 1 butir 6.7 menetapkan interval dan lebar koridor sebagai berikut:</p>
+<table>
+<thead><tr><th>Kondisi trase</th><th>Interval</th><th>Lebar koridor dari as</th></tr></thead>
+<tbody>
+<tr><td>Datar, landai, dan lurus</td><td>50 m</td><td>75 m ke kiri dan 75 m ke kanan</td></tr>
+<tr><td>Pegunungan</td><td>25 m</td><td>75 m ke kiri dan 75 m ke kanan</td></tr>
+<tr><td>Tikungan</td><td>25 m</td><td>75 m ke arah luar dan 125 m ke arah dalam</td></tr>
+</tbody>
+</table>
+<p>Potongan melintang harus tegak lurus as, dengan notasi berbeda untuk sisi kiri dan kanan agar sketsa tidak terbalik. Di simpang dan perlintasan sungai, detail diambil lebih rapat dan dapat dipetakan pada skala 1:500. Pada jalan kota, koridor 75 m sering melewati deretan bangunan; yang lebih penting adalah menangkap seluruh ruang milik jalan, muka bangunan, ambang pintu persil, saluran, dan inlet di kedua sisi, karena elevasi ambang menentukan apakah peninggian jalan masih dapat diterima.</p>
+<h2>Total station, GNSS RTK, dan drone/LiDAR</h2>
+<p><strong>Total station.</strong> Buku 1 butir 6.8 menganjurkan electronic total station untuk pengukuran situasi di jalan perkotaan yang padat detail. Total station tetap menjadi alat utama untuk detail di bawah pohon, di antara bangunan, dan di dalam saluran.</p>
+<p><strong>GNSS.</strong> Pd 10-2016-B butir 5.3 meminta titik kontrol diukur dengan GPS geodetik metode diferensial, terikat ke titik milik BIG (dahulu Bakosurtanal) atau BPN, dengan epok 15 detik, sudut elevasi minimum 12°, dan lama pengamatan 3 jam untuk baseline 10 km. Pada tahap pra-studi, metode rapid static atau RTK juga disebut. RTK efisien untuk detail di area terbuka, tetapi elevasi BM yang menjadi acuan desain sebaiknya tetap ditetapkan dengan sipat datar.</p>
+<p><strong>Laser scanner.</strong> Pedoman 11/P/BM/2025 Tabel 3 membandingkan akurasi data: laser scanner udara (ALS) berwahana UAV ±10–30 cm, laser scanner bergerak (MLS) ±3–5 cm, laser scanner terestris (TLS) ±1–5 mm, dan laser scanner portabel ±5–10 cm. Tabel 7 mensyaratkan densitas point cloud minimal 100 titik/m² untuk tahap perencanaan. Titik kontrol dan titik uji diukur terikat CORS dengan RMSE maksimal 5 cm, lalu ketelitian dinyatakan sebagai CE90 = 1,5175 × RMSE horizontal dan LE90 = 1,6499 × RMSE vertikal. Foto udara drone tanpa LiDAR hanya merekam permukaan yang terlihat, sehingga di bawah tajuk pohon dan atap kanopi elevasinya harus dilengkapi pengukuran terestris.</p>
+<h2>Keluaran survei dan kaitannya dengan desain alinyemen</h2>
+<p>Pd 10-2016-B menyebut keluaran tahap desain: peta topografi cetak skala 1:500 atau 1:1.000, peta digital dalam format CAD dengan satu unit sama dengan 1 m dan koordinat dalam sistem proyeksi, potongan memanjang dan melintang, laporan, serta data mentah dan sertifikat kalibrasi alat. Dari titik-titik ukur dibentuk model permukaan tanah (DTM, biasanya berbentuk TIN) yang dipakai perangkat lunak desain untuk:</p>
+<ul>
+<li>menguji alternatif alinyemen horizontal terhadap bangunan dan batas lahan;</li>
+<li>menyusun alinyemen vertikal dengan elevasi tanah asli, ambang persil, dan muka banjir;</li>
+<li>menghitung volume galian dan timbunan per potongan;</li>
+<li>menentukan arah aliran dan elevasi hilir saluran.</li>
+</ul>
+<p>Peta kontur dari data model elevasi nasional, seperti <a href="../../publikasi/">atlas peta kontur Kota Bogor</a> yang kami terbitkan dengan kontur 5 m dari DEMNAS beresolusi sekitar 16,8 m, berguna untuk orientasi dan memilih koridor, tetapi tidak menggantikan pengukuran lapangan untuk desain teknis.</p>
+<h2>Contoh hitungan koreksi salah penutup sipat datar</h2>
+<p>Sipat datar kring dimulai dan diakhiri di BM-01 (elevasi 236,512 m) melewati CP-01, P-01, dan P-02. Setiap slag diukur pergi-pulang, dan beda tinggi rata-ratanya dipakai. Panjang total 1,70 km. Karena jalurnya tertutup, jumlah beda tinggi seharusnya nol.</p>
+<p>Hasilnya:</p>
+<ul>
+<li>Salah penutup f = +1,284 + 2,137 − 0,962 − 2,450 = +0,009 m = 9,0 mm.</li>
+<li>Toleransi 10 mm × √1,70 = 13,0 mm. Karena 9,0 mm ≤ 13,0 mm, pengukuran diterima.</li>
+<li>Koreksi dibagikan sebanding panjang slag dengan tanda berlawanan: −1,85 mm, −2,12 mm, −2,38 mm, dan −2,65 mm, totalnya −9,0 mm.</li>
+<li>Elevasi terkoreksi: CP-01 = 237,7941 m, P-01 = 239,9290 m, P-02 = 238,9646 m, dan kembali tepat ke BM-01 = 236,5120 m.</li>
+<li>Pemeriksaan poligon: panjang 2.150 m dengan salah penutup absis 0,12 m dan ordinat −0,16 m menghasilkan salah linier 0,200 m atau 1:10.750, memenuhi 1:7.500.</li>
+</ul>
+<p>Bila salah penutup melebihi toleransi, koreksi tidak boleh dibagikan; seksi tersebut diukur ulang. Membagi koreksi pada data yang gagal hanya menyembunyikan kesalahan bacaan atau rambu yang tidak tegak.</p>
+<h2>Kesalahan umum dalam survei topografi jalan</h2>
+<ul>
+<li>BM dipasang di bahu jalan atau tepi saluran yang akan dibongkar, sehingga hilang sebelum konstruksi.</li>
+<li>Pasangan BM dan CP tidak saling terlihat, sehingga azimut untuk stake out tidak dapat diturunkan.</li>
+<li>Elevasi awal diambil dari GNSS navigasi atau peta, bukan dari titik tinggi resmi atau sipat datar terikat.</li>
+<li>Datum tidak dicatat, lalu data survei dicampur dengan peta dari sistem lain dan bergeser beberapa meter.</li>
+<li>Potongan melintang hanya sampai tepi perkerasan, tanpa ambang bangunan, dasar saluran, dan inlet.</li>
+<li>Model permukaan dari foto udara dipakai tanpa koreksi area bervegetasi dan tanpa titik uji independen.</li>
+<li>Data mentah, buku ukur, dan sertifikat kalibrasi tidak diserahkan, sehingga hasil tidak dapat diperiksa ulang.</li>
+</ul>
+<h2>Pertanyaan yang sering diajukan</h2>
+</article>
+<div class="faq"><details><summary>Berapa jarak pemasangan BM pada survei topografi jalan?</summary><p>Pedoman Pengukuran Topografi Bina Marga 2004 menetapkan BM kira-kira setiap 1 km, masing-masing berpasangan dengan CP yang saling terlihat. Pd 10-2016-B meminta BM dan patok sementara setiap 300 m pada tahap desain. Jarak yang dipakai sebaiknya ditegaskan dalam kerangka acuan kerja.</p></details><details><summary>Berapa toleransi salah penutup sipat datar untuk perencanaan jalan?</summary><p>Buku 1 Pedoman Pengukuran Topografi 2004 butir 6.4 menetapkan sipat datar pergi-pulang secara kring dengan salah penutup paling besar 10 mm√D, dengan D jumlah jarak dalam kilometer.</p></details><details><summary>Apakah drone dapat menggantikan survei topografi terestris?</summary><p>Untuk area terbuka, data drone atau laser scanner dapat mempercepat pemetaan, asalkan diikat titik kontrol dan diuji dengan titik uji independen. Di bawah pohon, di antara bangunan, dan di dalam saluran, pengukuran terestris tetap diperlukan, dan elevasi BM sebaiknya ditetapkan dengan sipat datar.</p></details><details><summary>Berapa interval potongan melintang pada survei jalan?</summary><p>Menurut Buku 1 butir 6.7, setiap 50 m pada trase datar dan lurus, serta setiap 25 m di daerah pegunungan dan tikungan, dengan lebar koridor 75 m ke kiri dan kanan as (pada tikungan 75 m ke luar dan 125 m ke dalam).</p></details></div>
+<article class="prose">
+<h2>Rujukan</h2>
+<ul><li><a href="https://binamarga.pu.go.id/index.php/nspk/detail/pedoman-pengukuran-topografi-untuk-pekerjaan-jalan-dan-jembatan-buku-1-penjelasan-umum" rel="noopener">Pedoman Pengukuran Topografi untuk Pekerjaan Jalan dan Jembatan Buku 1 Penjelasan Umum No. 010-A/PW/2004, NSPK Ditjen Bina Marga</a></li><li><a href="https://binamarga.pu.go.id/index.php/peraturan/dokumen/pedoman-pengukuran-topografi-untuk-pekerjaan-jalan-dan-jembatan-buku-2-prinsip-dasar-pengukuran-dan-perencanaan-topografi-no-pw-bpw2004" rel="noopener">Pedoman Pengukuran Topografi untuk Pekerjaan Jalan dan Jembatan Buku 2 Prinsip Dasar Pengukuran dan Perencanaan Topografi No. 010-B/PW/2004</a></li><li><a href="https://binamarga.pu.go.id/index.php/nspk/detail/pedoman-survei-dan-pemetaan-dalam-pembangunan-jalan" rel="noopener">Pedoman Survei dan Pemetaan dalam Pembangunan Jalan Pd 10-2016-B (SE Menteri PUPR 19/SE/M/2016), NSPK Ditjen Bina Marga</a></li><li><a href="https://binamarga.pu.go.id/uploads/files/2102/11pbm2025-pedoman-pemanfaatan-laser-scanner-pada-manajemen-konstruksi-jalan.pdf" rel="noopener">Pedoman Pemanfaatan Laser Scanner pada Manajemen Konstruksi Jalan No. 11/P/BM/2025, Ditjen Bina Marga</a></li></ul>
+<h2>Artikel terkait</h2>
+<ul><li><a href="../tugas-konsultan-perencanaan/">Tugas Konsultan Perencanaan: Dasar Hukum, Rincian per Tahap, dan Batas Kewenangan</a></li><li><a href="../pt-fasel-tjipta-indonesia/">PT. Fasel Tjipta Indonesia: Profil, Legalitas, SBU, dan Riwayat Proyek</a></li><li><a href="../tahapan-perencanaan-jalan/">Tahapan Perencanaan Jalan Menurut Permen PUPR 5/2023, dari Studi sampai DED</a></li></ul>
+<p><a href="../">← Semua artikel</a></p>
+</article>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="in">
+    <div class="fcol">
+      <div class="flogo"><img src="../../assets/mark.png" width="26" height="66" alt=""><span>PT. Fasel Tjipta Indonesia</span></div>
+      <p>Perencanaan dan pengawasan infrastruktur, serta design &amp; build bangunan gedung.</p>
+    </div>
+    <div class="fcol"><h3>Info Perusahaan</h3><ul><li><a href="../../perusahaan/tentang-kami/">Tentang Kami</a></li><li><a href="../../perusahaan/visi-misi/">Visi, Misi &amp; Komitmen</a></li><li><a href="../../perusahaan/k3l/">Keselamatan Konstruksi</a></li></ul></div>
+    <div class="fcol"><h3>Lini Bisnis</h3><ul><li><a href="../../layanan/perencanaan-infrastruktur/">Perencanaan infrastruktur</a></li><li><a href="../../layanan/pengawasan-infrastruktur/">Pengawasan infrastruktur</a></li><li><a href="../../layanan/design-build/">Design & Build</a></li></ul></div>
+    <div class="fcol"><h3>Informasi</h3><ul><li><a href="../../proyek/">Proyek</a></li><li><a href="../../publikasi/">Publikasi Ilmiah</a></li><li><a href="../../artikel/">Artikel</a></li><li><a href="../../peta-situs/">Peta Situs</a></li></ul></div>
+  </div>
+  <div class="legal"><div class="in"><span>© 2026 PT. Fasel Tjipta Indonesia</span><span>Badan usaha ber-SBU · Tenaga ahli bersertifikat SKK</span></div></div>
+</footer>
+<script src="../../assets/site.js?v=9" defer></script>
+</body>
+</html>

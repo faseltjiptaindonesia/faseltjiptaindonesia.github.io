@@ -248,6 +248,66 @@
    "kelompok": "Teknis",
    "status": "published",
    "slug": "uji-slump-beton"
+  },
+  {
+   "kata_kunci": "nilai iri jalan",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "nilai-iri-jalan"
+  },
+  {
+   "kata_kunci": "jarak pandang henti",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "jarak-pandang-henti"
+  },
+  {
+   "kata_kunci": "sumur resapan",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "sumur-resapan-air-hujan"
+  },
+  {
+   "kata_kunci": "box culvert",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "box-culvert-gorong-gorong"
+  },
+  {
+   "kata_kunci": "ukuran zebra cross",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "ukuran-zebra-cross"
+  },
+  {
+   "kata_kunci": "survei topografi jalan",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "survei-topografi-jalan"
+  },
+  {
+   "kata_kunci": "kurva s proyek",
+   "kelompok": "Pengadaan",
+   "status": "published",
+   "slug": "kurva-s-proyek"
+  },
+  {
+   "kata_kunci": "serah terima pekerjaan",
+   "kelompok": "Pengadaan",
+   "status": "published",
+   "slug": "serah-terima-pekerjaan-pho-fho"
+  },
+  {
+   "kata_kunci": "uji kuat tekan beton",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "uji-kuat-tekan-beton"
+  },
+  {
+   "kata_kunci": "sertifikat laik fungsi",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "sertifikat-laik-fungsi-slf"
   }
  ]
 }

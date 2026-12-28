@@ -318,5 +318,85 @@
   "kata_kunci": "uji slump beton",
   "kategori": "Pengawasan",
   "tanggal": "2026-12-27"
+ },
+ {
+  "slug": "nilai-iri-jalan",
+  "judul": "Nilai IRI Jalan: Cara Survei, Segmen 100 m, dan Penentuan Kondisi dengan SDI",
+  "deskripsi": "Nilai IRI jalan menurut Bank Dunia, SNI 3426:2022, dan Permen PU 13/PRT/M/2011: kelas alat survei, segmen 100 m, matriks IRI–SDI, dan contoh hitungan.",
+  "kata_kunci": "nilai iri jalan",
+  "kategori": "Jalan",
+  "tanggal": "2026-12-29"
+ },
+ {
+  "slug": "jarak-pandang-henti",
+  "judul": "Jarak Pandang Henti: Rumus, Tabel JPH, Kelandaian, dan Lengkung Vertikal Cembung",
+  "deskripsi": "Jarak pandang henti menurut Pedoman Desain Geometrik Jalan 2021: rumus, waktu reaksi, perlambatan, tabel JPH per kelandaian, lengkung cembung, dan contoh.",
+  "kata_kunci": "jarak pandang henti",
+  "kategori": "Jalan",
+  "tanggal": "2026-12-29"
+ },
+ {
+  "slug": "sumur-resapan-air-hujan",
+  "judul": "Sumur Resapan untuk Bangunan Gedung: Aturan, Syarat Lokasi, dan Contoh Hitungan",
+  "deskripsi": "Sumur resapan untuk gedung dan kawasan: prinsip zero delta Q, Permen PU 11/PRT/M/2014, syarat tanah dan muka air tanah, rumus volume, serta contoh hitungan.",
+  "kata_kunci": "sumur resapan",
+  "kategori": "Drainase",
+  "tanggal": "2026-12-29"
+ },
+ {
+  "slug": "box-culvert-gorong-gorong",
+  "judul": "Box Culvert (Gorong-Gorong Persegi): Standar, Hidraulika, dan Pemasangan",
+  "deskripsi": "Box culvert atau gorong-gorong persegi: kapan dipilih, pracetak vs cor di tempat, acuan Bina Marga, kendali inlet-outlet, contoh hitungan 100×100 cm, dan pemasangan.",
+  "kata_kunci": "box culvert",
+  "kategori": "Drainase",
+  "tanggal": "2026-12-29"
+ },
+ {
+  "slug": "ukuran-zebra-cross",
+  "judul": "Ukuran Zebra Cross: Lebar Garis, Garis Henti, dan Kriteria Pemilihan Penyeberangan",
+  "deskripsi": "Ukuran zebra cross menurut PM 34/2014: garis 30 cm, panjang minimal 2,5 m, celah 30–60 cm, garis henti, kriteria PV², lokasi, dan contoh hitungan.",
+  "kata_kunci": "ukuran zebra cross",
+  "kategori": "Pedestrian",
+  "tanggal": "2026-12-29"
+ },
+ {
+  "slug": "survei-topografi-jalan",
+  "judul": "Survei Topografi Jalan: Pedoman, BM, Toleransi Sipat Datar, dan Interval Potongan",
+  "deskripsi": "Survei topografi jalan menurut pedoman Bina Marga: BM dan CP, toleransi poligon dan sipat datar, interval potongan, GNSS, LiDAR, dan contoh hitungan.",
+  "kata_kunci": "survei topografi jalan",
+  "kategori": "Perencanaan",
+  "tanggal": "2026-12-29"
+ },
+ {
+  "slug": "kurva-s-proyek",
+  "judul": "Kurva S Proyek: Cara Menyusun dari RAB, Membaca Deviasi, dan Kontrak Kritis",
+  "deskripsi": "Cara menyusun kurva S proyek dari RAB dan jadwal, membaca deviasi rencana dan realisasi, serta ambang kontrak kritis menurut Perlem LKPP 3/2026, dengan contoh.",
+  "kata_kunci": "kurva s proyek",
+  "kategori": "Manajemen Proyek",
+  "tanggal": "2026-12-29"
+ },
+ {
+  "slug": "serah-terima-pekerjaan-pho-fho",
+  "judul": "Serah Terima Pekerjaan PHO dan FHO: Dasar Hukum, Masa Pemeliharaan, dan Retensi",
+  "deskripsi": "Serah terima pekerjaan PHO dan FHO menurut Perpres 16/2018 dan Perlem LKPP 3/2026: urutan proses, masa pemeliharaan, retensi, dokumen, dan contoh hitungan.",
+  "kata_kunci": "serah terima pekerjaan",
+  "kategori": "Pengawasan",
+  "tanggal": "2026-12-29"
+ },
+ {
+  "slug": "uji-kuat-tekan-beton",
+  "judul": "Uji Kuat Tekan Beton: Benda Uji, Rumus, Kriteria SNI 2847:2019, dan Contoh",
+  "deskripsi": "Uji kuat tekan beton: arti fc', SNI benda uji, rumus P/A, frekuensi contoh, kriteria penerimaan SNI 2847:2019, f'cr, core drill, dan contoh hitungan.",
+  "kata_kunci": "uji kuat tekan beton",
+  "kategori": "Pengawasan",
+  "tanggal": "2026-12-29"
+ },
+ {
+  "slug": "sertifikat-laik-fungsi-slf",
+  "judul": "Sertifikat Laik Fungsi (SLF): Dasar Hukum, Masa Berlaku, Alur SIMBG, dan Kajian Teknis",
+  "deskripsi": "Sertifikat laik fungsi menurut PP 16/2021: kapan wajib, masa berlaku 5 dan 20 tahun, alur SIMBG, aspek kajian teknis, pengkaji teknis, dan contoh cek APAR.",
+  "kata_kunci": "sertifikat laik fungsi",
+  "kategori": "Bangunan Gedung",
+  "tanggal": "2026-12-29"
  }
 ]
