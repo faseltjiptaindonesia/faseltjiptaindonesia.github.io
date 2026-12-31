@@ -398,5 +398,85 @@
   "kata_kunci": "sertifikat laik fungsi",
   "kategori": "Bangunan Gedung",
   "tanggal": "2026-12-29"
+ },
+ {
+  "slug": "klasifikasi-jalan",
+  "judul": "Klasifikasi Jalan: Sistem, Fungsi, Status, Kelas, dan Muatan Sumbu Terberat",
+  "deskripsi": "Klasifikasi jalan menurut sistem jaringan, fungsi, status, kelas penggunaan (MST), dan kelas prasarana, dengan dasar hukum terbaru dan contoh penerapan.",
+  "kata_kunci": "klasifikasi jalan",
+  "kategori": "Jalan",
+  "tanggal": "2027-01-01"
+ },
+ {
+  "slug": "lalu-lintas-harian-rata-rata",
+  "judul": "Lalu Lintas Harian Rata-rata (LHR): Survei, LHRT, Pertumbuhan, dan Contoh Hitungan",
+  "deskripsi": "Lalu lintas harian rata-rata (LHR) dan LHRT: survei pencacahan, konversi, faktor pertumbuhan R MDP 2024, EMP PKJI 2023, ESA, dan contoh hitungan.",
+  "kata_kunci": "lalu lintas harian rata-rata",
+  "kategori": "Perencanaan",
+  "tanggal": "2027-01-01"
+ },
+ {
+  "slug": "kolam-retensi",
+  "judul": "Kolam Retensi: Pengertian, Dasar Aturan, dan Cara Menghitung Volume Tampungan",
+  "deskripsi": "Kolam retensi vs kolam detensi dan polder, dasar Permen PU 12/PRT/M/2014, komponen, cara menghitung volume tampungan dan luas kolam, serta pemeliharaan sedimen.",
+  "kata_kunci": "kolam retensi",
+  "kategori": "Drainase",
+  "tanggal": "2027-01-01"
+ },
+ {
+  "slug": "inlet-drainase-jalan",
+  "judul": "Inlet Drainase Jalan: Jenis, Kriteria Desain, dan Cara Menghitung Jarak Inlet",
+  "deskripsi": "Inlet drainase jalan jenis kerb dan jeruji, dasar Pedoman 15/P/BM/2021, batas lebar genangan, rumus kapasitas inlet, dan contoh hitungan jarak antar-inlet.",
+  "kata_kunci": "inlet drainase jalan",
+  "kategori": "Drainase",
+  "tanggal": "2027-01-01"
+ },
+ {
+  "slug": "jalur-sepeda",
+  "judul": "Jalur Sepeda di Jalan Perkotaan: Tipe, Lebar, Marka, dan Contoh Penampang",
+  "deskripsi": "Jalur sepeda menurut UU LLAJ, PM 59/2020, dan pedoman Bina Marga 05/P/BM/2021: tipe A, B, C, lebar 1,44–3,36 m, marka, persimpangan, dan contoh hitungan.",
+  "kata_kunci": "jalur sepeda",
+  "kategori": "Pedestrian",
+  "tanggal": "2027-01-01"
+ },
+ {
+  "slug": "koefisien-dasar-bangunan-kdb",
+  "judul": "Koefisien Dasar Bangunan (KDB), KLB, KDH, dan KTB: Aturan dan Contoh Hitungan Gedung",
+  "deskripsi": "Koefisien dasar bangunan menurut PP 16/2021 dan RDTR: definisi KDB, KLB, KDH, KTB, GSB, alur KKPR dan PBG, contoh hitungan gedung kantor, serta soal basemen.",
+  "kata_kunci": "koefisien dasar bangunan",
+  "kategori": "Bangunan Gedung",
+  "tanggal": "2027-01-01"
+ },
+ {
+  "slug": "uji-sand-cone",
+  "judul": "Uji Sand Cone: Prosedur SNI 2828:2011, Rumus, dan Syarat Kepadatan Jalan",
+  "deskripsi": "Uji sand cone menurut SNI 2828:2011: alat, kalibrasi pasir, langkah uji, rumus berat isi kering, syarat kepadatan Spesifikasi Umum 2025, dan contoh hitungan.",
+  "kata_kunci": "uji sand cone",
+  "kategori": "Pengawasan",
+  "tanggal": "2027-01-01"
+ },
+ {
+  "slug": "as-built-drawing",
+  "judul": "As Built Drawing: Pengertian, Dasar Aturan, Isi, dan Cara Memeriksanya",
+  "deskripsi": "As built drawing atau gambar terbangun: beda dengan shop drawing dan DED, dasar PP 16/2021 dan Spesifikasi Umum 2025, isi minimum, proses, dan contoh saluran.",
+  "kata_kunci": "as built drawing",
+  "kategori": "Pengawasan",
+  "tanggal": "2027-01-01"
+ },
+ {
+  "slug": "denda-keterlambatan-proyek",
+  "judul": "Denda Keterlambatan Proyek Pemerintah: Dasar Hukum, Cara Hitung, dan Batas 50 Hari",
+  "deskripsi": "Denda keterlambatan proyek pemerintah 1‰ per hari menurut Perpres 16/2018 dan Perlem LKPP 3/2026: dasar hitung sebelum PPN, kahar, kesempatan 50 hari.",
+  "kata_kunci": "denda keterlambatan proyek",
+  "kategori": "Manajemen Proyek",
+  "tanggal": "2027-01-01"
+ },
+ {
+  "slug": "rencana-keselamatan-konstruksi",
+  "judul": "Rencana Keselamatan Konstruksi (RKK): Elemen, Tingkat Risiko, dan Contoh Penilaian",
+  "deskripsi": "Rencana keselamatan konstruksi (RKK) menurut Permen PUPR 10/2021: lima elemen, RKK penawaran dan pelaksanaan, tingkat risiko, Ahli K3, biaya SMKK, contoh.",
+  "kata_kunci": "rencana keselamatan konstruksi",
+  "kategori": "Manajemen Proyek",
+  "tanggal": "2027-01-01"
  }
 ]

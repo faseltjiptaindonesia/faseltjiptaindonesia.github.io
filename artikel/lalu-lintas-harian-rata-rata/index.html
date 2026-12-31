@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lalu Lintas Harian Rata-rata (LHR): Survei, LHRT, Pertumbuhan, dan Contoh Hitungan | PT. Fasel Tjipta Indonesia</title>
+<meta name="description" content="Lalu lintas harian rata-rata (LHR) dan LHRT: survei pencacahan, konversi, faktor pertumbuhan R MDP 2024, EMP PKJI 2023, ESA, dan contoh hitungan.">
+<link rel="canonical" href="https://faseltjiptaindonesia.github.io/artikel/lalu-lintas-harian-rata-rata/">
+<link rel="alternate" hreflang="id" href="https://faseltjiptaindonesia.github.io/artikel/lalu-lintas-harian-rata-rata/">
+<link rel="alternate" hreflang="x-default" href="https://faseltjiptaindonesia.github.io/artikel/lalu-lintas-harian-rata-rata/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="PT. Fasel Tjipta Indonesia">
+<meta property="og:title" content="Lalu Lintas Harian Rata-rata (LHR): Survei, LHRT, Pertumbuhan, dan Contoh Hitungan | PT. Fasel Tjipta Indonesia">
+<meta property="og:description" content="Lalu lintas harian rata-rata (LHR) dan LHRT: survei pencacahan, konversi, faktor pertumbuhan R MDP 2024, EMP PKJI 2023, ESA, dan contoh hitungan.">
+<meta property="og:url" content="https://faseltjiptaindonesia.github.io/artikel/lalu-lintas-harian-rata-rata/">
+<meta property="og:image" content="https://faseltjiptaindonesia.github.io/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" href="../../favicon-48.png" type="image/png" sizes="48x48">
+<link rel="icon" href="../../favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="../../favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta name="theme-color" content="#121212">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css?v=9">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://faseltjiptaindonesia.github.io/#org", "name": "PT. Fasel Tjipta Indonesia", "url": "https://faseltjiptaindonesia.github.io/", "logo": {"@type": "ImageObject", "url": "https://faseltjiptaindonesia.github.io/assets/logo-square.png"}}, {"@type": "Article", "headline": "Lalu Lintas Harian Rata-rata (LHR): Survei, LHRT, Pertumbuhan, dan Contoh Hitungan", "description": "Lalu lintas harian rata-rata (LHR) dan LHRT: survei pencacahan, konversi, faktor pertumbuhan R MDP 2024, EMP PKJI 2023, ESA, dan contoh hitungan.", "datePublished": "2027-01-01", "dateModified": "2027-01-01", "inLanguage": "id-ID", "mainEntityOfPage": "https://faseltjiptaindonesia.github.io/artikel/lalu-lintas-harian-rata-rata/", "image": "https://faseltjiptaindonesia.github.io/assets/og.png", "author": {"@id": "https://faseltjiptaindonesia.github.io/#org"}, "publisher": {"@id": "https://faseltjiptaindonesia.github.io/#org"}, "articleSection": "Perencanaan", "keywords": "lalu lintas harian rata-rata"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://faseltjiptaindonesia.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Artikel", "item": "https://faseltjiptaindonesia.github.io/artikel/"}, {"@type": "ListItem", "position": 3, "name": "Lalu Lintas Harian Rata-rata (LHR): Survei, LHRT, Pertumbuhan, dan Contoh Hitungan", "item": "https://faseltjiptaindonesia.github.io/artikel/lalu-lintas-harian-rata-rata/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Apa beda LHR dan LHRT?", "acceptedAnswer": {"@type": "Answer", "text": "LHR adalah volume rata-rata harian dari periode pengamatan tertentu, misalnya survei tujuh hari. LHRT adalah volume selama satu tahun penuh dibagi jumlah hari dalam tahun itu. Karena penghitungan setahun jarang tersedia, LHRT biasanya diperkirakan dari LHR survei yang dikoreksi dengan faktor musiman."}}, {"@type": "Question", "name": "Berapa lama survei lalu lintas untuk desain perkerasan?", "acceptedAnswer": {"@type": "Answer", "text": "Manual Desain Perkerasan Jalan 2024 mensyaratkan survei minimal 7 × 24 jam, secara manual mengacu pedoman survei pencacahan lalu lintas atau dengan alat. Durasi yang lebih pendek hanya diterima untuk jalan dengan lalu lintas rendah."}}, {"@type": "Question", "name": "Apakah sepeda motor dihitung dalam LHR?", "acceptedAnswer": {"@type": "Answer", "text": "Untuk analisis kapasitas, ya: sepeda motor dicacah dan dikonversi ke SMP dengan nilai EMP dari PKJI 2023. Untuk desain perkerasan, sepeda motor dan kendaraan ringan tidak dihitung karena beban gandarnya terlalu kecil untuk merusak struktur."}}, {"@type": "Question", "name": "Bagaimana menghitung faktor pertumbuhan kumulatif R?", "acceptedAnswer": {"@type": "Answer", "text": "Menurut MDP 2024, R = [(1 + 0,01 i)^UR − 1] / (0,01 i), dengan i laju pertumbuhan tahunan dalam persen dan UR umur rencana dalam tahun. Untuk i = 4,8% dan UR 20 tahun, R sekitar 32,38."}}]}]}</script>
+</head>
+<body class="solid">
+<header id="top">
+  <div class="util"><div class="in"><span class="lang on">ID</span><span class="sep">|</span><a class="lang" href="../../en/" hreflang="en" lang="en">EN</a><span class="sep">·</span><a href="../../peta-situs/">Peta Situs</a></div></div>
+  <div class="nav">
+    <a class="logo" href="../../" aria-label="PT. Fasel Tjipta Indonesia, beranda"><img src="../../assets/mark.png" width="19" height="48" alt=""><span class="lt">PT. Fasel Tjipta Indonesia</span></a>
+    <button class="burger" type="button" aria-label="Buka menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav aria-label="Menu utama"><ul class="menu"><li class="dd"><button class="top" type="button" aria-expanded="false">Info Perusahaan<i aria-hidden="true"></i></button><ul><li><a href="../../perusahaan/tentang-kami/">Tentang Kami</a></li><li><a href="../../perusahaan/visi-misi/">Visi, Misi &amp; Komitmen</a></li><li><a href="../../perusahaan/k3l/">Keselamatan Konstruksi (K3L)</a></li></ul></li><li class="dd"><button class="top" type="button" aria-expanded="false">Lini Bisnis<i aria-hidden="true"></i></button><ul><li><a href="../../layanan/perencanaan-infrastruktur/">Perencanaan infrastruktur</a></li><li><a href="../../layanan/pengawasan-infrastruktur/">Pengawasan infrastruktur</a></li><li><a href="../../layanan/design-build/">Design & Build</a></li></ul></li><li><a class="top" href="../../proyek/">Proyek</a></li><li><a class="top" href="../../publikasi/">Publikasi</a></li><li><a class="top" href="../../artikel/" aria-current="page">Artikel</a></li></ul></nav>
+  </div>
+</header>
+<main>
+<section class="banner">
+  <div class="in">
+    <nav class="crumb" aria-label="Breadcrumb"><a href="../../">Beranda</a><span>/</span><a href="../">Artikel</a><span>/</span><span>Perencanaan</span></nav>
+    <h1>Lalu Lintas Harian Rata-rata (LHR): Survei, LHRT, Pertumbuhan, dan Contoh Hitungan</h1>
+    <p class="lead">Lalu lintas harian rata-rata (LHR) dan LHRT: survei pencacahan, konversi, faktor pertumbuhan R MDP 2024, EMP PKJI 2023, ESA, dan contoh hitungan.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="in narrow">
+<p class="note">1 Januari 2027 · Perencanaan</p>
+<article class="prose">
+<p>Lalu lintas harian rata-rata (LHR) adalah jumlah kendaraan yang melewati satu penampang ruas jalan selama periode pengamatan dibagi jumlah harinya, dinyatakan dalam kendaraan per hari atau satuan mobil penumpang (SMP) per hari. Angka ini menjadi titik awal hampir semua keputusan perencanaan jalan: lebar dan jumlah lajur, kelas jalan, sampai tebal perkerasan. Artikel ini menjelaskan perbedaan LHR dan LHRT, cara survei pencacahan lalu lintas, konversi ke LHRT, proyeksi pertumbuhan, serta kaitannya dengan ekuivalensi mobil penumpang (EMP) di PKJI 2023 dan beban sumbu standar (ESA) di Manual Desain Perkerasan Jalan 2024, lengkap dengan contoh hitungan.</p>
+<h2>Pengertian lalu lintas harian rata-rata dan LHRT</h2>
+<p>Pedoman Kapasitas Jalan Indonesia (PKJI) Nomor 09/P/BM/2023 mendefinisikan lalu lintas harian rata-rata tahunan (LHRT) sebagai volume lalu lintas dari perhitungan selama satu tahun penuh dibagi jumlah hari dalam tahun itu. Perhitungan selama satu tahun jarang tersedia, sehingga di lapangan yang diukur adalah LHR dari survei beberapa hari, lalu LHR itu dikoreksi menjadi perkiraan LHRT.</p>
+<p>Peraturan memakai LHRT untuk dua keperluan yang berbeda:</p>
+<ul>
+<li><strong>Desain geometrik dan kapasitas.</strong> Permen PUPR Nomor 5 Tahun 2023 Pasal 60 ayat (2) menetapkan volume lalu lintas untuk desain geometrik berupa LHRT yang diproyeksikan sepanjang umur rencana dengan faktor pertumbuhan. Di sini semua kendaraan bermotor dihitung, termasuk sepeda motor, lalu dikonversi ke SMP.</li>
+<li><strong>Desain perkerasan.</strong> Pasal 60 ayat (3) memakai jumlah kumulatif beban kendaraan selama umur rencana. Yang dihitung hanya kendaraan niaga karena merekalah yang merusak struktur.</li>
+</ul>
+<p>LHRT juga menjadi dasar penetapan kelas jalan: Permen PUPR 13/2024 Pasal 4 dan 6 memakai LHRT dan persentase kendaraan niaga.</p>
+<h2>Survei pencacahan lalu lintas</h2>
+<p>MDP 2024 (Nomor 03/M/BM/2024) subbab 4.1 mensyaratkan survei lalu lintas berdurasi minimal 7 × 24 jam. Survei manual mengacu pada Pedoman Survei Pencacahan Lalu Lintas Pd T-19-2004-B atau pedoman yang lebih baru, atau dilakukan dengan alat yang pendekatannya sama. Durasi lebih pendek hanya diterima untuk jalan dengan lalu lintas rendah. PKJI 2023 menyebut contoh pola lain, misalnya 7 hari menerus atau 40 jam yang diulang empat kali dalam setahun.</p>
+<p>Hal praktis yang menentukan mutu data:</p>
+<ul>
+<li>Pos survei ditempatkan pada segmen yang mewakili ruas, jauh dari pengaruh simpang dan tidak di lokasi yang arusnya sering terhenti.</li>
+<li>Kedua arah dicatat terpisah agar distribusi arah dapat dihitung.</li>
+<li>Pencatatan dilakukan per interval waktu pendek supaya jam puncak dan fluktuasi harian terlihat.</li>
+<li>Survei tidak dilakukan pada pekan libur panjang, saat ada penutupan jalan, atau ketika ada kegiatan musiman yang tidak mewakili kondisi normal.</li>
+<li>MDP 2024 melarang rekayasa data lalu lintas untuk memperkuat justifikasi ekonomi. Bila data diragukan, perencana diminta melakukan survei cepat secara independen.</li>
+</ul>
+<h3>Penggolongan kendaraan</h3>
+<p>Untuk desain perkerasan, kendaraan dicatat menurut golongan Tabel 4.4 MDP 2024. Untuk analisis kapasitas, golongan itu dipadankan ke lima kelas PKJI melalui Tabel 1-2 PKJI 2023:</p>
+<table>
+<thead><tr><th>Golongan MDP 2024</th><th>Uraian</th><th>Kelas PKJI 2023</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Sepeda motor dan kendaraan roda tiga</td><td>SM</td></tr>
+<tr><td>2, 3, 4</td><td>Sedan, jip, angkutan umum sedang, pikap, truk mikro</td><td>MP</td></tr>
+<tr><td>5A</td><td>Bus kecil</td><td>KS</td></tr>
+<tr><td>5B</td><td>Bus besar</td><td>BB</td></tr>
+<tr><td>6A, 6B</td><td>Truk 2 sumbu ringan dan sedang</td><td>KS</td></tr>
+<tr><td>7A1–7C4</td><td>Truk 3 sumbu atau lebih, truk gandeng, truk tempel</td><td>TB</td></tr>
+<tr><td>8</td><td>Kendaraan tak bermotor</td><td>KTB (tidak dihitung sebagai arus)</td></tr>
+</tbody>
+</table>
+<p>Pada jalan perkotaan, PKJI 2023 menyederhanakan klasifikasi menjadi SM, MP, dan KS; bus besar dan truk berat yang jumlahnya sedikit dimasukkan ke KS.</p>
+<h2>Mengubah LHR hasil survei menjadi LHRT</h2>
+<p>LHR tujuh hari belum sama dengan LHRT karena volume berubah menurut bulan dan musim. Kajian dalam Jurnal Jalan dan Jembatan terbitan Bina Marga mencatat bahwa menganggap LHR tujuh hari sebagai LHRT dapat menimbulkan kesalahan sekitar ±20%. Karena itu LHR dikalikan faktor koreksi:</p>
+<p><strong>LHRT = LHR<sub>survei</sub> × f<sub>k</sub></strong></p>
+<p>Faktor f<sub>k</sub> diturunkan dari pos penghitungan lalu lintas menerus pada jaringan yang polanya serupa, yaitu perbandingan LHRT di pos itu dengan LHR pada minggu yang sama dengan survei. MDP 2024 juga menyebut bahwa penentuan LHRT mempertimbangkan faktor k, dan rujukan tata caranya adalah PKJI. Bila faktor koreksi tidak tersedia, asumsi yang dipakai perlu dicatat dalam laporan agar dapat diperiksa.</p>
+<p>Untuk kapasitas, LHRT diubah menjadi arus jam perencanaan dengan persamaan 1-1 PKJI 2023:</p>
+<p><strong>q<sub>JP</sub> = LHRT × K / F<sub>JS</sub></strong></p>
+<p>K adalah faktor jam desain, berkisar 0,08–0,11 untuk jalan bebas hambatan, 0,08–0,12 untuk jalan luar kota, dan 0,07–0,12 untuk jalan perkotaan, dengan nilai normal 0,09 untuk jalan perkotaan. F<sub>JS</sub> adalah faktor jam sibuk, 0,80–0,95.</p>
+<h2>Pertumbuhan lalu lintas harian rata-rata</h2>
+<p>Volume pada tahun ke-n dari tahun dasar dihitung dengan pertumbuhan majemuk:</p>
+<p><strong>LHR<sub>n</sub> = LHR<sub>0</sub> × (1 + i)<sup>n</sup></strong></p>
+<p>dengan i laju pertumbuhan tahunan. MDP 2024 subbab 4.4 meminta laju ini berdasarkan data pertumbuhan historis atau korelasi dengan faktor pertumbuhan lain. Bila tidak tersedia, Tabel 4.1 dapat dipakai:</p>
+<table>
+<thead><tr><th>Fungsi jalan</th><th>Jawa</th><th>Sumatera</th><th>Kalimantan</th><th>Rata-rata Indonesia</th></tr></thead>
+<tbody>
+<tr><td>Arteri dan perkotaan</td><td>4,80%</td><td>4,83%</td><td>5,14%</td><td>4,75%</td></tr>
+<tr><td>Kolektor rural</td><td>3,50%</td><td>3,50%</td><td>3,50%</td><td>3,50%</td></tr>
+<tr><td>Jalan desa</td><td>1,00%</td><td>1,00%</td><td>1,00%</td><td>1,00%</td></tr>
+</tbody>
+</table>
+<p>Untuk beban kumulatif selama umur rencana (UR), MDP 2024 memakai faktor pengali pertumbuhan lalu lintas kumulatif (persamaan 4.1):</p>
+<p><strong>R = [(1 + 0,01 i)<sup>UR</sup> − 1] / (0,01 i)</strong>, dengan i dalam persen.</p>
+<p>Bila laju berbeda pada dua periode, persamaan 4.2 menjumlahkan R periode pertama dan R periode kedua yang digeser ke akhir periode pertama. Contoh dalam MDP 2024 dengan i = 4,8% memberi R = 3,15 untuk 3 tahun dan R = 25,39 untuk 17 tahun. Nilai Tabel 4.1 harus disesuaikan bila ada perubahan tata guna lahan atau jalan baru, dan pengalihan lalu lintas dari ruas lain juga perlu dianalisis.</p>
+<h2>Kaitan dengan EMP, SMP, dan beban sumbu</h2>
+<p><strong>EMP dan SMP (PKJI 2023).</strong> Arus campuran dikonversi ke SMP dengan EMP; EMP mobil penumpang bernilai 1. Untuk jalan perkotaan tak terbagi 2/2-TT, Tabel 4-10 PKJI 2023 memberikan:</p>
+<table>
+<thead><tr><th>Arus total dua arah</th><th>EMP KS</th><th>EMP SM, lebar jalur &lt; 6 m</th><th>EMP SM, lebar jalur &gt; 6 m</th></tr></thead>
+<tbody>
+<tr><td>&lt; 1.800 kend/jam</td><td>1,3</td><td>0,50</td><td>0,40</td></tr>
+<tr><td>&gt; 1.800 kend/jam</td><td>1,2</td><td>0,35</td><td>0,25</td></tr>
+</tbody>
+</table>
+<p>Kapasitas dasar jalan perkotaan 2/2-TT adalah 2.800 SMP/jam untuk dua arah (Tabel 4-1), sebelum dikoreksi lebar lajur, pemisahan arah, hambatan samping, dan ukuran kota.</p>
+<p><strong>ESA (MDP 2024).</strong> Beban perkerasan lentur dihitung dengan persamaan 4.3:</p>
+<p><strong>CESAL = (Σ LHR<sub>JK</sub> × VDF<sub>JK</sub>) × 365 × D<sub>D</sub> × D<sub>L</sub> × R</strong></p>
+<p>LHR<sub>JK</sub> adalah LHR tiap jenis kendaraan niaga, VDF faktor ekuivalen beban dari survei beban gandar atau Lampiran H, D<sub>D</sub> faktor distribusi arah (umumnya 0,50 untuk jalan dua arah), dan D<sub>L</sub> faktor distribusi lajur (Tabel 4.2: 100% untuk satu lajur per arah, 80% untuk dua lajur). Lampiran H memberi dua set VDF, beban faktual dan beban normal; beban normal hanya boleh dipakai bila pengendalian beban sumbu sudah pasti berjalan. Untuk perkerasan kaku, beban dinyatakan dalam jumlah sumbu kendaraan niaga (JSKN), bukan ESA.</p>
+<h2>Contoh hitungan lengkap</h2>
+<p>Ruas kolektor perkotaan di Jawa Barat bertipe 2/2-TT dengan lebar jalur 7,0 m disurvei 7 × 24 jam pada 2026. Jalan baru selesai ditingkatkan dan dibuka pada 2028. Faktor koreksi musiman dari pos penghitungan menerus terdekat diambil 0,95 (angka contoh), sehingga LHRT 2026 = LHR × 0,95 dan LHRT 2028 = LHRT 2026 × (1,048)<sup>2</sup> = LHRT 2026 × 1,0983.</p>
+<table>
+<thead><tr><th>Golongan</th><th>Total 7 hari</th><th>LHR survei</th><th>LHRT 2026</th><th>LHRT 2028</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>61.250</td><td>8.750</td><td>8.312,5</td><td>9.129,7</td></tr>
+<tr><td>2</td><td>9.450</td><td>1.350</td><td>1.282,5</td><td>1.408,6</td></tr>
+<tr><td>3</td><td>2.380</td><td>340</td><td>323,0</td><td>354,8</td></tr>
+<tr><td>4</td><td>4.410</td><td>630</td><td>598,5</td><td>657,3</td></tr>
+<tr><td>5A</td><td>350</td><td>50</td><td>47,5</td><td>52,2</td></tr>
+<tr><td>5B</td><td>140</td><td>20</td><td>19,0</td><td>20,9</td></tr>
+<tr><td>6A</td><td>980</td><td>140</td><td>133,0</td><td>146,1</td></tr>
+<tr><td>6B</td><td>1.260</td><td>180</td><td>171,0</td><td>187,8</td></tr>
+<tr><td>7A1</td><td>420</td><td>60</td><td>57,0</td><td>62,6</td></tr>
+<tr><td>7A2</td><td>175</td><td>25</td><td>23,8</td><td>26,1</td></tr>
+<tr><td>Jumlah</td><td>80.815</td><td>11.545</td><td>10.967,8</td><td>12.046,1</td></tr>
+</tbody>
+</table>
+<p>Hitungan berikut memakai angka tabel yang sudah dibulatkan satu desimal.</p>
+<p><strong>Kapasitas.</strong> Dalam kelas PKJI perkotaan, LHRT 2028 terdiri atas SM 9.129,7, MP 2.420,7, dan KS 495,7 kend/hari. Dengan K = 0,09 dan F<sub>JS</sub> = 0,90 (angka contoh), q<sub>JP</sub> = 0,09 × 12.046,1 / 0,90 = 1.204,6 kend/jam. Karena di bawah 1.800 kend/jam dan lebar jalur di atas 6 m, EMP KS = 1,3 dan EMP SM = 0,40. LHRT dalam SMP = 9.129,7 × 0,40 + 2.420,7 + 495,7 × 1,3 = 6.717,0 SMP/hari, sehingga q<sub>JP</sub> = 0,09 × 6.717,0 / 0,90 = 671,7 SMP/jam. Terhadap kapasitas dasar 2.800 SMP/jam, derajat kejenuhan sekitar 0,24; nilai sebenarnya lebih tinggi setelah faktor koreksi kapasitas dihitung.</p>
+<p><strong>Beban perkerasan.</strong> Kendaraan niaga yang dihitung adalah golongan 5B, 6A, 6B, 7A1, dan 7A2, yaitu 3,7% dari LHRT. Sebagai ilustrasi dipakai VDF4 beban faktual Jawa Barat–Pantura dari contoh MDP 2024: 1,2; 0,5; 3,8; 7,8; dan 16,3. Jumlah ESA harian dua arah = 20,9 × 1,2 + 146,1 × 0,5 + 187,8 × 3,8 + 62,6 × 7,8 + 26,1 × 16,3 = 1.725,5. Untuk umur rencana lapis beraspal 20 tahun (Tabel 2.1 MDP 2024) dan i = 4,80%, R = [(1,048)<sup>20</sup> − 1] / 0,048 = 32,38. Dengan D<sub>D</sub> = 0,5 dan D<sub>L</sub> = 1,0:</p>
+<p><strong>CESA4 = 1.725,5 × 365 × 0,5 × 1,0 × 32,38 ≈ 10,20 juta ESA4.</strong></p>
+<p>Dengan VDF beban normal (1,2; 0,5; 0,8; 2,8; 4,6), hasilnya hanya sekitar 3,21 juta ESA4. Selisih lebih dari tiga kali lipat ini menunjukkan mengapa MDP 2024 melarang memakai beban normal sebelum pengendalian muatan berjalan. Perhatikan juga bahwa sepeda motor yang mencakup 75,8% LHRT sama sekali tidak masuk ke CESA, sementara 26 truk golongan 7A2 per hari menyumbang hampir seperempat ESA.</p>
+<h2>Kesalahan umum</h2>
+<ul>
+<li>Memakai hasil cacah satu atau dua hari sebagai LHR tanpa koreksi, atau menganggap LHR tujuh hari sama dengan LHRT.</li>
+<li>Mencampur satuan kend/hari dan SMP/hari, misalnya membandingkan LHRT dalam kendaraan dengan kapasitas dalam SMP.</li>
+<li>Memulai faktor pertumbuhan dari tahun survei tanpa memproyeksikan lebih dahulu ke tahun pembukaan.</li>
+<li>Menjumlahkan kendaraan niaga saja untuk analisis kapasitas, atau sebaliknya memasukkan kendaraan ringan ke dalam ESA.</li>
+<li>Memakai VDF beban normal tanpa kepastian pengendalian beban, sehingga CESA terlalu kecil dan perkerasan cepat rusak.</li>
+</ul>
+<p>Untuk jalan lingkungan, pilihan jenis dan tebal perkerasan umumnya cukup berdasarkan LHR dan LHR kendaraan niaga seperti diuraikan di artikel <a href="../tebal-perkerasan-jalan-lingkungan/">tebal perkerasan jalan lingkungan</a>. Pengaruh beban sumbu terhadap pilihan konstruksi dibahas di <a href="../jenis-perkerasan-jalan/">jenis perkerasan jalan</a>, dan posisi survei lalu lintas dalam rangkaian perencanaan ada di <a href="../tahapan-perencanaan-jalan/">tahapan perencanaan jalan</a>.</p>
+<h2>Pertanyaan yang sering diajukan</h2>
+</article>
+<div class="faq"><details><summary>Apa beda LHR dan LHRT?</summary><p>LHR adalah volume rata-rata harian dari periode pengamatan tertentu, misalnya survei tujuh hari. LHRT adalah volume selama satu tahun penuh dibagi jumlah hari dalam tahun itu. Karena penghitungan setahun jarang tersedia, LHRT biasanya diperkirakan dari LHR survei yang dikoreksi dengan faktor musiman.</p></details><details><summary>Berapa lama survei lalu lintas untuk desain perkerasan?</summary><p>Manual Desain Perkerasan Jalan 2024 mensyaratkan survei minimal 7 × 24 jam, secara manual mengacu pedoman survei pencacahan lalu lintas atau dengan alat. Durasi yang lebih pendek hanya diterima untuk jalan dengan lalu lintas rendah.</p></details><details><summary>Apakah sepeda motor dihitung dalam LHR?</summary><p>Untuk analisis kapasitas, ya: sepeda motor dicacah dan dikonversi ke SMP dengan nilai EMP dari PKJI 2023. Untuk desain perkerasan, sepeda motor dan kendaraan ringan tidak dihitung karena beban gandarnya terlalu kecil untuk merusak struktur.</p></details><details><summary>Bagaimana menghitung faktor pertumbuhan kumulatif R?</summary><p>Menurut MDP 2024, R = [(1 + 0,01 i)^UR − 1] / (0,01 i), dengan i laju pertumbuhan tahunan dalam persen dan UR umur rencana dalam tahun. Untuk i = 4,8% dan UR 20 tahun, R sekitar 32,38.</p></details></div>
+<article class="prose">
+<h2>Rujukan</h2>
+<ul><li><a href="https://binamarga.pu.go.id/index.php/nspk/detail/03mbm2024-manual-desain-perkerasan-jalan-2024" rel="noopener">Manual Desain Perkerasan Jalan 2024 Nomor 03/M/BM/2024 (NSPK Bina Marga)</a></li><li><a href="https://binamarga.pu.go.id/index.php/nspk/detail/09pbm2023-pedoman-kapasitas-jalan-indonesia-" rel="noopener">Pedoman Kapasitas Jalan Indonesia Nomor 09/P/BM/2023 (NSPK Bina Marga)</a></li><li><a href="https://peraturan.go.id/files/permen-pupr-no-5-tahun-2023.pdf" rel="noopener">Permen PUPR Nomor 5 Tahun 2023 tentang Persyaratan Teknis Jalan dan Perencanaan Teknis Jalan</a></li><li><a href="https://binamarga.pu.go.id/jurnal/index.php/jurnaljalanjembatan/article/view/476" rel="noopener">Perkiraan AADT dengan cara Proporsi, Jurnal Jalan dan Jembatan</a></li></ul>
+<h2>Artikel terkait</h2>
+<ul><li><a href="../survei-topografi-jalan/">Survei Topografi Jalan: Pedoman, BM, Toleransi Sipat Datar, dan Interval Potongan</a></li><li><a href="../tugas-konsultan-perencanaan/">Tugas Konsultan Perencanaan: Dasar Hukum, Rincian per Tahap, dan Batas Kewenangan</a></li><li><a href="../pt-fasel-tjipta-indonesia/">PT. Fasel Tjipta Indonesia: Profil, Legalitas, SBU, dan Riwayat Proyek</a></li></ul>
+<p><a href="../">← Semua artikel</a></p>
+</article>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="in">
+    <div class="fcol">
+      <div class="flogo"><img src="../../assets/mark.png" width="26" height="66" alt=""><span>PT. Fasel Tjipta Indonesia</span></div>
+      <p>Perencanaan dan pengawasan infrastruktur, serta design &amp; build bangunan gedung.</p>
+    </div>
+    <div class="fcol"><h3>Info Perusahaan</h3><ul><li><a href="../../perusahaan/tentang-kami/">Tentang Kami</a></li><li><a href="../../perusahaan/visi-misi/">Visi, Misi &amp; Komitmen</a></li><li><a href="../../perusahaan/k3l/">Keselamatan Konstruksi</a></li></ul></div>
+    <div class="fcol"><h3>Lini Bisnis</h3><ul><li><a href="../../layanan/perencanaan-infrastruktur/">Perencanaan infrastruktur</a></li><li><a href="../../layanan/pengawasan-infrastruktur/">Pengawasan infrastruktur</a></li><li><a href="../../layanan/design-build/">Design & Build</a></li></ul></div>
+    <div class="fcol"><h3>Informasi</h3><ul><li><a href="../../proyek/">Proyek</a></li><li><a href="../../publikasi/">Publikasi Ilmiah</a></li><li><a href="../../artikel/">Artikel</a></li><li><a href="../../peta-situs/">Peta Situs</a></li></ul></div>
+  </div>
+  <div class="legal"><div class="in"><span>© 2026 PT. Fasel Tjipta Indonesia</span><span>Badan usaha ber-SBU · Tenaga ahli bersertifikat SKK</span></div></div>
+</footer>
+<script src="../../assets/site.js?v=9" defer></script>
+</body>
+</html>

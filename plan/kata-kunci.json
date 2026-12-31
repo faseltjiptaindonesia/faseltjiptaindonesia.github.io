@@ -308,6 +308,66 @@
    "kelompok": "Teknis",
    "status": "published",
    "slug": "sertifikat-laik-fungsi-slf"
+  },
+  {
+   "kata_kunci": "klasifikasi jalan",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "klasifikasi-jalan"
+  },
+  {
+   "kata_kunci": "lalu lintas harian rata-rata",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "lalu-lintas-harian-rata-rata"
+  },
+  {
+   "kata_kunci": "kolam retensi",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "kolam-retensi"
+  },
+  {
+   "kata_kunci": "inlet drainase jalan",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "inlet-drainase-jalan"
+  },
+  {
+   "kata_kunci": "jalur sepeda",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "jalur-sepeda"
+  },
+  {
+   "kata_kunci": "koefisien dasar bangunan",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "koefisien-dasar-bangunan-kdb"
+  },
+  {
+   "kata_kunci": "uji sand cone",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "uji-sand-cone"
+  },
+  {
+   "kata_kunci": "as built drawing",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "as-built-drawing"
+  },
+  {
+   "kata_kunci": "denda keterlambatan proyek",
+   "kelompok": "Pengadaan",
+   "status": "published",
+   "slug": "denda-keterlambatan-proyek"
+  },
+  {
+   "kata_kunci": "rencana keselamatan konstruksi",
+   "kelompok": "Teknis",
+   "status": "published",
+   "slug": "rencana-keselamatan-konstruksi"
   }
  ]
 }
